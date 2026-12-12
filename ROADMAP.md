@@ -156,3 +156,5 @@ Theo canvas thiết kế "App học tiếng Nhật — Mechanical & Anime" và t
 | M2 | Trang chủ (bảng điều khiển đồng hồ đo / Kumo + bong bóng thoại), Flashcard (ô 田 / tia tốc độ, 4 nút SM-2), Bài kiểm tra (màn LCD / Kumo hỏi) | ✅ |
 | M3 | Thẻ, nút, thanh tiến độ, thanh điều hướng chung theo phong cách; bỏ chữ trắng ghi cứng trên nền sáng | ✅ |
 | M4 | Ảnh duyệt: `docs/screenshots/giao-dien-{mechanical,anime}-{sang,toi}.png`, `giao-dien-cai-dat.png` | ✅ bạn duyệt, đã đẩy; APK thu-25 |
+
+Bản cài đặt cho laptop Windows (yêu cầu 2026-12-12): thêm nền tảng `windows/` (cửa sổ 460×860, icon app, trên laptop app giữ khung rộng tối đa 520px ở giữa), workflow `.github/workflows/build-windows.yml` build trên máy Windows của GitHub và đăng `nihongo-n4-setup-win-N.exe` (Inno Setup, `windows/installer/nihongo.iss`, cài không cần quyền admin) + bản zip ở Releases tag `win-N`. Trên Windows chưa có đăng nhập Google (tiến độ lưu trên máy). ⏳ chờ bạn duyệt rồi mới đẩy.

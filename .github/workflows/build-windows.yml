@@ -1,0 +1,66 @@
+# Build bản cài đặt cho laptop Windows mỗi khi đẩy mã lên nhánh main (hoặc bấm chạy tay).
+# Kết quả đăng ở mục Releases với tên win-<số lần build>: file nihongo-n4-setup-win-N.exe
+# (cài như phần mềm thường) và nihongo-n4-win-N.zip (giải nén là chạy, không cần cài).
+name: Build Windows
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'unity/**', '.github/workflows/build-game.yml', 'android/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: "3.47.7"
+          cache: true
+
+      - run: flutter pub get
+
+      - name: Build Windows
+        run: flutter build windows --release --build-number=${{ github.run_number }} --build-name=1.0.${{ github.run_number }}
+
+      - name: Tạo file cài đặt
+        shell: pwsh
+        run: |
+          if (-not (Get-Command iscc -ErrorAction SilentlyContinue)) {
+            $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+            if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+            $env:PATH = "${env:ProgramFiles(x86)}\Inno Setup 6;$env:PATH"
+          }
+          iscc /DMyVersion=1.0.${{ github.run_number }} windows\installer\nihongo.iss
+          $n = "${{ github.run_number }}"
+          Move-Item build\installer\nihongo-n4-setup.exe "nihongo-n4-setup-win-$n.exe"
+          Compress-Archive -Path build\windows\x64\runner\Release\* -DestinationPath "nihongo-n4-win-$n.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nihongo-n4-windows
+          path: |
+            nihongo-n4-setup-win-*.exe
+            nihongo-n4-win-*.zip
+
+      - name: Đăng lên Releases
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=${{ github.run_number }}
+          tag="win-$n"
+          files="nihongo-n4-setup-win-$n.exe nihongo-n4-win-$n.zip"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" $files --clobber
+            exit 0
+          fi
+          gh release create "$tag" $files --prerelease --target "${{ github.sha }}" \
+            --title "Bản Windows #$n" \
+            --notes "Bản cho laptop Windows 10/11 (64-bit), tự build từ commit ${{ github.sha }}. Tải file nihongo-n4-setup-win-$n.exe rồi mở để cài. Nếu Windows báo 'Windows protected your PC' thì bấm 'More info' → 'Run anyway'."

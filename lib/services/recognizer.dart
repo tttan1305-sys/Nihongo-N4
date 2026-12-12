@@ -17,7 +17,12 @@ class DeviceRecognizer implements Recognizer {
 
   @override
   Future<String?> listenOnce() async {
-    _available ??= await _speech.initialize();
+    try {
+      _available ??= await _speech.initialize();
+    } catch (_) {
+      // Máy (ví dụ laptop Windows) không có bộ nhận dạng giọng nói.
+      _available = false;
+    }
     if (_available != true) return null;
     final done = Completer<String?>();
     var last = '';
