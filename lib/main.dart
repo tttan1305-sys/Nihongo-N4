@@ -1,7 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -219,10 +218,8 @@ class _NihongoAppState extends State<NihongoApp> with WidgetsBindingObserver {
       theme: buildAppTheme(palette),
       builder: (context, child) => ListenableBuilder(
         listenable: progress,
-        builder: (context, _) => _DesktopFrame(
-          background: palette.background,
-          child: ContentScaleScope(scale: progress.textScale, child: child!),
-        ),
+        builder: (context, _) =>
+            ContentScaleScope(scale: progress.textScale, child: child!),
       ),
       home: ListenableBuilder(
         listenable: Listenable.merge([auth, progress]),
@@ -244,35 +241,6 @@ class _NihongoAppState extends State<NihongoApp> with WidgetsBindingObserver {
             sync: w.sync,
           );
         },
-      ),
-    );
-  }
-}
-
-/// Trên laptop (Windows, macOS, Linux) giữ app rộng bằng điện thoại ở giữa
-/// cửa sổ, để giao diện không bị kéo giãn khi phóng to cửa sổ.
-class _DesktopFrame extends StatelessWidget {
-  final Color background;
-  final Widget child;
-
-  const _DesktopFrame({required this.background, required this.child});
-
-  static bool get _isDesktop =>
-      !kIsWeb &&
-      (defaultTargetPlatform == TargetPlatform.windows ||
-          defaultTargetPlatform == TargetPlatform.macOS ||
-          defaultTargetPlatform == TargetPlatform.linux);
-
-  @override
-  Widget build(BuildContext context) {
-    if (!_isDesktop) return child;
-    return ColoredBox(
-      color: Color.lerp(background, Colors.black, 0.35)!,
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 520),
-          child: child,
-        ),
       ),
     );
   }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'skins.dart';
 import 'widgets/content_scale.dart';
+import 'widgets/wide_layout.dart';
 
 export 'skins.dart';
 
@@ -121,6 +122,12 @@ ThemeData buildAppTheme(SkinPalette p) {
         shape: anime ? const StadiumBorder() : shape,
         side: side,
       ).copyWith(foregroundBuilder: _normalText),
+    ),
+    pageTransitionsTheme: PageTransitionsTheme(
+      builders: {
+        for (final platform in TargetPlatform.values)
+          platform: const WidePageTransitionsBuilder(),
+      },
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: p.navBackground,

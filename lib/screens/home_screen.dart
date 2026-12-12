@@ -15,6 +15,7 @@ import '../widgets/goal_card.dart';
 import '../widgets/hero_banner.dart';
 import '../widgets/skin_widgets.dart';
 import '../widgets/ui.dart';
+import '../widgets/wide_layout.dart';
 import 'flashcard_screen.dart';
 import 'grammar_list_screen.dart';
 import 'kanji_screen.dart';
@@ -250,16 +251,42 @@ class _HomeScreenState extends State<HomeScreen> {
     ),
   };
 
+  static const _navItems = [
+    ('nav-home', Icons.home_outlined, Icons.home_rounded, 'Trang chủ'),
+    ('nav-vocab', Icons.translate_outlined, Icons.translate_rounded, 'Từ vựng'),
+    (
+      'nav-practice',
+      Icons.edit_note_outlined,
+      Icons.edit_note_rounded,
+      'Luyện tập',
+    ),
+    (
+      'nav-stats',
+      Icons.bar_chart_outlined,
+      Icons.bar_chart_rounded,
+      'Thống kê',
+    ),
+    ('nav-more', Icons.more_horiz_rounded, Icons.more_horiz_rounded, 'Khác'),
+  ];
+
+  Widget _pages({required bool wide}) => IndexedStack(
+    index: _tab,
+    children: [
+      for (var i = 0; i < 5; i++)
+        if (!_visited.contains(i))
+          const SizedBox.shrink()
+        else if (wide)
+          WideFrame(maxWidth: i == 0 ? 1240 : 1000, child: _page(i))
+        else
+          _page(i),
+    ],
+  );
+
   @override
   Widget build(BuildContext context) {
+    if (isWide(context)) return _wideShell(context);
     return Scaffold(
-      body: IndexedStack(
-        index: _tab,
-        children: [
-          for (var i = 0; i < 5; i++)
-            _visited.contains(i) ? _page(i) : const SizedBox.shrink(),
-        ],
-      ),
+      body: _pages(wide: false),
       bottomNavigationBar: _navFrame(
         NavigationBar(
           selectedIndex: _tab,
@@ -267,39 +294,89 @@ class _HomeScreenState extends State<HomeScreen> {
               ? NavigationDestinationLabelBehavior.onlyShowSelected
               : null,
           onDestinationSelected: _select,
-          destinations: const [
-            NavigationDestination(
-              key: ValueKey('nav-home'),
-              icon: Icon(Icons.home_outlined),
-              selectedIcon: Icon(Icons.home_rounded),
-              label: 'Trang chủ',
-            ),
-            NavigationDestination(
-              key: ValueKey('nav-vocab'),
-              icon: Icon(Icons.translate_outlined),
-              selectedIcon: Icon(Icons.translate_rounded),
-              label: 'Từ vựng',
-            ),
-            NavigationDestination(
-              key: ValueKey('nav-practice'),
-              icon: Icon(Icons.edit_note_outlined),
-              selectedIcon: Icon(Icons.edit_note_rounded),
-              label: 'Luyện tập',
-            ),
-            NavigationDestination(
-              key: ValueKey('nav-stats'),
-              icon: Icon(Icons.bar_chart_outlined),
-              selectedIcon: Icon(Icons.bar_chart_rounded),
-              label: 'Thống kê',
-            ),
-            NavigationDestination(
-              key: ValueKey('nav-more'),
-              icon: Icon(Icons.more_horiz_rounded),
-              selectedIcon: Icon(Icons.more_horiz_rounded),
-              label: 'Khác',
-            ),
+          destinations: [
+            for (final (key, icon, selected, label) in _navItems)
+              NavigationDestination(
+                key: ValueKey(key),
+                icon: Icon(icon),
+                selectedIcon: Icon(selected),
+                label: label,
+              ),
           ],
         ),
+      ),
+    );
+  }
+
+  /// Laptop: thanh điều hướng dọc bên trái, nội dung bên phải.
+  Widget _wideShell(BuildContext context) {
+    final p = SkinPalette.current;
+    final extended = MediaQuery.sizeOf(context).width >= 1100;
+    final labelStyle = TextStyle(
+      fontSize: 14,
+      fontWeight: FontWeight.w700,
+      color: p.muted,
+    );
+    return Scaffold(
+      body: Row(
+        children: [
+          NavigationRail(
+            extended: extended,
+            minExtendedWidth: 210,
+            backgroundColor: p.surface,
+            indicatorColor: p.primarySoft,
+            selectedIndex: _tab,
+            onDestinationSelected: _select,
+            labelType: extended ? null : NavigationRailLabelType.all,
+            selectedIconTheme: IconThemeData(color: p.primary),
+            unselectedIconTheme: IconThemeData(color: p.muted),
+            selectedLabelTextStyle: labelStyle.copyWith(color: p.primary),
+            unselectedLabelTextStyle: labelStyle,
+            leading: Padding(
+              padding: const EdgeInsets.fromLTRB(8, 20, 8, 28),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(10),
+                    child: Image.asset(
+                      'assets/images/app_icon.png',
+                      width: 40,
+                      height: 40,
+                      errorBuilder: (_, _, _) => Icon(
+                        Icons.translate_rounded,
+                        color: p.primary,
+                        size: 32,
+                      ),
+                    ),
+                  ),
+                  if (extended) ...[
+                    const SizedBox(width: 12),
+                    Text(
+                      'Nihongo',
+                      style: TextStyle(
+                        fontSize: 22,
+                        fontWeight: FontWeight.w900,
+                        color: p.text,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+            destinations: [
+              for (final (key, icon, selected, label) in _navItems)
+                NavigationRailDestination(
+                  icon: Icon(icon, key: ValueKey(key)),
+                  selectedIcon: Icon(selected),
+                  label: Text(label),
+                  padding: const EdgeInsets.symmetric(vertical: 4),
+                ),
+            ],
+          ),
+          VerticalDivider(width: 1, thickness: 1, color: p.border),
+          Expanded(child: _pages(wide: true)),
+        ],
       ),
     );
   }
@@ -331,6 +408,43 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
+  /// Màn hình rộng: hai cột (học hôm nay | trình độ); hẹp: một cột.
+  Widget _twoColumns({
+    required List<Widget> left,
+    required List<Widget> right,
+  }) {
+    return LayoutBuilder(
+      builder: (context, c) {
+        if (c.maxWidth < 860) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [...left, ...right],
+          );
+        }
+        return Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              flex: 11,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: left,
+              ),
+            ),
+            const SizedBox(width: 24),
+            Expanded(
+              flex: 10,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: right,
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
+
   Widget _homeTab(BuildContext context) {
     final skin = SkinPalette.current.skin;
     if (skin == AppSkin.neon) return _neonHome(context);
@@ -348,26 +462,30 @@ class _HomeScreenState extends State<HomeScreen> {
               builder: (context, _) => Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  mech ? _mechHeader() : _animeHeader(),
-                  const SizedBox(height: 14),
-                  if (mech) ...[
-                    _sectionLabel('▌ BẢNG ĐIỀU KHIỂN · HÔM NAY'),
-                    _mechDashboard(),
-                    const SizedBox(height: 12),
-                    _mechContinue(),
-                    const SizedBox(height: 16),
-                    _sectionLabel('▌ HỆ MÔ-ĐUN'),
-                  ] else ...[
-                    _animeBubble(),
-                    const SizedBox(height: 16),
-                    _animeEpisode(),
-                    const SizedBox(height: 18),
-                  ],
-                  _modules(mech),
-                  const SizedBox(height: 14),
-                  _reviewCard(context),
-                  const SizedBox(height: 14),
-                  _levelSection(context, mech: mech),
+                  _twoColumns(
+                    left: [
+                      mech ? _mechHeader() : _animeHeader(),
+                      const SizedBox(height: 14),
+                      if (mech) ...[
+                        _sectionLabel('▌ BẢNG ĐIỀU KHIỂN · HÔM NAY'),
+                        _mechDashboard(),
+                        const SizedBox(height: 12),
+                        _mechContinue(),
+                        const SizedBox(height: 16),
+                        _sectionLabel('▌ HỆ MÔ-ĐUN'),
+                      ] else ...[
+                        _animeBubble(),
+                        const SizedBox(height: 16),
+                        _animeEpisode(),
+                        const SizedBox(height: 18),
+                      ],
+                      _modules(mech),
+                      const SizedBox(height: 14),
+                      _reviewCard(context),
+                      const SizedBox(height: 14),
+                    ],
+                    right: [_levelSection(context, mech: mech)],
+                  ),
                   const SizedBox(height: 24),
                 ],
               ),
@@ -827,54 +945,58 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                GoalCard(
-                  bank: _bank,
-                  progress: widget.progress,
-                  title: 'JLPT N4',
-                ),
-                const SizedBox(height: 14),
-                _LearnButton(onTap: _learnWords),
-                const SizedBox(height: 14),
-                Row(
-                  children: [
-                    Expanded(
-                      child: _FeatureTile(
-                        key: const ValueKey('tile-grammar'),
-                        color: AppColors.purple,
-                        icon: Icons.menu_book_rounded,
-                        title: 'Ngữ pháp',
-                        subtitle: 'Giải thích\nVí dụ',
-                        onTap: _grammar,
-                      ),
+                _twoColumns(
+                  left: [
+                    GoalCard(
+                      bank: _bank,
+                      progress: widget.progress,
+                      title: 'JLPT N4',
                     ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: _FeatureTile(
-                        key: const ValueKey('tile-listening'),
-                        color: AppColors.green,
-                        icon: Icons.headphones_rounded,
-                        title: 'Luyện nghe',
-                        subtitle: 'Audio\nDictation',
-                        onTap: _listening,
-                      ),
+                    const SizedBox(height: 14),
+                    _LearnButton(onTap: _learnWords),
+                    const SizedBox(height: 14),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _FeatureTile(
+                            key: const ValueKey('tile-grammar'),
+                            color: AppColors.purple,
+                            icon: Icons.menu_book_rounded,
+                            title: 'Ngữ pháp',
+                            subtitle: 'Giải thích\nVí dụ',
+                            onTap: _grammar,
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _FeatureTile(
+                            key: const ValueKey('tile-listening'),
+                            color: AppColors.green,
+                            icon: Icons.headphones_rounded,
+                            title: 'Luyện nghe',
+                            subtitle: 'Audio\nDictation',
+                            onTap: _listening,
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: _FeatureTile(
+                            key: const ValueKey('tile-kanji'),
+                            color: AppColors.orange,
+                            icon: Icons.brush_rounded,
+                            title: 'Kanji',
+                            subtitle: 'Học chữ Hán\nViết tay',
+                            onTap: _kanji,
+                          ),
+                        ),
+                      ],
                     ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: _FeatureTile(
-                        key: const ValueKey('tile-kanji'),
-                        color: AppColors.orange,
-                        icon: Icons.brush_rounded,
-                        title: 'Kanji',
-                        subtitle: 'Học chữ Hán\nViết tay',
-                        onTap: _kanji,
-                      ),
-                    ),
+                    const SizedBox(height: 14),
+                    _reviewCard(context),
+                    const SizedBox(height: 14),
                   ],
+                  right: [_levelSection(context)],
                 ),
-                const SizedBox(height: 14),
-                _reviewCard(context),
-                const SizedBox(height: 14),
-                _levelSection(context),
                 const SizedBox(height: 24),
               ],
             ),
