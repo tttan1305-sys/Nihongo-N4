@@ -1,0 +1,113 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>
+body{margin:0;overflow:hidden;font-family:'DejaVu Sans','IPAPGothic','Noto Color Emoji',sans-serif;background:#000}
+#ui{position:absolute;inset:0;pointer-events:none}
+.lbl{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;
+ background:rgba(14,22,52,.86);color:#fff;border:2px solid #4d8dff;border-radius:12px;padding:5px 12px;font-size:17px;font-weight:700;box-shadow:0 0 14px rgba(77,141,255,.6)}
+.lbl small{display:block;font-size:13px;font-weight:500;color:#bcd0ff}
+.lbl.hidden{border-color:#2ee6c8;border-style:dashed;box-shadow:0 0 14px rgba(46,230,200,.7)}
+.lbl.boss{border-color:#ff4d5e;box-shadow:0 0 14px rgba(255,77,94,.7)}
+.lbl.start{border-color:#ffb547}
+.title{position:absolute;left:24px;top:20px;color:#fff;background:rgba(14,22,52,.88);border-radius:16px;padding:12px 20px;border:2px solid #ffb547}
+.title h1{margin:0;font-size:28px}.title p{margin:4px 0 0;font-size:15px;color:#cfdcff}
+.legend{position:absolute;right:20px;bottom:20px;background:rgba(14,22,52,.9);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.7;border:1px solid #2a3b6e}
+.dot{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+.card{position:absolute;white-space:nowrap;color:#fff;font-size:15px;text-align:center;background:rgba(14,22,52,.85);border-radius:12px;padding:6px 12px;transform:translateX(-50%);border:1px solid #2a3b6e}
+.card b{display:block;font-size:18px}
+</style></head><body><div id="ui"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import * as L from './lib.js';
+const { renderer, scene } = L.stage({ w: 1600, h: 1000, bg: 0xa8dcff });
+const camera = new THREE.PerspectiveCamera(42, 1.6, 1, 400);
+camera.position.set(5, 70, 80);
+camera.lookAt(4, 0, -1);
+Math.random = (() => { let s = 7; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+// biển + đảo
+const sea = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), L.toon(0x4aa8e0));
+sea.rotation.x = -Math.PI / 2; sea.receiveShadow = true; scene.add(sea);
+const isle = (r, sx, sz, c, y) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.04, 1, 64), L.toon(c)); m.scale.set(sx, 1, sz); m.position.y = y; m.receiveShadow = true; scene.add(m); return m; };
+isle(40, 1.12, 0.78, 0xf0dca0, 0.3);
+isle(38, 1.12, 0.76, 0x8fd16a, 0.55);
+// vùng màu
+const zone = (x, z, r, c) => { const m = new THREE.Mesh(new THREE.CircleGeometry(r, 40), L.toon(c)); m.rotation.x = -Math.PI / 2; m.position.set(x, 1.07, z); m.receiveShadow = true; scene.add(m); };
+const R = {
+  start: [-34, 16], kyoto: [-17, 13], nara: [-1, 20], osaka: [15, 12], tokyo: [10, -6], fuji: [-8, -16],
+  bamboo: [-33, -4], island: [44, 20], himeji: [30, -20],
+};
+zone(...R.start, 7, 0xa8d878); zone(...R.kyoto, 8, 0xf2c6d0); zone(...R.nara, 7, 0xc8dc8a);
+zone(...R.osaka, 7.5, 0xd8d0b8); zone(...R.tokyo, 8, 0xc8cbd8); zone(...R.bamboo, 6, 0x6fae58); zone(...R.himeji, 6, 0xdcdcea);
+// sông
+const river = new THREE.Mesh(new THREE.PlaneGeometry(3, 34), L.toon(0x5ab8ee)); river.rotation.set(-Math.PI / 2, 0, 0.5); river.position.set(8, 1.09, 14); scene.add(river);
+// đường đi + cổng ải
+const path = new THREE.CatmullRomCurve3([[-36, 20], [-30, 17], [-24, 15], [-17, 13], [-10, 15], [-4, 19], [2, 21], [8, 17], [15, 12], [16, 5], [12, -1], [8, -6], [3, -11], [-3, -14], [-8, -16]].map(([x, z]) => new THREE.Vector3(x, 1.1, z)));
+const N = 140;
+for (let i = 0; i < N; i++) {
+  const p = path.getPoint(i / N), q = path.getPoint((i + 1) / N);
+  const s = L.box(1.6, 0.1, p.distanceTo(q) + 0.2, 0xe8d29a, { outline: 0 });
+  s.position.copy(p).lerp(q, 0.5); s.lookAt(q.x, s.position.y, q.z); scene.add(s);
+}
+// lối mờ tới map ẩn
+const dashed = (a, b) => { for (let t = 0; t <= 1; t += 0.08) { const d = L.box(0.7, 0.1, 0.7, 0x2ee6c8, { outline: 0, opts: { emissive: 0x2ee6c8, emissiveIntensity: 0.4 } }); d.position.set(a[0] + (b[0] - a[0]) * t, 1.12, a[1] + (b[1] - a[1]) * t); scene.add(d); } };
+dashed([-22, 12], R.bamboo); dashed([18, 10], [37, 19]); dashed([12, -4], R.himeji);
+// cổng: 25 bài N4, mỗi vùng 4 lính + 1 boss
+const segs = [[0.17, 0.33], [0.36, 0.52], [0.55, 0.68], [0.7, 0.86], [0.88, 0.99]];
+segs.forEach(([a, b]) => { for (let k = 0; k < 5; k++) { const t = a + (b - a) * (k / 4); const p = path.getPoint(t); scene.add(L.at(L.gate(k === 4 ? 'boss' : k === 3 ? 'elite' : 'minion', 1.1), p.x + 1.4, 1.1, p.z + 0.6)); } });
+for (let k = 0; k < 5; k++) { const p = path.getPoint(0.02 + k * 0.028); scene.add(L.at(L.gate('minion', 0.9), p.x, 1.1, p.z - 1.6)); }
+// Làng khởi đầu: nhà gassho
+for (const [x, z, r] of [[-37, 13, 0.3], [-33, 12, -0.2], [-36, 19, 0.1], [-31, 19, 0.5], [-39, 17, 0]]) { const h = L.gassho(1.3); h.rotation.y = r; scene.add(L.at(h, x, 1.1, z)); }
+// Kyoto: Kinkaku-ji, chuỗi torii Fushimi Inari, chùa tháp
+scene.add(L.at(L.goldenPavilion(1.2), -20, 1.1, 10));
+const pond = new THREE.Mesh(new THREE.CircleGeometry(2.6, 30), L.toon(0x5ab8ee)); pond.rotation.x = -Math.PI / 2; pond.position.set(-20, 1.11, 13.5); scene.add(pond);
+for (let i = 0; i < 9; i++) { const t = L.torii(0xf0532e, 0.8); t.rotation.y = 0.3; scene.add(L.at(t, -13 + i * 0.35, 1.1, 8 + i * 1.1)); }
+scene.add(L.at(L.pagoda(5, 0xc8462e, 0x3a3f4a, 1.2), -24, 1.1, 15));
+for (const [x, z] of [[-15, 17], [-11, 12], [-22, 18], [-18, 6]]) scene.add(L.at(L.sakura(1.4), x, 1.1, z));
+// Nara: Todai-ji + hươu
+scene.add(L.at(L.bigHall(1.3), 0, 1.1, 16));
+scene.add(L.at(L.pagoda(5, 0x8a5a3a, 0x3a3226, 1.0), 5, 1.1, 22));
+for (const [x, z, r] of [[-3, 21, 0.5], [-1, 23, 2], [3, 19, -1], [-5, 18, 1.2]]) { const d = L.deer(1.3); d.rotation.y = r; scene.add(L.at(d, x, 1.1, z)); }
+for (const [x, z] of [[-6, 23], [6, 17]]) scene.add(L.at(L.pine(1.5), x, 1.1, z));
+// Osaka: thành + phố
+scene.add(L.at(L.castle(1.3), 18, 1.1, 10));
+for (const [x, z, c] of [[12, 15, 0x7a4b2a], [13.8, 16, 0x8a3a2a], [15.6, 16.5, 0x6a5a4a], [20, 15, 0x7a4b2a]]) scene.add(L.at(L.machiya(c, 1.1), x, 1.1, z));
+// Tokyo: tháp Tokyo, chùa Senso-ji, nhà
+scene.add(L.at(L.tokyoTower(1.3), 14, 1.1, -9));
+scene.add(L.at(L.pagoda(5, 0xd8402e, 0x3a3f4a, 1.0), 6, 1.1, -3));
+const kami = L.torii(0xd8402e, 1.1); scene.add(L.at(kami, 7, 1.1, 0));
+for (const [x, z] of [[4, -8], [8, -10], [11, -3], [15, -2], [17, -6]]) { const b = L.box(1.4, 1.5 + Math.random() * 2, 1.4, [0xb8c4d8, 0xd8dce8, 0x9aaccc][Math.floor(Math.random() * 3)]); b.position.set(x, 1.1 + b.geometry.parameters.height / 2, z); scene.add(b); }
+// Phú Sĩ + đền Chureito
+scene.add(L.at(L.fuji(2.8), -10, 0.3, -30));
+scene.add(L.at(L.pagoda(5, 0xd8402e, 0x3a3f4a, 1.2), -3, 1.1, -14));
+for (const [x, z] of [[-6, -12], [0, -16], [-12, -13]]) scene.add(L.at(L.sakura(1.3), x, 1.1, z));
+// map ẩn
+for (let i = 0; i < 12; i++) scene.add(L.at(L.bamboo(1.2), R.bamboo[0] + (Math.random() - 0.5) * 9, 1.1, R.bamboo[1] + (Math.random() - 0.5) * 8));
+scene.add(L.at(L.gate('hidden', 1.3), R.bamboo[0] + 1, 1.1, R.bamboo[1] + 2));
+const islet = new THREE.Mesh(new THREE.CylinderGeometry(4, 4.4, 1, 32), L.toon(0x8fd16a)); islet.position.set(46, 0.4, 16); scene.add(islet);
+scene.add(L.at(L.machiya(0xd8402e, 1.4), 46, 0.9, 15));
+scene.add(L.at(L.floatingTorii(1.3), 40, 0, 21));
+scene.add(L.at(L.gate('hidden', 1.3), 45, 0.9, 18));
+const hm = L.castle(1.1); scene.add(L.at(hm, R.himeji[0], 1.1, R.himeji[1]));
+for (let i = 0; i < 10; i++) { const c = L.ball(1.2 + Math.random(), 0xffffff, { outline: 0, opts: { transparent: true, opacity: 0.75 } }); c.position.set(R.himeji[0] + (Math.random() - 0.5) * 10, 2 + Math.random() * 2, R.himeji[1] + (Math.random() - 0.5) * 8); scene.add(c); }
+scene.add(L.at(L.gate('hidden', 1.3), R.himeji[0] - 3, 1.1, R.himeji[1] + 3));
+// cây rải rác
+for (let i = 0; i < 70; i++) { const a = Math.random() * Math.PI * 2, r = 25 + Math.random() * 14; const x = Math.cos(a) * r * 1.12, z = Math.sin(a) * r * 0.74; if (Math.hypot(x - 4, z - 6) < 10) continue; scene.add(L.at(Math.random() < 0.7 ? L.pine(1 + Math.random() * 0.6) : L.sakura(1.1), x, 1.05, z)); }
+// nhân vật trên đường
+const hero = L.chibi({ style: 'ponytail', outfit: 'school', girl: true, hair: 0x3a2a5a, top: 0xf6f6f6, bottom: 0x2c3e75 });
+hero.rotation.y = 0.8; scene.add(L.at(hero, -27, 1.1, 18)); hero.scale.setScalar(1.6);
+renderer.render(scene, camera);
+const v = (x, y, z) => new THREE.Vector3(x, y, z);
+L.label(camera, renderer, v(-35, 6, 15), 'Làng Khởi Đầu<small>Shirakawa-go · Ôn N5 (5 ải)</small>', 'start');
+L.label(camera, renderer, v(-17, 7, 11), 'Kyoto<small>Kinkaku-ji · Fushimi Inari · Bài 26–30</small>');
+L.label(camera, renderer, v(0, 7, 15), 'Nara<small>Tōdai-ji · Công viên hươu · Bài 31–35</small>');
+L.label(camera, renderer, v(19, 10, 9), 'Osaka<small>Thành Osaka · Bài 36–40</small>');
+L.label(camera, renderer, v(16, 13, -11), 'Tokyo<small>Asakusa · Tháp Tokyo · Bài 41–45</small>');
+L.label(camera, renderer, v(-10, 16, -28), 'Núi Phú Sĩ<small>Đền Chūreitō · Bài 46–50 · Boss cuối</small>', 'boss');
+L.label(camera, renderer, v(-33, 6, -5), '❓ Rừng tre Arashiyama<small>Map ẩn · Test DỄ</small>', 'hidden');
+L.label(camera, renderer, v(44, 6, 17), '❓ Cổng nổi Itsukushima<small>Map ẩn · Test VỪA</small>', 'hidden');
+L.label(camera, renderer, v(31, 12, -23), '❓ Thành Himeji trong sương<small>Map ẩn · Test KHÓ</small>', 'hidden');
+document.getElementById('ui').insertAdjacentHTML('beforeend', `<div class="title"><h1>🗾 Bản đồ thế giới</h1><p>Phác thảo sơ bộ · đi từ Làng Khởi Đầu tới đỉnh Phú Sĩ</p></div>
+<div class="legend"><div><span class="dot" style="background:#4d8dff"></span>Ải lính thường: mỗi mẫu ngữ pháp</div><div><span class="dot" style="background:#b46cff"></span>Ải tinh anh: từ vựng của bài</div><div><span class="dot" style="background:#ff4d5e"></span>Ải boss: đọc hiểu + ôn cả bài</div><div><span class="dot" style="background:#2ee6c8"></span>Map ẩn: bài test 3 mức Dễ/Vừa/Khó</div></div>`);
+window.done = true;
+</script></body></html>

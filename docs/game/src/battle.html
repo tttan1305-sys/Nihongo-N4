@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>
+body{margin:0;overflow:hidden;font-family:'DejaVu Sans','IPAPGothic','Noto Color Emoji',sans-serif;background:#000}
+#ui{position:absolute;inset:0;pointer-events:none}
+.lbl{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;
+ background:rgba(14,22,52,.86);color:#fff;border:2px solid #4d8dff;border-radius:12px;padding:5px 12px;font-size:17px;font-weight:700;box-shadow:0 0 14px rgba(77,141,255,.6)}
+.lbl small{display:block;font-size:13px;font-weight:500;color:#bcd0ff}
+.lbl.hidden{border-color:#2ee6c8;border-style:dashed;box-shadow:0 0 14px rgba(46,230,200,.7)}
+.lbl.boss{border-color:#ff4d5e;box-shadow:0 0 14px rgba(255,77,94,.7)}
+.lbl.start{border-color:#ffb547}
+.title{position:absolute;left:24px;top:20px;color:#fff;background:rgba(14,22,52,.88);border-radius:16px;padding:12px 20px;border:2px solid #ffb547}
+.title h1{margin:0;font-size:28px}.title p{margin:4px 0 0;font-size:15px;color:#cfdcff}
+.legend{position:absolute;right:20px;bottom:20px;background:rgba(14,22,52,.9);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.7;border:1px solid #2a3b6e}
+.dot{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+.card{position:absolute;white-space:nowrap;color:#fff;font-size:15px;text-align:center;background:rgba(14,22,52,.85);border-radius:12px;padding:6px 12px;transform:translateX(-50%);border:1px solid #2a3b6e}
+.card b{display:block;font-size:18px}
+</style></head><body><div id="ui"></div>
+
+<style>
+.panel{position:absolute;left:50%;transform:translateX(-50%);bottom:24px;width:900px;background:rgba(14,22,52,.94);border:2px solid #4d8dff;border-radius:18px;padding:18px 22px;color:#fff}
+.q{font-size:30px;font-weight:700;margin-bottom:4px}.q small{display:block;font-size:15px;color:#bcd0ff;font-weight:500}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.opt{background:#1b2c5c;border:2px solid #2a3b6e;border-radius:12px;padding:10px 14px;font-size:22px}
+.opt.ok{border-color:#3ad87a;background:#173f3a}
+.hp{position:absolute;color:#fff;font-weight:700;font-size:16px;background:rgba(14,22,52,.88);border-radius:12px;padding:8px 14px}
+.hp .bar{display:inline-block;width:220px;height:14px;border-radius:7px;background:#2a3b6e;vertical-align:middle;margin-left:8px;overflow:hidden}
+.hp .bar i{display:block;height:100%}
+.dmg{position:absolute;color:#ffe23a;font-size:44px;font-weight:900;text-shadow:0 0 10px #ff4d5e}
+</style>
+<script type="module">
+import * as THREE from 'three';
+import * as L from './lib.js';
+const { renderer, scene } = L.stage({ w: 1600, h: 1000, bg: 0x6a3a6a, fog: false });
+const camera = new THREE.PerspectiveCamera(40, 1.6, 0.5, 200);
+camera.position.set(0, 3.4, 9.5);
+camera.lookAt(0, 2.4, 0);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(30, 60), L.toon(0xd8c8a8)); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+scene.add(L.at(L.torii(0xf0532e, 2.6), 0, 0, -6));
+for (const x of [-7, 7]) scene.add(L.at(L.sakura(3), x, 0, -5));
+for (const x of [-3.5, 3.5]) scene.add(L.at(L.lantern(2), x, 0, -3));
+const boss = L.oni({ skin: 0xd83a3a, size: 1.5, horns: 2, belt: 0xe8a020, boss: true }); boss.rotation.y = -0.15; scene.add(L.at(boss, 1.6, 0, -1));
+const hero = L.chibi({ style: 'ponytail', outfit: 'school', girl: true, hair: 0x3a2a5a, top: 0xf6f6f6, bottom: 0x2c3e75, accent: 0xe0403a, eye: 0x7a4ad8 });
+hero.rotation.y = 0.6; hero.scale.setScalar(1.1); scene.add(L.at(hero, -2.6, 0, 2));
+const slash = new THREE.Mesh(new THREE.TorusGeometry(1.0, 0.07, 8, 30, Math.PI * 0.9), new THREE.MeshBasicMaterial({ color: 0xffe23a })); slash.rotation.set(0, 0, 0.6); scene.add(L.at(slash, 1.3, 2.4, 0));
+renderer.render(scene, camera);
+document.getElementById('ui').insertAdjacentHTML('beforeend', `
+<div class="hp" style="left:20px;top:112px">Bạn ❤️ <span class="bar"><i style="width:75%;background:#3ad87a"></i></span></div>
+<div class="hp" style="right:20px;top:18px">👹 Đại quỷ Oni · Boss Bài 26 <span class="bar"><i style="width:40%;background:#ff4d5e"></i></span></div>
+<div class="dmg" style="left:930px;top:200px">-25!</div>
+<div class="panel"><div class="q">どうして<ruby>遅<rt>おく</rt></ruby>れた＿＿か。<small>Câu 6/10 · Chọn từ đúng điền vào chỗ trống</small></div>
+<div class="opts"><div class="opt ok">A. んです ✓</div><div class="opt">B. のです</div><div class="opt">C. ですが</div><div class="opt">D. たら</div></div></div>
+<div class="title" style="border-color:#ff4d5e"><h1 style="font-size:22px">⚔️ Đánh boss = làm bài</h1><p>Trả lời đúng: chém boss · sai: bị đánh mất máu</p></div>`);
+window.done = true;
+</script></body></html>

@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>
+body{margin:0;overflow:hidden;font-family:'DejaVu Sans','IPAPGothic','Noto Color Emoji',sans-serif;background:#000}
+#ui{position:absolute;inset:0;pointer-events:none}
+.lbl{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;
+ background:rgba(14,22,52,.86);color:#fff;border:2px solid #4d8dff;border-radius:12px;padding:5px 12px;font-size:17px;font-weight:700;box-shadow:0 0 14px rgba(77,141,255,.6)}
+.lbl small{display:block;font-size:13px;font-weight:500;color:#bcd0ff}
+.lbl.hidden{border-color:#2ee6c8;border-style:dashed;box-shadow:0 0 14px rgba(46,230,200,.7)}
+.lbl.boss{border-color:#ff4d5e;box-shadow:0 0 14px rgba(255,77,94,.7)}
+.lbl.start{border-color:#ffb547}
+.title{position:absolute;left:24px;top:20px;color:#fff;background:rgba(14,22,52,.88);border-radius:16px;padding:12px 20px;border:2px solid #ffb547}
+.title h1{margin:0;font-size:28px}.title p{margin:4px 0 0;font-size:15px;color:#cfdcff}
+.legend{position:absolute;right:20px;bottom:20px;background:rgba(14,22,52,.9);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.7;border:1px solid #2a3b6e}
+.dot{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+.card{position:absolute;white-space:nowrap;color:#fff;font-size:15px;text-align:center;background:rgba(14,22,52,.85);border-radius:12px;padding:6px 12px;transform:translateX(-50%);border:1px solid #2a3b6e}
+.card b{display:block;font-size:18px}
+</style></head><body><div id="ui"></div>
+
+<style>
+.hud{position:absolute;color:#fff}
+.joy{left:40px;bottom:40px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.4)}
+.joy::after{content:'';position:absolute;left:52px;top:30px;width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.55)}
+.btn{right:44px;bottom:50px;width:110px;height:110px;border-radius:50%;background:#ff4d5e;border:4px solid #fff;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 0 20px #ff4d5e}
+.top{left:20px;top:18px;background:rgba(14,22,52,.88);border-radius:14px;padding:10px 16px;font-size:16px;border:1px solid #2a3b6e}
+.bar{display:inline-block;width:160px;height:12px;border-radius:6px;background:#2a3b6e;vertical-align:middle;margin-left:8px;overflow:hidden}
+.bar i{display:block;height:100%}
+.quest{right:20px;top:18px;width:330px;background:rgba(14,22,52,.88);border-radius:14px;padding:12px 16px;font-size:15px;border:1px solid #2a3b6e;line-height:1.5}
+.bubble{position:absolute;transform:translate(-50%,-100%);background:#fff;color:#1a1426;border-radius:14px;padding:8px 14px;font-size:16px;font-weight:700;white-space:nowrap}
+.mini{right:20px;bottom:190px;width:180px;height:130px;border-radius:12px;background:rgba(14,22,52,.88);border:1px solid #2a3b6e;font-size:12px;padding:6px 10px}
+</style>
+<script type="module">
+import * as THREE from 'three';
+import * as L from './lib.js';
+Math.random = (() => { let s = 11; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+const { renderer, scene } = L.stage({ w: 1600, h: 1000, bg: 0xffd6b0 });
+scene.fog = new THREE.Fog(0xffd6b0, 30, 90);
+const camera = new THREE.PerspectiveCamera(45, 1.6, 0.5, 300);
+camera.position.set(-4, 9, 15);
+camera.lookAt(0, 1.2, 0);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), L.toon(0x9ed27a)); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+// đường đá + hàng torii Fushimi Inari
+for (let z = 6; z > -40; z -= 1.2) { const s = L.box(3.2, 0.08, 1.1, 0xd8c8a8, { outline: 0 }); s.position.set(0, 0.04, z); scene.add(s); }
+for (let i = 0; i < 16; i++) scene.add(L.at(L.torii(0xf0532e, 1.5), 0, 0, -6 - i * 2.2));
+// nhà Kyoto hai bên
+for (let i = 0; i < 5; i++) { for (const x of [-6.5, 6.5]) { const h = L.machiya([0x7a4b2a, 0x6a3a22, 0x8a5a3a][i % 3], 2.0); h.rotation.y = x < 0 ? Math.PI / 2 : -Math.PI / 2; scene.add(L.at(h, x, 0, 4 - i * 4.5)); } }
+for (const [x, z] of [[-3.6, 3], [3.6, 0], [-3.8, -3], [3.8, -8]]) scene.add(L.at(L.lantern(1.6), x, 0, z));
+for (const [x, z] of [[-9, -2], [9, -12], [-10, -14], [10, 2], [-12, 6]]) scene.add(L.at(L.sakura(2.4), x, 0, z));
+scene.add(L.at(L.pagoda(5, 0xc8462e, 0x3a3f4a, 2.6), -14, 0, -26));
+scene.add(L.at(L.goldenPavilion(2.0), 16, 0, -24));
+// cánh hoa rơi
+for (let i = 0; i < 60; i++) { const p = new THREE.Mesh(new THREE.CircleGeometry(0.08, 6), new THREE.MeshBasicMaterial({ color: 0xffb8d0, side: THREE.DoubleSide })); p.position.set((Math.random() - 0.5) * 24, Math.random() * 7, (Math.random() - 0.7) * 20); p.rotation.set(Math.random() * 3, Math.random() * 3, 0); scene.add(p); }
+// nhân vật + quái + cổng ải
+const hero = L.chibi({ style: 'ponytail', outfit: 'school', girl: true, hair: 0x3a2a5a, top: 0xf6f6f6, bottom: 0x2c3e75, accent: 0xe0403a, eye: 0x7a4ad8 });
+hero.rotation.y = Math.PI + 0.35; scene.add(L.at(hero, -0.6, 0, 3));
+const oni = L.oni({ skin: 0x4a8ae8, size: 0.95 }); oni.rotation.y = 0.2; scene.add(L.at(oni, 1.2, 0, -2.5));
+scene.add(L.at(L.gate('minion', 1.2), 2.8, 0, -1.2));
+const oni2 = L.oni({ skin: 0x4ac878, size: 0.85 }); oni2.rotation.y = -0.3; scene.add(L.at(oni2, -1.6, 0, -9));
+const fox = L.kitsune({ size: 1.1 }); scene.add(L.at(fox, 1.0, 0, -15));
+renderer.render(scene, camera);
+const proj = (x, y, z) => { const v = new THREE.Vector3(x, y, z).project(camera); return [(v.x + 1) * 800, (1 - v.y) * 500]; };
+const [bx, by] = proj(1.2, 3.1, -2.5);
+const [hx, hy] = proj(-0.6, 2.55, 3);
+const ui = document.getElementById('ui');
+ui.insertAdjacentHTML('beforeend', `
+<div class="bubble" style="left:${bx}px;top:${by}px">⚔️ Ải 26-1 · ～んです</div>
+<div class="bubble" style="left:${hx}px;top:${hy}px;background:#4d8dff;color:#fff">Bạn</div>
+<div class="hud top">❤️ Máu <span class="bar"><i style="width:80%;background:#ff4d5e"></i></span><br>⭐ Lv.3 · 452 XP <span class="bar"><i style="width:90%;background:#ffb547"></i></span></div>
+<div class="hud quest"><b>📜 Nhiệm vụ · Kyoto (Bài 26)</b><br>✅ Ải 1: 普通形 + んです<br>⬜ Ải 2: ～んですが、Vていただけませんか<br>⬜ Ải 3: 疑問詞 + Vたらいいですか<br>⬜ Tinh anh: Từ vựng bài 26<br>🔒 Boss: Đọc hiểu bài 26</div>
+<div class="hud joy"></div>
+<div class="hud btn">Đánh</div>
+<div class="title" style="left:50%;transform:translateX(-50%);top:auto;bottom:28px;text-align:center"><h1 style="font-size:22px">🎮 Màn chơi: khám phá Kyoto</h1><p>Cần điều khiển để đi lại · chạm quái để vào ải · cổng torii Fushimi Inari, Kinkaku-ji, chùa tháp</p></div>`);
+window.done = true;
+</script></body></html>

@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>
+body{margin:0;overflow:hidden;font-family:'DejaVu Sans','IPAPGothic','Noto Color Emoji',sans-serif;background:#000}
+#ui{position:absolute;inset:0;pointer-events:none}
+.lbl{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;
+ background:rgba(14,22,52,.86);color:#fff;border:2px solid #4d8dff;border-radius:12px;padding:5px 12px;font-size:17px;font-weight:700;box-shadow:0 0 14px rgba(77,141,255,.6)}
+.lbl small{display:block;font-size:13px;font-weight:500;color:#bcd0ff}
+.lbl.hidden{border-color:#2ee6c8;border-style:dashed;box-shadow:0 0 14px rgba(46,230,200,.7)}
+.lbl.boss{border-color:#ff4d5e;box-shadow:0 0 14px rgba(255,77,94,.7)}
+.lbl.start{border-color:#ffb547}
+.title{position:absolute;left:24px;top:20px;color:#fff;background:rgba(14,22,52,.88);border-radius:16px;padding:12px 20px;border:2px solid #ffb547}
+.title h1{margin:0;font-size:28px}.title p{margin:4px 0 0;font-size:15px;color:#cfdcff}
+.legend{position:absolute;right:20px;bottom:20px;background:rgba(14,22,52,.9);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.7;border:1px solid #2a3b6e}
+.dot{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+.card{position:absolute;white-space:nowrap;color:#fff;font-size:15px;text-align:center;background:rgba(14,22,52,.85);border-radius:12px;padding:6px 12px;transform:translateX(-50%);border:1px solid #2a3b6e}
+.card b{display:block;font-size:18px}
+</style></head><body><div id="ui"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import * as L from './lib.js';
+const { renderer, scene } = L.stage({ w: 1600, h: 1000, bg: 0x1b2c5c, fog: false });
+const camera = new THREE.PerspectiveCamera(30, 1.6, 1, 200);
+camera.position.set(0, 3.4, 15.2);
+camera.lookAt(0, 1.45, 0);
+const floor = new THREE.Mesh(new THREE.CircleGeometry(30, 60), L.toon(0x24376e)); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+const list = [
+  [{ style: 'ponytail', outfit: 'school', girl: true, hair: 0x3a2a5a, top: 0xf6f6f6, bottom: 0x2c3e75, accent: 0xe0403a, eye: 0x7a4ad8 }, 'Học sinh', 'Tóc đuôi ngựa · đồng phục thủy thủ'],
+  [{ style: 'spiky', outfit: 'school', hair: 0xf0b030, top: 0x2c3e75, bottom: 0x2c3e75, accent: 0xe8b931, eye: 0x2a9ad8 }, 'Học sinh nam', 'Tóc dựng · áo gakuran'],
+  [{ style: 'twin', outfit: 'kimono', girl: true, hair: 0xf28ab8, top: 0x4aa8e0, accent: 0xf2c230, eye: 0xd84a7a }, 'Yukata', 'Tóc hai bím · yukata lễ hội'],
+  [{ style: 'short', outfit: 'ninja', hair: 0x2a2a3a, top: 0x3a3a52, accent: 0xd83a3a, eye: 0xd8402a }, 'Ninja', 'Khăn che mặt · khăn quàng đỏ'],
+  [{ style: 'long', outfit: 'samurai', girl: true, hair: 0x6ad8c8, top: 0xf6f4ee, bottom: 0x3a4a9a, accent: 0x9a3a4a, eye: 0x2ab89a }, 'Samurai', 'Tóc dài · hakama + kiếm'],
+];
+list.forEach(([o, , ], i) => { const c = L.chibi(o); c.scale.setScalar(1.25); c.rotation.y = -0.25 + i * 0.12; scene.add(L.at(c, (i - 2) * 2.75, 0, 0)); 
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.85, 0.04, 8, 40), new THREE.MeshBasicMaterial({ color: 0x4d8dff })); ring.rotation.x = Math.PI / 2; scene.add(L.at(ring, (i - 2) * 2.75, 0.02, 0)); });
+renderer.render(scene, camera);
+list.forEach(([, t, d], i) => { const v = new THREE.Vector3((i - 2) * 2.75, -0.15, 0).project(camera); document.getElementById('ui').insertAdjacentHTML('beforeend', `<div class="card" style="left:${(v.x + 1) * 800}px;top:${(1 - v.y) * 500 + 6}px"><b>${t}</b>${d}</div>`); });
+document.getElementById('ui').insertAdjacentHTML('beforeend', `<div class="title"><h1>🎨 Nhân vật chính · tùy biến</h1><p>Phong cách anime chibi 3D · chọn tóc, màu tóc, màu mắt, trang phục, phụ kiện</p></div>
+<div class="legend" style="left:20px;right:auto"><b>Tùy biến:</b> Kiểu tóc (ngắn, dựng, đuôi ngựa, hai bím, dài) · Màu tóc · Màu mắt · Trang phục (đồng phục, yukata, ninja, samurai) · Phụ kiện (nơ, kẹp tóc, kiếm)<br>Trang phục mới mở khóa khi thắng boss mỗi vùng.</div>`);
+window.done = true;
+</script></body></html>

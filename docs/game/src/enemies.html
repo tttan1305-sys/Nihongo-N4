@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<style>
+body{margin:0;overflow:hidden;font-family:'DejaVu Sans','IPAPGothic','Noto Color Emoji',sans-serif;background:#000}
+#ui{position:absolute;inset:0;pointer-events:none}
+.lbl{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;
+ background:rgba(14,22,52,.86);color:#fff;border:2px solid #4d8dff;border-radius:12px;padding:5px 12px;font-size:17px;font-weight:700;box-shadow:0 0 14px rgba(77,141,255,.6)}
+.lbl small{display:block;font-size:13px;font-weight:500;color:#bcd0ff}
+.lbl.hidden{border-color:#2ee6c8;border-style:dashed;box-shadow:0 0 14px rgba(46,230,200,.7)}
+.lbl.boss{border-color:#ff4d5e;box-shadow:0 0 14px rgba(255,77,94,.7)}
+.lbl.start{border-color:#ffb547}
+.title{position:absolute;left:24px;top:20px;color:#fff;background:rgba(14,22,52,.88);border-radius:16px;padding:12px 20px;border:2px solid #ffb547}
+.title h1{margin:0;font-size:28px}.title p{margin:4px 0 0;font-size:15px;color:#cfdcff}
+.legend{position:absolute;right:20px;bottom:20px;background:rgba(14,22,52,.9);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.7;border:1px solid #2a3b6e}
+.dot{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-2px}
+.card{position:absolute;white-space:nowrap;color:#fff;font-size:15px;text-align:center;background:rgba(14,22,52,.85);border-radius:12px;padding:6px 12px;transform:translateX(-50%);border:1px solid #2a3b6e}
+.card b{display:block;font-size:18px}
+</style></head><body><div id="ui"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import * as L from './lib.js';
+const { renderer, scene } = L.stage({ w: 1600, h: 1000, bg: 0x2a1530, fog: false });
+const camera = new THREE.PerspectiveCamera(32, 1.6, 1, 200);
+camera.position.set(0, 5.2, 20);
+camera.lookAt(0, 2.3, 0);
+const floor = new THREE.Mesh(new THREE.CircleGeometry(40, 60), L.toon(0x3a2040)); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+const xs = [-6.3, -3.0, 0.6, 5.6];
+const a = L.oni({ skin: 0x4a8ae8, size: 0.85, horns: 1, belt: 0xf2c230 }); a.rotation.y = 0.3; scene.add(L.at(a, xs[0], 0, 0));
+const b = L.kitsune({ size: 1.25 }); b.rotation.y = 0.15; scene.add(L.at(b, xs[1], 0, 0));
+const c = L.oni({ skin: 0xd83a3a, size: 1.75, horns: 2, belt: 0xe8a020, boss: true }); c.rotation.y = -0.1; scene.add(L.at(c, xs[2], 0, 0));
+const d = L.dragon({ size: 1.05 }); d.rotation.y = -0.6; scene.add(L.at(d, xs[3], 0, 0));
+const glow = (x, col, r) => { const m = new THREE.Mesh(new THREE.TorusGeometry(r, 0.05, 8, 48), new THREE.MeshBasicMaterial({ color: col })); m.rotation.x = Math.PI / 2; scene.add(L.at(m, x, 0.03, 0)); };
+glow(xs[0], 0x4d8dff, 0.9); glow(xs[1], 0xb46cff, 1.1); glow(xs[2], 0xff4d5e, 1.6); glow(xs[3], 0xffb547, 2.0);
+renderer.render(scene, camera);
+const info = [
+  ['Lính thường', 'Tiểu quỷ Oni', 'Mỗi mẫu ngữ pháp · 5–8 câu hỏi', '#4d8dff'],
+  ['Lính tinh anh', 'Kiếm sĩ Cáo (Kitsune)', 'Từ vựng của bài · flashcard tính giờ', '#b46cff'],
+  ['Boss vùng', 'Đại quỷ Oni', 'Đọc hiểu + ôn cả bài · có thanh máu', '#ff4d5e'],
+  ['Boss cuối', 'Rồng thần Ryūjin', 'Đỉnh Phú Sĩ · ôn toàn bộ N4', '#ffb547'],
+];
+info.forEach(([t, n, d, col], i) => { const v = new THREE.Vector3(xs[i], -0.2, 0).project(camera); document.getElementById('ui').insertAdjacentHTML('beforeend', `<div class="card" style="left:${(v.x + 1) * 800}px;top:${(1 - v.y) * 500 + 6}px;border-color:${col}"><b style="color:${col}">${t}</b>${n}<br><small style="color:#bcd0ff">${d}</small></div>`); });
+document.getElementById('ui').insertAdjacentHTML('beforeend', `<div class="title" style="border-color:#ff4d5e"><h1>👹 Quái trong các ải</h1><p>Từ lính thường đến boss · trả lời đúng để tấn công, sai thì mất máu</p></div>`);
+window.done = true;
+</script></body></html>
