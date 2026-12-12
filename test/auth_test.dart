@@ -56,10 +56,39 @@ void main() {
     'chưa nối Firebase thì vào thẳng trang chủ, không có nút tài khoản',
     (tester) async {
       await pumpApp(tester, NoAuthService());
-      expect(find.text('Lộ trình N4'), findsOneWidget);
+      expect(find.text('Trình độ'), findsOneWidget);
       expect(find.byKey(const ValueKey('account')), findsNothing);
     },
   );
+
+  testWidgets('tab trình độ N3 mở Tổng hợp N3', (tester) async {
+    final progress = await pumpApp(tester, NoAuthService());
+    final tab = find.byKey(const ValueKey('level-tab-N3'));
+    await tester.ensureVisible(tab);
+    await tester.tap(tab);
+    await tester.pump();
+    expect(progress.studyLevel, 'N3');
+    final grammar = find.byKey(const ValueKey('level-n3-grammar'));
+    for (var i = 0; i < 40 && grammar.evaluate().isEmpty; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pump();
+    }
+    await tester.ensureVisible(grammar);
+    await tester.tap(grammar);
+    for (
+      var i = 0;
+      i < 20 && find.text('Tổng hợp N3').evaluate().isEmpty;
+      i++
+    ) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.text('Tổng hợp N3'), findsOneWidget);
+  });
 
   testWidgets('đăng nhập Google rồi đăng xuất', (tester) async {
     final auth = FakeAuth();
@@ -68,7 +97,7 @@ void main() {
 
     await tester.tap(find.byKey(const ValueKey('google-sign-in')));
     await tester.pumpAndSettle();
-    expect(find.text('Lộ trình N4'), findsOneWidget);
+    expect(find.text('Trình độ'), findsOneWidget);
 
     await tester.tap(find.byKey(const ValueKey('account')));
     await tester.pumpAndSettle();
@@ -91,7 +120,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('guest')));
     await tester.pumpAndSettle();
     expect(progress.isGuest, isTrue);
-    expect(find.text('Lộ trình N4'), findsOneWidget);
+    expect(find.text('Trình độ'), findsOneWidget);
 
     // Từ menu tài khoản có thể quay lại màn hình đăng nhập.
     await tester.tap(find.byKey(const ValueKey('account')));

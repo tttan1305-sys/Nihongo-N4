@@ -1,9 +1,4099 @@
 {
  "sets": [
   {
+   "id": "form-masu",
+   "titleVi": "Thể ます",
+   "subtitleVi": "Chia ます, ません, ました, ませんでした",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-masu-01",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{手紙|てがみ}を（　）。",
+     "options": [
+      "{書|か}います",
+      "{書|か}きます",
+      "{書|か}かます",
+      "{書|か}くます"
+     ],
+     "answer": 1,
+     "fullJa": "{手紙|てがみ}を　{書|か}きます。",
+     "meaningVi": "Tôi viết thư.",
+     "explainVi": "{書|か}く là nhóm I đuôi く. Thể ます: đổi âm cuối sang hàng い (く → き) rồi thêm ます.",
+     "wrongVi": [
+      "Đổi く thành い là sai, hàng い của く là き.",
+      "",
+      "か là hàng あ, dùng cho thể ない (かかない), không dùng cho ます.",
+      "Không ghép ます vào thể từ điển."
+     ],
+     "tipVi": "Nhóm I: u → i + ます. かく → かきます."
+    },
+    {
+     "id": "form-masu-02",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{駅|えき}で　{友達|ともだち}を（　）。",
+     "options": [
+      "{待|ま}ちます",
+      "{待|ま}ます",
+      "{待|ま}ちいます",
+      "{待|ま}つます"
+     ],
+     "answer": 0,
+     "fullJa": "{駅|えき}で　{友達|ともだち}を　{待|ま}ちます。",
+     "meaningVi": "Tôi đợi bạn ở nhà ga.",
+     "explainVi": "{待|ま}つ là nhóm I đuôi つ. Hàng い của つ là ち → {待|ま}ちます.",
+     "wrongVi": [
+      "",
+      "Thiếu ち. Nhóm I không bỏ đuôi mà đổi đuôi.",
+      "Thừa い. Gốc ます chỉ là まち.",
+      "Không ghép ます vào thể từ điển."
+     ],
+     "tipVi": "つ → ち: まつ → まちます, もつ → もちます."
+    },
+    {
+     "id": "form-masu-03",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{毎晩|まいばん}　７{時|じ}に　うちへ（　）。",
+     "options": [
+      "{帰|かえ}るます",
+      "{帰|かえ}ます",
+      "{帰|かえ}ります",
+      "{帰|かえ}えます"
+     ],
+     "answer": 2,
+     "fullJa": "{毎晩|まいばん}　７{時|じ}に　うちへ　{帰|かえ}ります。",
+     "meaningVi": "Tối nào tôi cũng về nhà lúc 7 giờ.",
+     "explainVi": "{帰|かえ}る trông giống nhóm II (trước る là え) nhưng là nhóm I ngoại lệ. Vì vậy る đổi thành り: {帰|かえ}ります.",
+     "wrongVi": [
+      "Không ghép ます vào thể từ điển.",
+      "Bỏ る như nhóm II là sai, vì {帰|かえ}る là nhóm I.",
+      "",
+      "Không có dạng này. Cách viết đúng là かえります."
+     ],
+     "tipVi": "Nhóm I đội lốt nhóm II: かえる, はいる, はしる, しる, きる (cắt)."
+    },
+    {
+     "id": "form-masu-04",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{毎朝|まいあさ}　パンを（　）。",
+     "options": [
+      "{食|た}べるます",
+      "{食|た}びます",
+      "{食|た}べます",
+      "{食|た}べります"
+     ],
+     "answer": 2,
+     "fullJa": "{毎朝|まいあさ}　パンを　{食|た}べます。",
+     "meaningVi": "Mỗi sáng tôi ăn bánh mì.",
+     "explainVi": "{食|た}べる là nhóm II: chỉ cần bỏ る rồi thêm ます.",
+     "wrongVi": [
+      "Không ghép ます vào thể từ điển.",
+      "Không đổi べ thành び. Gốc giữ nguyên たべ.",
+      "",
+      "Nhóm II bỏ hẳn る, không đổi る thành り."
+     ],
+     "tipVi": "Nhóm II: bỏ る + ます. たべる → たべます, ねる → ねます."
+    },
+    {
+     "id": "form-masu-05",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{毎晩|まいばん}　テレビを（　）。",
+     "options": [
+      "{見|み}まです",
+      "{見|み}ます",
+      "{見|み}ります",
+      "{見|み}るます"
+     ],
+     "answer": 1,
+     "fullJa": "{毎晩|まいばん}　テレビを　{見|み}ます。",
+     "meaningVi": "Tối nào tôi cũng xem tivi.",
+     "explainVi": "{見|み}る là nhóm II (trước る là み, hàng い). Bỏ る, thêm ます → {見|み}ます.",
+     "wrongVi": [
+      "Không ghép です sau ます.",
+      "",
+      "Nhóm II không đổi る thành り.",
+      "Không ghép ます vào thể từ điển."
+     ],
+     "tipVi": "Động từ hai âm như みる, ねる, いる đều là nhóm II."
+    },
+    {
+     "id": "form-masu-06",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{夏|なつ}は　{海|うみ}で（　）。",
+     "options": [
+      "{泳|およ}ぎます",
+      "{泳|およ}ます",
+      "{泳|およ}ぎいます",
+      "{泳|およ}ぐます"
+     ],
+     "answer": 0,
+     "fullJa": "{夏|なつ}は　{海|うみ}で　{泳|およ}ぎます。",
+     "meaningVi": "Mùa hè tôi bơi ở biển.",
+     "explainVi": "{泳|およ}ぐ là nhóm I đuôi ぐ. Hàng い của ぐ là ぎ → {泳|およ}ぎます.",
+     "wrongVi": [
+      "",
+      "Thiếu ぎ. Nhóm I đổi đuôi chứ không bỏ.",
+      "Thừa い.",
+      "Không ghép ます vào thể từ điển."
+     ],
+     "tipVi": "ぐ → ぎ: およぐ → およぎます, いそぐ → いそぎます."
+    },
+    {
+     "id": "form-masu-07",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{日本語|にほんご}で（　）。",
+     "options": [
+      "{話|はな}します",
+      "{話|はな}ます",
+      "{話|はな}すます",
+      "{話|はな}ちます"
+     ],
+     "answer": 0,
+     "fullJa": "{日本語|にほんご}で　{話|はな}します。",
+     "meaningVi": "Tôi nói bằng tiếng Nhật.",
+     "explainVi": "{話|はな}す là nhóm I đuôi す. Hàng い của す là し → {話|はな}します.",
+     "wrongVi": [
+      "",
+      "Thiếu し.",
+      "Không ghép ます vào thể từ điển.",
+      "ち là hàng い của つ, không phải của す."
+     ],
+     "tipVi": "す → し: はなす → はなします, かす → かします."
+    },
+    {
+     "id": "form-masu-08",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{明日|あした}　{先生|せんせい}に（　）。",
+     "options": [
+      "{会|あ}ます",
+      "{会|あ}わます",
+      "{会|あ}います",
+      "{会|あ}うます"
+     ],
+     "answer": 2,
+     "fullJa": "{明日|あした}　{先生|せんせい}に　{会|あ}います。",
+     "meaningVi": "Ngày mai tôi gặp thầy giáo.",
+     "explainVi": "{会|あ}う là nhóm I đuôi う. Hàng い của う là い → {会|あ}います.",
+     "wrongVi": [
+      "Thiếu い.",
+      "わ là cách đổi của う trong thể ない (あわない), không dùng cho ます.",
+      "",
+      "Không ghép ます vào thể từ điển."
+     ],
+     "tipVi": "う → い: あう → あいます, かう → かいます."
+    },
+    {
+     "id": "form-masu-09",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{毎日|まいにち}　{宿題|しゅくだい}を（　）。",
+     "options": [
+      "するます",
+      "しります",
+      "さます",
+      "します"
+     ],
+     "answer": 3,
+     "fullJa": "{毎日|まいにち}　{宿題|しゅくだい}を　します。",
+     "meaningVi": "Hằng ngày tôi làm bài tập.",
+     "explainVi": "する là bất quy tắc (nhóm III). Thể ます là します.",
+     "wrongVi": [
+      "する không ghép thẳng với ます.",
+      "Không có り. Chỉ là し + ます.",
+      "さ là hàng あ, chia như nhóm I là sai.",
+      ""
+     ],
+     "tipVi": "する → します. Danh từ + する cũng vậy: {勉強|べんきょう}します."
+    },
+    {
+     "id": "form-masu-10",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "（Không đến）{明日|あした}は　{会社|かいしゃ}へ（　）。",
+     "options": [
+      "{来|き}ません",
+      "{来|く}ません",
+      "{来|こ}ません",
+      "{来|き}ませんです"
+     ],
+     "answer": 0,
+     "fullJa": "{明日|あした}は　{会社|かいしゃ}へ　{来|き}ません。",
+     "meaningVi": "Ngày mai tôi không đến công ty.",
+     "explainVi": "{来|く}る là bất quy tắc. Mọi dạng ます (ます, ません, ました, ませんでした) đều đọc là き.",
+     "wrongVi": [
+      "",
+      "く chỉ dùng ở thể từ điển くる.",
+      "こ chỉ dùng cho thể ない (こない), không dùng cho ません.",
+      "Không thêm です sau ません."
+     ],
+     "tipVi": "Có ます là đọc き: きます, きません, きました."
+    },
+    {
+     "id": "form-masu-11",
+     "covers": [
+      "masu"
+     ],
+     "coversVi": [
+      "Thể ます"
+     ],
+     "prompt": "{昨日|きのう}は　お{酒|さけ}を（　）。",
+     "options": [
+      "{飲|の}みませんでした",
+      "{飲|の}まなかったでした",
+      "{飲|の}みませんだった",
+      "{飲|の}みませんした"
+     ],
+     "answer": 0,
+     "fullJa": "{昨日|きのう}は　お{酒|さけ}を　{飲|の}みませんでした。",
+     "meaningVi": "Hôm qua tôi đã không uống rượu.",
+     "explainVi": "Quá khứ phủ định lịch sự: gốc ます + ませんでした. {飲|の}む → {飲|の}み → {飲|の}みませんでした.",
+     "wrongVi": [
+      "",
+      "なかった đã là quá khứ, không thêm でした.",
+      "Không trộn ません (lịch sự) với だった (thông thường).",
+      "Thiếu で. Đúng là ませんでした."
+     ],
+     "tipVi": "ません + でした = đã không. Học thuộc cả cụm ませんでした."
+    }
+   ]
+  },
+  {
+   "id": "form-te",
+   "titleVi": "Thể て",
+   "subtitleVi": "Đủ các đuôi う・つ・る, む・ぶ・ぬ, く, ぐ, す, いく, nhóm II, III",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-te-01",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "スーパーで　{野菜|やさい}を（　）、{料理|りょうり}を　{作|つく}ります。",
+     "options": [
+      "{買|か}いて",
+      "{買|か}って",
+      "{買|か}うて",
+      "{買|か}んで"
+     ],
+     "answer": 1,
+     "fullJa": "スーパーで　{野菜|やさい}を　{買|か}って、{料理|りょうり}を　{作|つく}ります。",
+     "meaningVi": "Tôi mua rau ở siêu thị rồi nấu ăn.",
+     "explainVi": "{買|か}う là nhóm I đuôi う. Đuôi う, つ, る chuyển sang thể て thành って.",
+     "wrongVi": [
+      "いて là của đuôi く.",
+      "",
+      "Không ghép て vào thể từ điển.",
+      "んで là của đuôi む, ぶ, ぬ."
+     ],
+     "tipVi": "う・つ・る → って."
+    },
+    {
+     "id": "form-te-02",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "ちょっと（　）ください。",
+     "options": [
+      "{立|た}ちて",
+      "{立|た}んで",
+      "{立|た}いて",
+      "{立|た}って"
+     ],
+     "answer": 3,
+     "fullJa": "ちょっと　{立|た}って　ください。",
+     "meaningVi": "Xin hãy đứng lên một chút.",
+     "explainVi": "{立|た}つ là nhóm I đuôi つ → って.",
+     "wrongVi": [
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      "んで là của đuôi む, ぶ, ぬ.",
+      "いて là của đuôi く.",
+      ""
+     ],
+     "tipVi": "つ → って: たつ → たって, まつ → まって."
+    },
+    {
+     "id": "form-te-03",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "{電車|でんしゃ}に（　）、{会社|かいしゃ}へ　{行|い}きます。",
+     "options": [
+      "{乗|の}りて",
+      "{乗|の}いて",
+      "{乗|の}って",
+      "{乗|の}んで"
+     ],
+     "answer": 2,
+     "fullJa": "{電車|でんしゃ}に　{乗|の}って、{会社|かいしゃ}へ　{行|い}きます。",
+     "meaningVi": "Tôi lên tàu điện rồi đi làm.",
+     "explainVi": "{乗|の}る là nhóm I đuôi る (trước る là お nên chắc chắn nhóm I) → って.",
+     "wrongVi": [
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      "いて là của đuôi く.",
+      "",
+      "んで là của đuôi む, ぶ, ぬ."
+     ],
+     "tipVi": "Trước る là âm a, u, o (のる, わかる, つくる) → chắc chắn nhóm I → って."
+    },
+    {
+     "id": "form-te-04",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "{今|いま}　{本|ほん}を（　）います。",
+     "options": [
+      "{読|よ}って",
+      "{読|よ}んで",
+      "{読|よ}みて",
+      "{読|よ}いで"
+     ],
+     "answer": 1,
+     "fullJa": "{今|いま}　{本|ほん}を　{読|よ}んで　います。",
+     "meaningVi": "Bây giờ tôi đang đọc sách.",
+     "explainVi": "{読|よ}む là nhóm I đuôi む → んで. Vて　います = đang làm.",
+     "wrongVi": [
+      "って là của đuôi う, つ, る.",
+      "",
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      "いで là của đuôi ぐ."
+     ],
+     "tipVi": "む・ぶ・ぬ → んで."
+    },
+    {
+     "id": "form-te-05",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "タクシーを（　）ください。",
+     "options": [
+      "{呼|よ}びて",
+      "{呼|よ}いで",
+      "{呼|よ}んで",
+      "{呼|よ}って"
+     ],
+     "answer": 2,
+     "fullJa": "タクシーを　{呼|よ}んで　ください。",
+     "meaningVi": "Xin hãy gọi taxi giúp tôi.",
+     "explainVi": "{呼|よ}ぶ là nhóm I đuôi ぶ → んで.",
+     "wrongVi": [
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      "いで là của đuôi ぐ.",
+      "",
+      "って là của đuôi う, つ, る."
+     ],
+     "tipVi": "ぶ → んで: よぶ → よんで, あそぶ → あそんで."
+    },
+    {
+     "id": "form-te-06",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "この　{虫|むし}は　もう（　）います。",
+     "options": [
+      "{死|し}いで",
+      "{死|し}にて",
+      "{死|し}って",
+      "{死|し}んで"
+     ],
+     "answer": 3,
+     "fullJa": "この　{虫|むし}は　もう　{死|し}んで　います。",
+     "meaningVi": "Con côn trùng này đã chết rồi.",
+     "explainVi": "{死|し}ぬ là động từ duy nhất đuôi ぬ, chia như む, ぶ → んで. Vて　います ở đây chỉ trạng thái (đã chết).",
+     "wrongVi": [
+      "いで là của đuôi ぐ.",
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      "って là của đuôi う, つ, る.",
+      ""
+     ],
+     "tipVi": "ぬ chỉ có しぬ. Nhớ cùng nhóm む・ぶ・ぬ → んで."
+    },
+    {
+     "id": "form-te-07",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "ここに　{名前|なまえ}を（　）ください。",
+     "options": [
+      "{書|か}んで",
+      "{書|か}って",
+      "{書|か}きて",
+      "{書|か}いて"
+     ],
+     "answer": 3,
+     "fullJa": "ここに　{名前|なまえ}を　{書|か}いて　ください。",
+     "meaningVi": "Xin hãy viết tên vào đây.",
+     "explainVi": "{書|か}く là nhóm I đuôi く → いて.",
+     "wrongVi": [
+      "んで là của đuôi む, ぶ, ぬ.",
+      "って là của đuôi う, つ, る.",
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      ""
+     ],
+     "tipVi": "く → いて (trừ いく → いって)."
+    },
+    {
+     "id": "form-te-08",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "ここで　{靴|くつ}を（　）ください。",
+     "options": [
+      "{脱|ぬ}いて",
+      "{脱|ぬ}んで",
+      "{脱|ぬ}ぎて",
+      "{脱|ぬ}いで"
+     ],
+     "answer": 3,
+     "fullJa": "ここで　{靴|くつ}を　{脱|ぬ}いで　ください。",
+     "meaningVi": "Xin hãy cởi giày ở đây.",
+     "explainVi": "{脱|ぬ}ぐ là nhóm I đuôi ぐ → いで (có dấu đục).",
+     "wrongVi": [
+      "いて là của đuôi く. Đuôi ぐ phải thành いで.",
+      "んで là của đuôi む, ぶ, ぬ.",
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      ""
+     ],
+     "tipVi": "ぐ có dấu đục → いで cũng có dấu đục."
+    },
+    {
+     "id": "form-te-09",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "ペンを（　）ください。",
+     "options": [
+      "{貸|か}して",
+      "{貸|か}しって",
+      "{貸|か}って",
+      "{貸|か}いて"
+     ],
+     "answer": 0,
+     "fullJa": "ペンを　{貸|か}して　ください。",
+     "meaningVi": "Xin hãy cho tôi mượn cây bút.",
+     "explainVi": "{貸|か}す là nhóm I đuôi す → して.",
+     "wrongVi": [
+      "",
+      "Thừa っ.",
+      "って là của đuôi う, つ, る.",
+      "いて là của đuôi く."
+     ],
+     "tipVi": "す → して: かす → かして."
+    },
+    {
+     "id": "form-te-10",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "{公園|こうえん}へ（　）、{散歩|さんぽ}します。",
+     "options": [
+      "{行|い}きて",
+      "{行|い}って",
+      "{行|い}んで",
+      "{行|い}いて"
+     ],
+     "answer": 1,
+     "fullJa": "{公園|こうえん}へ　{行|い}って、{散歩|さんぽ}します。",
+     "meaningVi": "Tôi đi đến công viên rồi đi dạo.",
+     "explainVi": "{行|い}く là ngoại lệ duy nhất của đuôi く: thể て là いって.",
+     "wrongVi": [
+      "Gốc ます + て chỉ dùng cho nhóm II.",
+      "",
+      "んで là của đuôi む, ぶ, ぬ.",
+      "Theo quy tắc く → いて sẽ ra いいて, nhưng {行|い}く là ngoại lệ."
+     ],
+     "tipVi": "いく → いって, いった, いったら: ngoại lệ duy nhất."
+    },
+    {
+     "id": "form-te-11",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "{日本語|にほんご}を（　）ください。",
+     "options": [
+      "{教|おし}えりて",
+      "{教|おし}んで",
+      "{教|おし}えって",
+      "{教|おし}えて"
+     ],
+     "answer": 3,
+     "fullJa": "{日本語|にほんご}を　{教|おし}えて　ください。",
+     "meaningVi": "Xin hãy dạy tôi tiếng Nhật.",
+     "explainVi": "{教|おし}える là nhóm II (trước る là え). Bỏ る rồi thêm て.",
+     "wrongVi": [
+      "Không giữ り. Nhóm II bỏ hẳn る.",
+      "Chia như nhóm I là sai.",
+      "Nhóm II không có âm ngắt っ.",
+      ""
+     ],
+     "tipVi": "Nhóm II: bỏ る + て. おしえる → おしえて."
+    },
+    {
+     "id": "form-te-12",
+     "covers": [
+      "te"
+     ],
+     "coversVi": [
+      "Thể て"
+     ],
+     "prompt": "{部屋|へや}を　{掃除|そうじ}（　）から、{出|で}かけます。",
+     "options": [
+      "すて",
+      "して",
+      "しって",
+      "さて"
+     ],
+     "answer": 1,
+     "fullJa": "{部屋|へや}を　{掃除|そうじ}してから、{出|で}かけます。",
+     "meaningVi": "Tôi dọn phòng xong rồi mới ra ngoài.",
+     "explainVi": "する là bất quy tắc: thể て là して. Vてから = sau khi làm V.",
+     "wrongVi": [
+      "Không ghép て vào す.",
+      "",
+      "Thừa っ.",
+      "さ là hàng あ, sai."
+     ],
+     "tipVi": "する → して, くる → きて."
+    }
+   ]
+  },
+  {
+   "id": "form-nai",
+   "titleVi": "Thể ない",
+   "subtitleVi": "う → わ, ある → ない, くる → こない, なかった",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-nai-01",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{今日|きょう}は　{日記|にっき}を（　）。",
+     "options": [
+      "{書|か}くない",
+      "{書|か}きない",
+      "{書|か}かない",
+      "{書|か}あない"
+     ],
+     "answer": 2,
+     "fullJa": "{今日|きょう}は　{日記|にっき}を　{書|か}かない。",
+     "meaningVi": "Hôm nay mình không viết nhật ký.",
+     "explainVi": "Thể ない nhóm I: đổi âm cuối sang hàng あ rồi thêm ない. く → か → {書|か}かない.",
+     "wrongVi": [
+      "Không ghép ない vào thể từ điển.",
+      "Gốc ます + ない là sai.",
+      "",
+      "Hàng あ của く là か, không phải あ."
+     ],
+     "tipVi": "Nhóm I: u → a + ない. かく → かかない."
+    },
+    {
+     "id": "form-nai-02",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{高|たか}いから、（　）よ。",
+     "options": [
+      "{買|か}うない",
+      "{買|か}いない",
+      "{買|か}あない",
+      "{買|か}わない"
+     ],
+     "answer": 3,
+     "fullJa": "{高|たか}いから、{買|か}わないよ。",
+     "meaningVi": "Đắt nên mình không mua đâu.",
+     "explainVi": "Đuôi う là ngoại lệ: không đổi thành あ mà thành わ → {買|か}わない.",
+     "wrongVi": [
+      "Không ghép ない vào thể từ điển.",
+      "Gốc ます + ない là sai.",
+      "う phải thành わ, không phải あ.",
+      ""
+     ],
+     "tipVi": "う → わない: かう → かわない, あう → あわない."
+    },
+    {
+     "id": "form-nai-03",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{遅|おそ}いから、もう（　）。",
+     "options": [
+      "{待|ま}たない",
+      "{待|ま}ちない",
+      "{待|ま}あない",
+      "{待|ま}つない"
+     ],
+     "answer": 0,
+     "fullJa": "{遅|おそ}いから、もう　{待|ま}たない。",
+     "meaningVi": "Muộn rồi nên mình không đợi nữa.",
+     "explainVi": "{待|ま}つ: つ → た → {待|ま}たない.",
+     "wrongVi": [
+      "",
+      "Gốc ます + ない là sai.",
+      "Hàng あ của つ là た.",
+      "Không ghép ない vào thể từ điển."
+     ],
+     "tipVi": "つ → たない: まつ → またない."
+    },
+    {
+     "id": "form-nai-04",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{今晩|こんばん}は　うちへ（　）。",
+     "options": [
+      "{帰|かえ}りない",
+      "{帰|かえ}らない",
+      "{帰|かえ}るない",
+      "{帰|かえ}ない"
+     ],
+     "answer": 1,
+     "fullJa": "{今晩|こんばん}は　うちへ　{帰|かえ}らない。",
+     "meaningVi": "Tối nay mình không về nhà.",
+     "explainVi": "{帰|かえ}る là nhóm I (ngoại lệ trông như nhóm II). Đổi る → ら → {帰|かえ}らない.",
+     "wrongVi": [
+      "Gốc ます + ない là sai.",
+      "",
+      "Không ghép ない vào thể từ điển.",
+      "Bỏ る như nhóm II là sai."
+     ],
+     "tipVi": "かえる, はいる, はしる: nhóm I → かえらない, はいらない."
+    },
+    {
+     "id": "form-nai-05",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{肉|にく}は（　）。",
+     "options": [
+      "{食|た}べらない",
+      "{食|た}べるない",
+      "{食|た}べない",
+      "{食|た}ばない"
+     ],
+     "answer": 2,
+     "fullJa": "{肉|にく}は　{食|た}べない。",
+     "meaningVi": "Mình không ăn thịt.",
+     "explainVi": "{食|た}べる là nhóm II: bỏ る, thêm ない.",
+     "wrongVi": [
+      "Nhóm II không đổi る thành ら.",
+      "Không ghép ない vào thể từ điển.",
+      "",
+      "Không đổi べ thành ば."
+     ],
+     "tipVi": "Nhóm II: bỏ る + ない. たべる → たべない."
+    },
+    {
+     "id": "form-nai-06",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）お{金|かね}が（　）。",
+     "options": [
+      "あない",
+      "ない",
+      "あらない",
+      "ありない"
+     ],
+     "answer": 1,
+     "fullJa": "お{金|かね}が　ない。",
+     "meaningVi": "Mình không có tiền.",
+     "explainVi": "ある là ngoại lệ: phủ định thông thường không phải あらない mà chỉ là ない.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "",
+      "Theo quy tắc nhóm I sẽ ra あらない, nhưng ある là ngoại lệ.",
+      "Gốc ます + ない là sai."
+     ],
+     "tipVi": "ある → ない (lịch sự: ありません)."
+    },
+    {
+     "id": "form-nai-07",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "バスが　なかなか（　）。",
+     "options": [
+      "{来|き}ない",
+      "{来|く}ない",
+      "{来|こ}ない",
+      "{来|こ}らない"
+     ],
+     "answer": 2,
+     "fullJa": "バスが　なかなか　{来|こ}ない。",
+     "meaningVi": "Xe buýt mãi không tới.",
+     "explainVi": "{来|く}る là bất quy tắc: thể ない đọc là こない.",
+     "wrongVi": [
+      "き dùng cho ます, て, た.",
+      "く chỉ dùng ở thể từ điển.",
+      "",
+      "Không có ら."
+     ],
+     "tipVi": "Thể ない của くる luôn đọc こ: こない, こなかった."
+    },
+    {
+     "id": "form-nai-08",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{今日|きょう}は　{寒|さむ}いから、（　）。",
+     "options": [
+      "{泳|およ}がない",
+      "{泳|およ}ぎない",
+      "{泳|およ}かない",
+      "{泳|およ}ぐない"
+     ],
+     "answer": 0,
+     "fullJa": "{今日|きょう}は　{寒|さむ}いから、{泳|およ}がない。",
+     "meaningVi": "Hôm nay lạnh nên mình không bơi.",
+     "explainVi": "{泳|およ}ぐ: ぐ → が → {泳|およ}がない.",
+     "wrongVi": [
+      "",
+      "Gốc ます + ない là sai.",
+      "ぐ có dấu đục nên phải thành が, không phải か.",
+      "Không ghép ない vào thể từ điển."
+     ],
+     "tipVi": "ぐ → がない: およぐ → およがない."
+    },
+    {
+     "id": "form-nai-09",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "{授業中|じゅぎょうちゅう}は（　）で　ください。",
+     "options": [
+      "{話|はな}さない",
+      "{話|はな}あない",
+      "{話|はな}しない",
+      "{話|はな}すない"
+     ],
+     "answer": 0,
+     "fullJa": "{授業中|じゅぎょうちゅう}は　{話|はな}さないで　ください。",
+     "meaningVi": "Trong giờ học xin đừng nói chuyện.",
+     "explainVi": "{話|はな}す: す → さ → {話|はな}さない. Vないで　ください = xin đừng.",
+     "wrongVi": [
+      "",
+      "Hàng あ của す là さ.",
+      "Gốc ます + ない là sai.",
+      "Không ghép ない vào thể từ điển."
+     ],
+     "tipVi": "す → さない: はなす → はなさない."
+    },
+    {
+     "id": "form-nai-10",
+     "covers": [
+      "nai"
+     ],
+     "coversVi": [
+      "Thể ない"
+     ],
+     "prompt": "（Nói với bạn）{昨日|きのう}は　お{酒|さけ}を（　）。",
+     "options": [
+      "{飲|の}まないだった",
+      "{飲|の}まなくた",
+      "{飲|の}まなかった",
+      "{飲|の}みなかった"
+     ],
+     "answer": 2,
+     "fullJa": "{昨日|きのう}は　お{酒|さけ}を　{飲|の}まなかった。",
+     "meaningVi": "Hôm qua mình không uống rượu.",
+     "explainVi": "Quá khứ của thể ない: bỏ い, thêm かった → {飲|の}まなかった.",
+     "wrongVi": [
+      "ない chia như tính từ い, không thêm だった.",
+      "Thiếu かっ. Đúng là なかった.",
+      "",
+      "む phải đổi thành ま."
+     ],
+     "tipVi": "ない → なかった (giống tính từ い: たかい → たかかった)."
+    }
+   ]
+  },
+  {
+   "id": "form-dict",
+   "titleVi": "Thể từ điển",
+   "subtitleVi": "Đổi từ ます, dùng với こと, まえに, と",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-dict-01",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "わたしは　ピアノを（　）ことが　できます。",
+     "options": [
+      "{弾|ひ}く",
+      "{弾|ひ}いて",
+      "{弾|ひ}き",
+      "{弾|ひ}いた"
+     ],
+     "answer": 0,
+     "fullJa": "わたしは　ピアノを　{弾|ひ}く　ことが　できます。",
+     "meaningVi": "Tôi có thể chơi piano.",
+     "explainVi": "Vる　ことが　できます = có thể làm V. Trước こと dùng thể từ điển.",
+     "wrongVi": [
+      "",
+      "Thể て không đứng trước こと.",
+      "Gốc ます không đứng trước こと.",
+      "{弾|ひ}いた　ことが　あります là \"đã từng chơi\", không phải \"có thể\"."
+     ],
+     "tipVi": "こと, まえに, ことが　できます → thể từ điển."
+    },
+    {
+     "id": "form-dict-02",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{日本|にほん}へ（　）まえに、ひらがなを　{勉強|べんきょう}しました。",
+     "options": [
+      "{来|き}ます",
+      "{来|く}る",
+      "{来|き}て",
+      "{来|き}た"
+     ],
+     "answer": 1,
+     "fullJa": "{日本|にほん}へ　{来|く}る　まえに、ひらがなを　{勉強|べんきょう}しました。",
+     "meaningVi": "Trước khi sang Nhật, tôi đã học hiragana.",
+     "explainVi": "Vる　まえに = trước khi. Luôn dùng thể từ điển, kể cả khi câu ở quá khứ. Thể từ điển của {来|く}る đọc là くる.",
+     "wrongVi": [
+      "Thể ます không đi với まえに.",
+      "",
+      "Thể て không đi với まえに.",
+      "Thể た không đi với まえに."
+     ],
+     "tipVi": "まえに → thể từ điển. あとで → thể た."
+    },
+    {
+     "id": "form-dict-03",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "わたしの　{趣味|しゅみ}は　{歌|うた}を（　）ことです。",
+     "options": [
+      "{歌|うた}う",
+      "{歌|うた}い",
+      "{歌|うた}います",
+      "{歌|うた}って"
+     ],
+     "answer": 0,
+     "fullJa": "わたしの　{趣味|しゅみ}は　{歌|うた}を　{歌|うた}う　ことです。",
+     "meaningVi": "Sở thích của tôi là hát.",
+     "explainVi": "Vる　こと biến động từ thành danh từ. {歌|うた}う là thể từ điển.",
+     "wrongVi": [
+      "",
+      "Gốc ます không đứng trước こと.",
+      "Thể ます không đứng trước こと.",
+      "Thể て không đứng trước こと."
+     ],
+     "tipVi": "Sở thích là Vる　ことです."
+    },
+    {
+     "id": "form-dict-04",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "この　{道|みち}を　まっすぐ（　）と、{駅|えき}が　あります。",
+     "options": [
+      "{行|い}く",
+      "{行|い}った",
+      "{行|い}き",
+      "{行|い}って"
+     ],
+     "answer": 0,
+     "fullJa": "この　{道|みち}を　まっすぐ　{行|い}くと、{駅|えき}が　あります。",
+     "meaningVi": "Đi thẳng đường này là có nhà ga.",
+     "explainVi": "Vる　と = hễ làm V thì…. Trước と dùng thể từ điển.",
+     "wrongVi": [
+      "",
+      "Thể た không đi với と trong mẫu này.",
+      "Gốc ます không đi với と.",
+      "Thể て không đi với と."
+     ],
+     "tipVi": "Chỉ đường: まっすぐ　{行|い}くと、～."
+    },
+    {
+     "id": "form-dict-05",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{泳|およ}ぎます　→　thể từ điển là（　）",
+     "options": [
+      "{泳|およ}く",
+      "{泳|およ}ぐ",
+      "{泳|およ}ぎ",
+      "{泳|およ}ぎる"
+     ],
+     "answer": 1,
+     "fullJa": "{泳|およ}ぎます　→　thể từ điển là　{泳|およ}ぐ",
+     "meaningVi": "bơi (thể từ điển)",
+     "explainVi": "Nhóm I: đổi âm hàng い trước ます về hàng う. ぎ → ぐ → {泳|およ}ぐ.",
+     "wrongVi": [
+      "Mất dấu đục. ぎ phải thành ぐ.",
+      "",
+      "Đó chỉ là gốc ます, chưa phải thể từ điển.",
+      "Thêm る như nhóm II là sai, vì {泳|およ}ぐ là nhóm I."
+     ],
+     "tipVi": "Ngược với thể ます: i → u. ぎ → ぐ, き → く, み → む."
+    },
+    {
+     "id": "form-dict-06",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{帰|かえ}ります　→　thể từ điển là（　）",
+     "options": [
+      "{帰|かえ}る",
+      "{帰|かえ}りる",
+      "{帰|かえ}う",
+      "{帰|かえ}れる"
+     ],
+     "answer": 0,
+     "fullJa": "{帰|かえ}ります　→　thể từ điển là　{帰|かえ}る",
+     "meaningVi": "về (thể từ điển)",
+     "explainVi": "{帰|かえ}ります là nhóm I: り → る → {帰|かえ}る.",
+     "wrongVi": [
+      "",
+      "Không thêm る sau り.",
+      "り về hàng う là る, không phải う.",
+      "{帰|かえ}れる là thể khả năng (có thể về)."
+     ],
+     "tipVi": "～ります (nhóm I) → ～る: かえります → かえる."
+    },
+    {
+     "id": "form-dict-07",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{起|お}きます　→　thể từ điển là（　）",
+     "options": [
+      "{起|お}きりる",
+      "{起|お}く",
+      "{起|お}きく",
+      "{起|お}きる"
+     ],
+     "answer": 3,
+     "fullJa": "{起|お}きます　→　thể từ điển là　{起|お}きる",
+     "meaningVi": "thức dậy (thể từ điển)",
+     "explainVi": "{起|お}きます là nhóm II: chỉ cần bỏ ます rồi thêm る.",
+     "wrongVi": [
+      "Không có り.",
+      "Đổi き → く là cách của nhóm I. {起|お}きる là nhóm II.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "Nhóm II: bỏ ます + る. おきます → おきる, たべます → たべる."
+    },
+    {
+     "id": "form-dict-08",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{待|ま}ちます　→　thể từ điển là（　）",
+     "options": [
+      "{待|ま}ちつ",
+      "{待|ま}つ",
+      "{待|ま}す",
+      "{待|ま}ちる"
+     ],
+     "answer": 1,
+     "fullJa": "{待|ま}ちます　→　thể từ điển là　{待|ま}つ",
+     "meaningVi": "đợi (thể từ điển)",
+     "explainVi": "Nhóm I: ち → つ → {待|ま}つ.",
+     "wrongVi": [
+      "Không giữ ち.",
+      "",
+      "ち về hàng う là つ, không phải す.",
+      "Thêm る là cách nhóm II."
+     ],
+     "tipVi": "ち ↔ つ: まちます ↔ まつ."
+    },
+    {
+     "id": "form-dict-09",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{勉強|べんきょう}します　→　thể từ điển là（　）",
+     "options": [
+      "{勉強|べんきょう}しる",
+      "{勉強|べんきょう}する",
+      "{勉強|べんきょう}くる",
+      "{勉強|べんきょう}す"
+     ],
+     "answer": 1,
+     "fullJa": "{勉強|べんきょう}します　→　thể từ điển là　{勉強|べんきょう}する",
+     "meaningVi": "học (thể từ điển)",
+     "explainVi": "します (nhóm III) có thể từ điển là する.",
+     "wrongVi": [
+      "する là bất quy tắc, không theo nhóm II.",
+      "",
+      "くる là \"đến\".",
+      "Thiếu る."
+     ],
+     "tipVi": "します → する, きます → くる."
+    },
+    {
+     "id": "form-dict-10",
+     "covers": [
+      "dict"
+     ],
+     "coversVi": [
+      "Thể từ điển"
+     ],
+     "prompt": "{話|はな}します　→　thể từ điển là（　）",
+     "options": [
+      "{話|はな}る",
+      "{話|はな}す",
+      "{話|はな}しる",
+      "{話|はな}つ"
+     ],
+     "answer": 1,
+     "fullJa": "{話|はな}します　→　thể từ điển là　{話|はな}す",
+     "meaningVi": "nói (thể từ điển)",
+     "explainVi": "Nhóm I: し → す → {話|はな}す.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "",
+      "Thêm る là cách nhóm II.",
+      "し về hàng う là す, không phải つ."
+     ],
+     "tipVi": "し ↔ す: はなします ↔ はなす."
+    }
+   ]
+  },
+  {
+   "id": "form-ta",
+   "titleVi": "Thể た",
+   "subtitleVi": "Chia た và dùng với ことが　あります, とき",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-ta-01",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "{日記|にっき}を（　）ことが　ありますか。",
+     "options": [
+      "{書|か}んだ",
+      "{書|か}った",
+      "{書|か}いた",
+      "{書|か}きた"
+     ],
+     "answer": 2,
+     "fullJa": "{日記|にっき}を　{書|か}いた　ことが　ありますか。",
+     "meaningVi": "Bạn đã từng viết nhật ký chưa?",
+     "explainVi": "Thể た chia giống thể て, chỉ đổi て thành た. {書|か}いて → {書|か}いた. Vた　ことが　あります = đã từng.",
+     "wrongVi": [
+      "んだ là của đuôi む, ぶ, ぬ.",
+      "った là của đuôi う, つ, る.",
+      "",
+      "Gốc ます + た chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "Biết thể て là biết thể た."
+    },
+    {
+     "id": "form-ta-02",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "（Nói với bạn）{去年|きょねん}　{京都|きょうと}へ（　）。",
+     "options": [
+      "{行|い}った",
+      "{行|い}いた",
+      "{行|い}んだ",
+      "{行|い}きた"
+     ],
+     "answer": 0,
+     "fullJa": "{去年|きょねん}　{京都|きょうと}へ　{行|い}った。",
+     "meaningVi": "Năm ngoái mình đã đi Kyoto.",
+     "explainVi": "{行|い}く là ngoại lệ: thể た là いった.",
+     "wrongVi": [
+      "",
+      "Theo quy tắc く → いた sẽ ra いいた, nhưng いく là ngoại lệ.",
+      "んだ là của đuôi む, ぶ, ぬ.",
+      "Gốc ます + た chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "いく → いった."
+    },
+    {
+     "id": "form-ta-03",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "{先生|せんせい}と（　）ことが　あります。",
+     "options": [
+      "{話|はな}した",
+      "{話|はな}いた",
+      "{話|はな}しった",
+      "{話|はな}った"
+     ],
+     "answer": 0,
+     "fullJa": "{先生|せんせい}と　{話|はな}した　ことが　あります。",
+     "meaningVi": "Tôi đã từng nói chuyện với thầy giáo.",
+     "explainVi": "{話|はな}す → {話|はな}して → {話|はな}した.",
+     "wrongVi": [
+      "",
+      "いた là của đuôi く.",
+      "Thừa っ.",
+      "った là của đuôi う, つ, る."
+     ],
+     "tipVi": "す → した."
+    },
+    {
+     "id": "form-ta-04",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "（Nói với bạn）{昨日|きのう}　プールで（　）よ。",
+     "options": [
+      "{泳|およ}ぎた",
+      "{泳|およ}いた",
+      "{泳|およ}いだ",
+      "{泳|およ}んだ"
+     ],
+     "answer": 2,
+     "fullJa": "{昨日|きのう}　プールで　{泳|およ}いだよ。",
+     "meaningVi": "Hôm qua mình đã bơi ở bể bơi đấy.",
+     "explainVi": "{泳|およ}ぐ → {泳|およ}いで → {泳|およ}いだ (có dấu đục).",
+     "wrongVi": [
+      "Gốc ます + た chỉ dùng cho nhóm II.",
+      "Đuôi ぐ phải thành いだ, có dấu đục.",
+      "",
+      "んだ là của đuôi む, ぶ, ぬ."
+     ],
+     "tipVi": "いで → いだ, んで → んだ: dấu đục giữ nguyên."
+    },
+    {
+     "id": "form-ta-05",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "{子|こ}どもの　とき、よく　{川|かわ}で（　）。",
+     "options": [
+      "{遊|あそ}んだ",
+      "{遊|あそ}った",
+      "{遊|あそ}いだ",
+      "{遊|あそ}びた"
+     ],
+     "answer": 0,
+     "fullJa": "{子|こ}どもの　とき、よく　{川|かわ}で　{遊|あそ}んだ。",
+     "meaningVi": "Hồi nhỏ tôi hay chơi ở sông.",
+     "explainVi": "{遊|あそ}ぶ → {遊|あそ}んで → {遊|あそ}んだ.",
+     "wrongVi": [
+      "",
+      "った là của đuôi う, つ, る.",
+      "いだ là của đuôi ぐ.",
+      "Gốc ます + た chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "ぶ → んだ."
+    },
+    {
+     "id": "form-ta-06",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "（Nói với bạn）{駅|えき}で　３０{分|ぷん}（　）。",
+     "options": [
+      "{待|ま}んだ",
+      "{待|ま}いた",
+      "{待|ま}った",
+      "{待|ま}ちた"
+     ],
+     "answer": 2,
+     "fullJa": "{駅|えき}で　３０{分|ぷん}　{待|ま}った。",
+     "meaningVi": "Mình đã đợi 30 phút ở nhà ga.",
+     "explainVi": "{待|ま}つ → {待|ま}って → {待|ま}った.",
+     "wrongVi": [
+      "んだ là của đuôi む, ぶ, ぬ.",
+      "いた là của đuôi く.",
+      "",
+      "Gốc ます + た chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "つ → った."
+    },
+    {
+     "id": "form-ta-07",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "この　{映画|えいが}を（　）ことが　ありますか。",
+     "options": [
+      "{見|み}た",
+      "{見|み}った",
+      "{見|み}んだ",
+      "{見|み}りた"
+     ],
+     "answer": 0,
+     "fullJa": "この　{映画|えいが}を　{見|み}た　ことが　ありますか。",
+     "meaningVi": "Bạn đã từng xem bộ phim này chưa?",
+     "explainVi": "{見|み}る là nhóm II: bỏ る thêm た → {見|み}た.",
+     "wrongVi": [
+      "",
+      "Nhóm II không có âm ngắt っ.",
+      "Chia như nhóm I là sai.",
+      "Không giữ り."
+     ],
+     "tipVi": "Nhóm II: bỏ る + た."
+    },
+    {
+     "id": "form-ta-08",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "{日本|にほん}に（　）とき、{何|なに}も　わかりませんでした。",
+     "options": [
+      "{来|く}た",
+      "{来|き}った",
+      "{来|こ}た",
+      "{来|き}た"
+     ],
+     "answer": 3,
+     "fullJa": "{日本|にほん}に　{来|き}た　とき、{何|なに}も　わかりませんでした。",
+     "meaningVi": "Khi mới đến Nhật, tôi chẳng hiểu gì cả.",
+     "explainVi": "{来|く}る → {来|き}て → {来|き}た. Vた　とき = khi đã đến nơi.",
+     "wrongVi": [
+      "く chỉ dùng ở thể từ điển.",
+      "Thừa っ.",
+      "こ dùng cho thể ない.",
+      ""
+     ],
+     "tipVi": "Thể て, た của くる đều đọc き."
+    },
+    {
+     "id": "form-ta-09",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "（Nói với bạn）{昨日|きのう}は　{何|なに}を（　）？",
+     "options": [
+      "しった",
+      "した",
+      "すた",
+      "さた"
+     ],
+     "answer": 1,
+     "fullJa": "{昨日|きのう}は　{何|なに}を　した？",
+     "meaningVi": "Hôm qua cậu đã làm gì?",
+     "explainVi": "する → して → した. Câu hỏi thân mật, lên giọng ở cuối.",
+     "wrongVi": [
+      "Thừa っ.",
+      "",
+      "Không ghép た vào す.",
+      "さ là hàng あ, sai."
+     ],
+     "tipVi": "する → した."
+    },
+    {
+     "id": "form-ta-10",
+     "covers": [
+      "ta"
+     ],
+     "coversVi": [
+      "Thể た"
+     ],
+     "prompt": "これは　{昨日|きのう}（　）{本|ほん}です。",
+     "options": [
+      "{買|か}うた",
+      "{買|か}いた",
+      "{買|か}んだ",
+      "{買|か}った"
+     ],
+     "answer": 3,
+     "fullJa": "これは　{昨日|きのう}　{買|か}った　{本|ほん}です。",
+     "meaningVi": "Đây là quyển sách tôi đã mua hôm qua.",
+     "explainVi": "{買|か}う → {買|か}って → {買|か}った. Thể た bổ nghĩa trực tiếp cho danh từ {本|ほん}.",
+     "wrongVi": [
+      "Không ghép た vào thể từ điển.",
+      "いた là của đuôi く.",
+      "んだ là của đuôi む, ぶ, ぬ.",
+      ""
+     ],
+     "tipVi": "う → った."
+    }
+   ]
+  },
+  {
+   "id": "form-tara",
+   "titleVi": "Thể たら",
+   "subtitleVi": "Động từ, tính từ, danh từ + たら",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-tara-01",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "うちに（　）、メールを　ください。",
+     "options": [
+      "{着|つ}きたら",
+      "{着|つ}くたら",
+      "{着|つ}いたら",
+      "{着|つ}ったら"
+     ],
+     "answer": 2,
+     "fullJa": "うちに　{着|つ}いたら、メールを　ください。",
+     "meaningVi": "Về đến nhà thì nhắn tin cho tôi nhé.",
+     "explainVi": "Thể たら = thể た + ら. {着|つ}く → {着|つ}いた → {着|つ}いたら.",
+     "wrongVi": [
+      "Gốc ます + たら chỉ dùng cho nhóm II.",
+      "たら không nối vào thể từ điển.",
+      "",
+      "った là của đuôi う, つ, る. Đuôi く phải là いた."
+     ],
+     "tipVi": "Chia thể た rồi thêm ら."
+    },
+    {
+     "id": "form-tara-02",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "（　）、{遊|あそ}びに　{来|き}て　ください。",
+     "options": [
+      "{暇|ひま}なたら",
+      "{暇|ひま}かったら",
+      "{暇|ひま}たら",
+      "{暇|ひま}だったら"
+     ],
+     "answer": 3,
+     "fullJa": "{暇|ひま}だったら、{遊|あそ}びに　{来|き}て　ください。",
+     "meaningVi": "Nếu rảnh thì đến chơi nhé.",
+     "explainVi": "{暇|ひま} là tính từ な. Quá khứ thông thường là {暇|ひま}だった → thêm ら → {暇|ひま}だったら.",
+     "wrongVi": [
+      "な chỉ dùng trước danh từ.",
+      "かったら chỉ dùng cho tính từ い.",
+      "Thiếu だっ.",
+      ""
+     ],
+     "tipVi": "Aな / N + だったら. Aい → かったら."
+    },
+    {
+     "id": "form-tara-03",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "（　）、{買|か}います。",
+     "options": [
+      "{安|やす}いたら",
+      "{安|やす}かったら",
+      "{安|やす}だったら",
+      "{安|やす}くたら"
+     ],
+     "answer": 1,
+     "fullJa": "{安|やす}かったら、{買|か}います。",
+     "meaningVi": "Nếu rẻ thì tôi mua.",
+     "explainVi": "Tính từ い: bỏ い, thêm かった, rồi thêm ら → {安|やす}かったら.",
+     "wrongVi": [
+      "Không ghép たら sau い.",
+      "",
+      "だったら dùng cho tính từ な và danh từ.",
+      "Thiếu かっ."
+     ],
+     "tipVi": "やすい → やすかった → やすかったら."
+    },
+    {
+     "id": "form-tara-04",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "{明日|あした}（　）、{試合|しあい}は　ありません。",
+     "options": [
+      "{雨|あめ}だったら",
+      "{雨|あめ}たら",
+      "{雨|あめ}ったら",
+      "{雨|あめ}かったら"
+     ],
+     "answer": 0,
+     "fullJa": "{明日|あした}　{雨|あめ}だったら、{試合|しあい}は　ありません。",
+     "meaningVi": "Nếu ngày mai mưa thì không có trận đấu.",
+     "explainVi": "Danh từ: N + だった + ら → {雨|あめ}だったら.",
+     "wrongVi": [
+      "",
+      "Thiếu だっ.",
+      "Thiếu だ.",
+      "かったら chỉ dùng cho tính từ い."
+     ],
+     "tipVi": "Danh từ giống tính từ な: だったら."
+    },
+    {
+     "id": "form-tara-05",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "この　{本|ほん}を（　）、{貸|か}して　ください。",
+     "options": [
+      "{読|よ}むたら",
+      "{読|よ}んだら",
+      "{読|よ}ったら",
+      "{読|よ}みたら"
+     ],
+     "answer": 1,
+     "fullJa": "この　{本|ほん}を　{読|よ}んだら、{貸|か}して　ください。",
+     "meaningVi": "Đọc xong cuốn sách này thì cho tôi mượn nhé.",
+     "explainVi": "{読|よ}む → {読|よ}んだ → {読|よ}んだら. Ở đây たら nghĩa là \"sau khi… thì\".",
+     "wrongVi": [
+      "たら không nối vào thể từ điển.",
+      "",
+      "った là của đuôi う, つ, る.",
+      "Gốc ます + たら chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "む → んだら (giữ dấu đục)."
+    },
+    {
+     "id": "form-tara-06",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "{田中|たなか}さんが（　）、{教|おし}えて　ください。",
+     "options": [
+      "{来|こ}たら",
+      "{来|き}ったら",
+      "{来|き}たら",
+      "{来|く}たら"
+     ],
+     "answer": 2,
+     "fullJa": "{田中|たなか}さんが　{来|き}たら、{教|おし}えて　ください。",
+     "meaningVi": "Khi anh Tanaka đến thì báo cho tôi nhé.",
+     "explainVi": "{来|く}る → {来|き}た → {来|き}たら.",
+     "wrongVi": [
+      "こ dùng cho thể ない.",
+      "Thừa っ.",
+      "",
+      "く chỉ dùng ở thể từ điển."
+     ],
+     "tipVi": "きた → きたら."
+    },
+    {
+     "id": "form-tara-07",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "（　）、いっしょに　{行|い}きませんか。",
+     "options": [
+      "いかったら",
+      "よくたら",
+      "よかったら",
+      "いいたら"
+     ],
+     "answer": 2,
+     "fullJa": "よかったら、いっしょに　{行|い}きませんか。",
+     "meaningVi": "Nếu được thì cùng đi không?",
+     "explainVi": "いい khi chia đổi thành よ: よかった → よかったら. Đây là cách mời lịch sự rất hay dùng.",
+     "wrongVi": [
+      "いい chia thì đổi thành よ.",
+      "Thiếu かっ.",
+      "",
+      "Không ghép たら sau い."
+     ],
+     "tipVi": "よかったら = nếu bạn thấy được thì…"
+    },
+    {
+     "id": "form-tara-08",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "（　）、{聞|き}いて　ください。",
+     "options": [
+      "わからないたら",
+      "わからなかったら",
+      "わかりなかったら",
+      "わからなくたら"
+     ],
+     "answer": 1,
+     "fullJa": "わからなかったら、{聞|き}いて　ください。",
+     "meaningVi": "Nếu không hiểu thì hãy hỏi.",
+     "explainVi": "Phủ định + たら: ない → なかった → なかったら.",
+     "wrongVi": [
+      "Không ghép たら sau ない.",
+      "",
+      "わかる là nhóm I: る → ら, không giữ り.",
+      "Thiếu かっ."
+     ],
+     "tipVi": "ない → なかったら."
+    }
+   ]
+  },
+  {
+   "id": "form-temo",
+   "titleVi": "Thể ても",
+   "subtitleVi": "Dù… cũng: ても, くても, でも, なくても",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-temo-01",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "（　）、この　カメラを　{買|か}いたいです。",
+     "options": [
+      "{高|たか}いても",
+      "{高|たか}くても",
+      "{高|たか}でも",
+      "{高|たか}かっても"
+     ],
+     "answer": 1,
+     "fullJa": "{高|たか}くても、この　カメラを　{買|か}いたいです。",
+     "meaningVi": "Dù đắt tôi vẫn muốn mua cái máy ảnh này.",
+     "explainVi": "Thể ても nghĩa là \"dù… cũng\". Tính từ い: bỏ い, thêm くても.",
+     "wrongVi": [
+      "Không giữ い.",
+      "",
+      "でも dùng cho tính từ な và danh từ.",
+      "かっ dùng cho quá khứ, không dùng cho ても."
+     ],
+     "tipVi": "い → くても."
+    },
+    {
+     "id": "form-temo-02",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "（　）、{旅行|りょこう}には　{行|い}きません。",
+     "options": [
+      "{暇|ひま}なても",
+      "{暇|ひま}くても",
+      "{暇|ひま}だても",
+      "{暇|ひま}でも"
+     ],
+     "answer": 3,
+     "fullJa": "{暇|ひま}でも、{旅行|りょこう}には　{行|い}きません。",
+     "meaningVi": "Dù rảnh tôi cũng không đi du lịch.",
+     "explainVi": "Tính từ な và danh từ: + でも → {暇|ひま}でも.",
+     "wrongVi": [
+      "な chỉ dùng trước danh từ.",
+      "くても chỉ dùng cho tính từ い.",
+      "Không có だても.",
+      ""
+     ],
+     "tipVi": "Aな / N + でも."
+    },
+    {
+     "id": "form-temo-03",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "{薬|くすり}を（　）、よく　なりません。",
+     "options": [
+      "{飲|の}みても",
+      "{飲|の}んでも",
+      "{飲|の}むても",
+      "{飲|の}っても"
+     ],
+     "answer": 1,
+     "fullJa": "{薬|くすり}を　{飲|の}んでも、よく　なりません。",
+     "meaningVi": "Dù uống thuốc mà vẫn không khỏi.",
+     "explainVi": "Thể て + も: {飲|の}んで → {飲|の}んでも.",
+     "wrongVi": [
+      "Gốc ます + ても chỉ dùng cho nhóm II.",
+      "",
+      "ても không nối vào thể từ điển.",
+      "った/って là của đuôi う, つ, る."
+     ],
+     "tipVi": "で → でも (giữ dấu đục)."
+    },
+    {
+     "id": "form-temo-04",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "いくら（　）、バスが　{来|き}ません。",
+     "options": [
+      "{待|ま}んでも",
+      "{待|ま}っても",
+      "{待|ま}つても",
+      "{待|ま}ちても"
+     ],
+     "answer": 1,
+     "fullJa": "いくら　{待|ま}っても、バスが　{来|き}ません。",
+     "meaningVi": "Đợi bao lâu xe buýt cũng không tới.",
+     "explainVi": "{待|ま}つ → {待|ま}って → {待|ま}っても. いくら～ても = dù bao nhiêu cũng.",
+     "wrongVi": [
+      "んで là của đuôi む, ぶ, ぬ.",
+      "",
+      "ても không nối vào thể từ điển.",
+      "Gốc ます + ても chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "いくら + ても."
+    },
+    {
+     "id": "form-temo-05",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "{何回|なんかい}（　）、{漢字|かんじ}を　{忘|わす}れます。",
+     "options": [
+      "{書|か}いても",
+      "{書|か}っても",
+      "{書|か}くても",
+      "{書|か}きても"
+     ],
+     "answer": 0,
+     "fullJa": "{何回|なんかい}　{書|か}いても、{漢字|かんじ}を　{忘|わす}れます。",
+     "meaningVi": "Viết bao nhiêu lần tôi vẫn quên chữ Hán.",
+     "explainVi": "{書|か}く → {書|か}いて → {書|か}いても.",
+     "wrongVi": [
+      "",
+      "って là của đuôi う, つ, る.",
+      "ても không nối vào thể từ điển.",
+      "Gốc ます + ても chỉ dùng cho nhóm II."
+     ],
+     "tipVi": "く → いても."
+    },
+    {
+     "id": "form-temo-06",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "この　{本|ほん}は　{子|こ}ども（　）、わかります。",
+     "options": [
+      "でも",
+      "だても",
+      "くても",
+      "ても"
+     ],
+     "answer": 0,
+     "fullJa": "この　{本|ほん}は　{子|こ}どもでも、わかります。",
+     "meaningVi": "Cuốn sách này đến trẻ con cũng hiểu được.",
+     "explainVi": "Danh từ + でも = dù là N cũng / ngay cả N cũng.",
+     "wrongVi": [
+      "",
+      "Không có だても.",
+      "くても chỉ dùng cho tính từ い.",
+      "ても nối vào thể て của động từ."
+     ],
+     "tipVi": "N + でも."
+    },
+    {
+     "id": "form-temo-07",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "{友達|ともだち}が（　）、{会|あ}いません。",
+     "options": [
+      "{来|く}ても",
+      "{来|き}ても",
+      "{来|こ}ても",
+      "{来|き}っても"
+     ],
+     "answer": 1,
+     "fullJa": "{友達|ともだち}が　{来|き}ても、{会|あ}いません。",
+     "meaningVi": "Dù bạn có đến tôi cũng không gặp.",
+     "explainVi": "{来|く}る → {来|き}て → {来|き}ても.",
+     "wrongVi": [
+      "く chỉ dùng ở thể từ điển.",
+      "",
+      "こ dùng cho thể ない.",
+      "Thừa っ."
+     ],
+     "tipVi": "きて → きても."
+    },
+    {
+     "id": "form-temo-08",
+     "covers": [
+      "tara"
+     ],
+     "coversVi": [
+      "Thể たら, ても"
+     ],
+     "prompt": "{辞書|じしょ}が（　）、{読|よ}む　ことが　できます。",
+     "options": [
+      "ないても",
+      "なかっても",
+      "なくでも",
+      "なくても"
+     ],
+     "answer": 3,
+     "fullJa": "{辞書|じしょ}が　なくても、{読|よ}む　ことが　できます。",
+     "meaningVi": "Dù không có từ điển tôi vẫn đọc được.",
+     "explainVi": "Phủ định + ても: ない → なくても (chia như tính từ い).",
+     "wrongVi": [
+      "Không giữ い của ない.",
+      "かっ chỉ dùng cho quá khứ.",
+      "くても không có dấu đục.",
+      ""
+     ],
+     "tipVi": "ない → なくても."
+    }
+   ]
+  },
+  {
+   "id": "form-plain",
+   "titleVi": "Thể thông thường",
+   "subtitleVi": "Động từ, tính từ, danh từ; trước とおもいます và danh từ",
+   "groupVi": "Kiểm tra từng thể N5",
+   "questions": [
+    {
+     "id": "form-plain-01",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）A：{明日|あした}、パーティーに（　）？　B：うん、{行|い}く。",
+     "options": [
+      "{行|い}きる",
+      "{行|い}く",
+      "{行|い}くだ",
+      "{行|い}った"
+     ],
+     "answer": 1,
+     "fullJa": "A：{明日|あした}、パーティーに　{行|い}く？　B：うん、{行|い}く。",
+     "meaningVi": "A: Mai cậu đi tiệc không? B: Ừ, đi.",
+     "explainVi": "Thể thông thường của {行|い}きます là thể từ điển {行|い}く. Câu hỏi thân mật bỏ か, lên giọng ở cuối.",
+     "wrongVi": [
+      "{行|い}く là nhóm I, không thêm る.",
+      "",
+      "Động từ không thêm だ.",
+      "Quá khứ mâu thuẫn với {明日|あした}."
+     ],
+     "tipVi": "ます → thể từ điển."
+    },
+    {
+     "id": "form-plain-02",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）{最近|さいきん}、{元気|げんき}？　－うん、（　）よ。",
+     "options": [
+      "{元気|げんき}な",
+      "{元気|げんき}い",
+      "{元気|げんき}だ",
+      "{元気|げんき}く"
+     ],
+     "answer": 2,
+     "fullJa": "{最近|さいきん}、{元気|げんき}？　－うん、{元気|げんき}だよ。",
+     "meaningVi": "Dạo này khỏe không? Ừ, khỏe mà.",
+     "explainVi": "Tính từ な và danh từ: です → だ ở thể thông thường.",
+     "wrongVi": [
+      "な chỉ dùng trước danh từ.",
+      "{元気|げんき} không phải tính từ い.",
+      "",
+      "く dùng cho tính từ い."
+     ],
+     "tipVi": "Aな / N: です → だ."
+    },
+    {
+     "id": "form-plain-03",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）{今日|きょう}は（　）ね。",
+     "options": [
+      "{寒|さむ}いだ",
+      "{寒|さむ}だ",
+      "{寒|さむ}い",
+      "{寒|さむ}な"
+     ],
+     "answer": 2,
+     "fullJa": "{今日|きょう}は　{寒|さむ}いね。",
+     "meaningVi": "Hôm nay lạnh nhỉ.",
+     "explainVi": "Tính từ い ở thể thông thường chỉ cần bỏ です: {寒|さむ}いです → {寒|さむ}い.",
+     "wrongVi": [
+      "Tính từ い không thêm だ.",
+      "Không bỏ い.",
+      "",
+      "{寒|さむ}い không phải tính từ な."
+     ],
+     "tipVi": "Aい: bỏ です, không thêm だ."
+    },
+    {
+     "id": "form-plain-04",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）わたしは　もう　{学生|がくせい}（　）。",
+     "options": [
+      "じゃなかった",
+      "ない",
+      "くない",
+      "じゃない"
+     ],
+     "answer": 3,
+     "fullJa": "わたしは　もう　{学生|がくせい}じゃない。",
+     "meaningVi": "Mình không còn là sinh viên nữa.",
+     "explainVi": "Danh từ: じゃ　ありません → じゃない.",
+     "wrongVi": [
+      "Quá khứ không hợp với もう (bây giờ không còn).",
+      "Thiếu じゃ.",
+      "くない dùng cho tính từ い.",
+      ""
+     ],
+     "tipVi": "N + じゃない."
+    },
+    {
+     "id": "form-plain-05",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）{昨日|きのう}は　テレビを（　）。",
+     "options": [
+      "{見|み}ませんだった",
+      "{見|み}ないだった",
+      "{見|み}なかった",
+      "{見|み}らなかった"
+     ],
+     "answer": 2,
+     "fullJa": "{昨日|きのう}は　テレビを　{見|み}なかった。",
+     "meaningVi": "Hôm qua mình không xem tivi.",
+     "explainVi": "{見|み}ませんでした → thể thông thường là {見|み}なかった.",
+     "wrongVi": [
+      "Không trộn ません với だった.",
+      "ない chia như tính từ い, không thêm だった.",
+      "",
+      "Nhóm II không đổi る thành ら."
+     ],
+     "tipVi": "ませんでした → なかった."
+    },
+    {
+     "id": "form-plain-06",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）{旅行|りょこう}は　とても（　）。",
+     "options": [
+      "{楽|たの}しかったです",
+      "{楽|たの}しかった",
+      "{楽|たの}しだった",
+      "{楽|たの}しいだった"
+     ],
+     "answer": 1,
+     "fullJa": "{旅行|りょこう}は　とても　{楽|たの}しかった。",
+     "meaningVi": "Chuyến du lịch rất vui.",
+     "explainVi": "{楽|たの}しかったです → bỏ です → {楽|たの}しかった.",
+     "wrongVi": [
+      "Còn です là lịch sự, không phải thể thông thường.",
+      "",
+      "Không bỏ い rồi thêm だった.",
+      "Tính từ い không dùng だった."
+     ],
+     "tipVi": "Aい quá khứ: かった."
+    },
+    {
+     "id": "form-plain-07",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "（Nói với bạn）{昔|むかし}、この　{町|まち}は（　）。",
+     "options": [
+      "{静|しず}かだった",
+      "{静|しず}かかった",
+      "{静|しず}かった",
+      "{静|しず}かでした"
+     ],
+     "answer": 0,
+     "fullJa": "{昔|むかし}、この　{町|まち}は　{静|しず}かだった。",
+     "meaningVi": "Ngày xưa thị trấn này yên tĩnh.",
+     "explainVi": "Tính từ な: でした → だった.",
+     "wrongVi": [
+      "",
+      "かった chỉ dùng cho tính từ い.",
+      "Thiếu だ.",
+      "でした là lịch sự."
+     ],
+     "tipVi": "Aな / N quá khứ: だった."
+    },
+    {
+     "id": "form-plain-08",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "{山田|やまだ}さんは　もう（　）と　{思|おも}います。",
+     "options": [
+      "{帰|かえ}りた",
+      "{帰|かえ}った",
+      "{帰|かえ}ったです",
+      "{帰|かえ}りました"
+     ],
+     "answer": 1,
+     "fullJa": "{山田|やまだ}さんは　もう　{帰|かえ}ったと　{思|おも}います。",
+     "meaningVi": "Tôi nghĩ anh Yamada đã về rồi.",
+     "explainVi": "Trước と　{思|おも}います phải dùng thể thông thường: {帰|かえ}りました → {帰|かえ}った.",
+     "wrongVi": [
+      "{帰|かえ}る là nhóm I: thể た là かえった.",
+      "",
+      "Không thêm です.",
+      "Thể ます không đứng trước と　{思|おも}います."
+     ],
+     "tipVi": "と　{思|おも}います / と　{言|い}いました: luôn thể thông thường."
+    },
+    {
+     "id": "form-plain-09",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "これは　{先週|せんしゅう}（　）{映画|えいが}です。",
+     "options": [
+      "{見|み}たの",
+      "{見|み}ました",
+      "{見|み}るた",
+      "{見|み}た"
+     ],
+     "answer": 3,
+     "fullJa": "これは　{先週|せんしゅう}　{見|み}た　{映画|えいが}です。",
+     "meaningVi": "Đây là bộ phim tôi đã xem tuần trước.",
+     "explainVi": "Động từ bổ nghĩa cho danh từ dùng thể thông thường: {見|み}た　{映画|えいが}.",
+     "wrongVi": [
+      "Không thêm の giữa động từ và danh từ.",
+      "Thể ます không bổ nghĩa cho danh từ.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "V thông thường + N."
+    },
+    {
+     "id": "form-plain-10",
+     "covers": [
+      "plain"
+     ],
+     "coversVi": [
+      "Thể thông thường"
+     ],
+     "prompt": "{天気予報|てんきよほう}で　{明日|あした}は　{雨|あめ}（　）と　{言|い}って　いました。",
+     "options": [
+      "の",
+      "です",
+      "な",
+      "だ"
+     ],
+     "answer": 3,
+     "fullJa": "{天気予報|てんきよほう}で　{明日|あした}は　{雨|あめ}だと　{言|い}って　いました。",
+     "meaningVi": "Dự báo thời tiết nói ngày mai trời mưa.",
+     "explainVi": "Trước と　{言|い}います dùng thể thông thường. Danh từ thêm だ: {雨|あめ}だ.",
+     "wrongVi": [
+      "の không đứng trước と ở đây.",
+      "です là lịch sự, không đứng trước と.",
+      "な chỉ dùng trước danh từ.",
+      ""
+     ],
+     "tipVi": "N + だ + と."
+    }
+   ]
+  },
+  {
+   "id": "form-kanou",
+   "titleVi": "Thể khả năng",
+   "subtitleVi": "Có thể làm: える, られる, できる, こられる",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-kanou-01",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "わたしは　{漢字|かんじ}が（　）。",
+     "options": [
+      "{書|か}けます",
+      "{書|か}きられます",
+      "{書|か}けれます",
+      "{書|か}かれます"
+     ],
+     "answer": 0,
+     "fullJa": "わたしは　{漢字|かんじ}が　{書|か}けます。",
+     "meaningVi": "Tôi viết được chữ Hán.",
+     "explainVi": "Thể khả năng nhóm I: đổi âm cuối sang hàng え rồi thêm る (lịch sự: ます). {書|か}く → {書|か}ける → {書|か}けます. Tân ngữ thường đổi を thành が.",
+     "wrongVi": [
+      "",
+      "られる chỉ dùng cho nhóm II.",
+      "Thừa れ. Nhóm I chỉ đổi sang hàng え rồi thêm る.",
+      "{書|か}かれます là thể bị động (bị viết)."
+     ],
+     "tipVi": "Nhóm I: u → e + る. かく → かける, のむ → のめる."
+    },
+    {
+     "id": "form-kanou-02",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{刺身|さしみ}が（　）か。",
+     "options": [
+      "{食|た}べられます",
+      "{食|た}べさせます",
+      "{食|た}べれます",
+      "{食|た}べけます"
+     ],
+     "answer": 0,
+     "fullJa": "{刺身|さしみ}が　{食|た}べられますか。",
+     "meaningVi": "Bạn ăn được cá sống không?",
+     "explainVi": "Thể khả năng nhóm II: bỏ る, thêm られる → {食|た}べられる → {食|た}べられます.",
+     "wrongVi": [
+      "",
+      "{食|た}べさせます là thể sai khiến (bắt ăn, cho ăn).",
+      "Đây là cách nói tắt (bỏ ら) trong văn nói, không phải dạng chuẩn để thi.",
+      "Không có dạng này."
+     ],
+     "tipVi": "Nhóm II: bỏ る + られる."
+    },
+    {
+     "id": "form-kanou-03",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{明日|あした}　{何時|なんじ}に（　）か。",
+     "options": [
+      "{来|き}られます",
+      "{来|こ}られます",
+      "{来|く}られます",
+      "{来|く}れます"
+     ],
+     "answer": 1,
+     "fullJa": "{明日|あした}　{何時|なんじ}に　{来|こ}られますか。",
+     "meaningVi": "Ngày mai mấy giờ bạn đến được?",
+     "explainVi": "Thể khả năng của {来|く}る là {来|こ}られる (đọc こ).",
+     "wrongVi": [
+      "Đọc き là sai. Thể khả năng đọc こ.",
+      "",
+      "Đọc く là sai.",
+      "くれます là \"cho (tôi)\", động từ khác."
+     ],
+     "tipVi": "くる → こられる (cùng dạng với bị động)."
+    },
+    {
+     "id": "form-kanou-04",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "ミラーさんは　{日本語|にほんご}が（　）。",
+     "options": [
+      "されます",
+      "しられます",
+      "しれます",
+      "できます"
+     ],
+     "answer": 3,
+     "fullJa": "ミラーさんは　{日本語|にほんご}が　できます。",
+     "meaningVi": "Anh Miller biết tiếng Nhật.",
+     "explainVi": "Thể khả năng của する là できる. Nだが　できます = có thể làm/biết N.",
+     "wrongVi": [
+      "されます là thể bị động của する.",
+      "Không có dạng này.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "する → できる. べんきょうする → べんきょうできる."
+    },
+    {
+     "id": "form-kanou-05",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{泳|およ}ぐ　→　thể khả năng là（　）",
+     "options": [
+      "{泳|およ}ぎられる",
+      "{泳|およ}がれる",
+      "{泳|およ}げる",
+      "{泳|およ}げれる"
+     ],
+     "answer": 2,
+     "fullJa": "{泳|およ}ぐ　→　thể khả năng là　{泳|およ}げる",
+     "meaningVi": "bơi được",
+     "explainVi": "Nhóm I: ぐ → げ + る → {泳|およ}げる.",
+     "wrongVi": [
+      "られる chỉ dùng cho nhóm II.",
+      "がれる là thể bị động.",
+      "",
+      "Thừa れ."
+     ],
+     "tipVi": "ぐ → げる."
+    },
+    {
+     "id": "form-kanou-06",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{会|あ}う　→　thể khả năng là（　）",
+     "options": [
+      "{会|あ}われる",
+      "{会|あ}られる",
+      "{会|あ}いられる",
+      "{会|あ}える"
+     ],
+     "answer": 3,
+     "fullJa": "{会|あ}う　→　thể khả năng là　{会|あ}える",
+     "meaningVi": "gặp được",
+     "explainVi": "Nhóm I đuôi う: う → え + る → {会|あ}える.",
+     "wrongVi": [
+      "われる là thể bị động.",
+      "Không có dạng này.",
+      "Gốc ます + られる là sai.",
+      ""
+     ],
+     "tipVi": "う → える: かう → かえる, あう → あえる."
+    },
+    {
+     "id": "form-kanou-07",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{帰|かえ}る　→　thể khả năng là（　）",
+     "options": [
+      "{帰|かえ}らせる",
+      "{帰|かえ}りれる",
+      "{帰|かえ}れる",
+      "{帰|かえ}られる"
+     ],
+     "answer": 2,
+     "fullJa": "{帰|かえ}る　→　thể khả năng là　{帰|かえ}れる",
+     "meaningVi": "về được",
+     "explainVi": "{帰|かえ}る là nhóm I: る → れ + る → {帰|かえ}れる.",
+     "wrongVi": [
+      "らせる là thể sai khiến.",
+      "Không giữ り.",
+      "",
+      "られる dùng cho nhóm II. {帰|かえ}る là nhóm I (ngoại lệ). {帰|かえ}られる là thể bị động."
+     ],
+     "tipVi": "かえる (nhóm I) → かえれる."
+    },
+    {
+     "id": "form-kanou-08",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{見|み}る　→　thể khả năng là（　）",
+     "options": [
+      "{見|み}れる",
+      "{見|み}させる",
+      "{見|み}せる",
+      "{見|み}られる"
+     ],
+     "answer": 3,
+     "fullJa": "{見|み}る　→　thể khả năng là　{見|み}られる",
+     "meaningVi": "xem được",
+     "explainVi": "{見|み}る là nhóm II: bỏ る, thêm られる.",
+     "wrongVi": [
+      "Cách nói tắt (bỏ ら) trong văn nói, không chuẩn.",
+      "{見|み}させる là thể sai khiến.",
+      "{見|み}せる là động từ khác: cho xem.",
+      ""
+     ],
+     "tipVi": "みる → みられる."
+    },
+    {
+     "id": "form-kanou-09",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "わたしは　ピアノ（　）{弾|ひ}けます。",
+     "options": [
+      "に",
+      "が",
+      "へ",
+      "で"
+     ],
+     "answer": 1,
+     "fullJa": "わたしは　ピアノが　{弾|ひ}けます。",
+     "meaningVi": "Tôi chơi được piano.",
+     "explainVi": "Với thể khả năng, tân ngữ thường đánh dấu bằng が thay cho を.",
+     "wrongVi": [
+      "に không dùng cho tân ngữ.",
+      "",
+      "へ chỉ hướng.",
+      "で chỉ nơi chốn, phương tiện."
+     ],
+     "tipVi": "Nを　V → Nが　Vできる."
+    },
+    {
+     "id": "form-kanou-10",
+     "covers": [
+      "kanou"
+     ],
+     "coversVi": [
+      "Thể khả năng"
+     ],
+     "prompt": "{忙|いそが}しくて、{今日|きょう}は（　）。",
+     "options": [
+      "{行|い}けれません",
+      "{行|い}きられません",
+      "{行|い}かれません",
+      "{行|い}けません"
+     ],
+     "answer": 3,
+     "fullJa": "{忙|いそが}しくて、{今日|きょう}は　{行|い}けません。",
+     "meaningVi": "Bận quá nên hôm nay tôi không đi được.",
+     "explainVi": "{行|い}く → {行|い}ける → phủ định lịch sự {行|い}けません.",
+     "wrongVi": [
+      "Thừa れ.",
+      "られる chỉ dùng cho nhóm II.",
+      "かれ là thể bị động.",
+      ""
+     ],
+     "tipVi": "Thể khả năng chia như nhóm II: いける → いけません."
+    }
+   ]
+  },
+  {
+   "id": "form-ikou",
+   "titleVi": "Thể ý chí",
+   "subtitleVi": "Định làm, rủ: おう, よう, しよう, こよう",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-ikou-01",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "（Nói với bạn）ちょっと（　）か。",
+     "options": [
+      "{休|やす}まう",
+      "{休|やす}むう",
+      "{休|やす}みよう",
+      "{休|やす}もう"
+     ],
+     "answer": 3,
+     "fullJa": "ちょっと　{休|やす}もうか。",
+     "meaningVi": "Nghỉ một chút nhé?",
+     "explainVi": "Thể ý chí nhóm I: đổi âm cuối sang hàng お rồi thêm う. む → も → {休|やす}もう. Là dạng thân mật của ～ましょう.",
+     "wrongVi": [
+      "Hàng お của む là も, không phải ま.",
+      "Không ghép う vào thể từ điển.",
+      "よう chỉ dùng cho nhóm II.",
+      ""
+     ],
+     "tipVi": "Nhóm I: u → o + う. やすむ → やすもう."
+    },
+    {
+     "id": "form-ikou-02",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "（Nói với bạn）いっしょに（　）。",
+     "options": [
+      "{食|た}べよう",
+      "{食|た}べるよう",
+      "{食|た}べおう",
+      "{食|た}べろう"
+     ],
+     "answer": 0,
+     "fullJa": "いっしょに　{食|た}べよう。",
+     "meaningVi": "Cùng ăn đi.",
+     "explainVi": "Nhóm II: bỏ る, thêm よう → {食|た}べよう.",
+     "wrongVi": [
+      "",
+      "Không giữ る.",
+      "おう là cách nhóm I.",
+      "ろう không có. ろ là thể mệnh lệnh của nhóm II."
+     ],
+     "tipVi": "Nhóm II: bỏ る + よう."
+    },
+    {
+     "id": "form-ikou-03",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{明日|あした}から　{毎日|まいにち}　{運動|うんどう}（　）と　{思|おも}って　います。",
+     "options": [
+      "すろう",
+      "しろう",
+      "さよう",
+      "しよう"
+     ],
+     "answer": 3,
+     "fullJa": "{明日|あした}から　{毎日|まいにち}　{運動|うんどう}しようと　{思|おも}って　います。",
+     "meaningVi": "Tôi định từ mai sẽ tập thể dục mỗi ngày.",
+     "explainVi": "Thể ý chí của する là しよう. Vようと　{思|おも}って　います = tôi định làm V.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "Không có dạng này. しろ là mệnh lệnh.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "する → しよう, くる → こよう."
+    },
+    {
+     "id": "form-ikou-04",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{来年|らいねん}も　ここへ（　）と　{思|おも}って　います。",
+     "options": [
+      "{来|こ}よう",
+      "{来|こ}う",
+      "{来|き}よう",
+      "{来|く}ろう"
+     ],
+     "answer": 0,
+     "fullJa": "{来年|らいねん}も　ここへ　{来|こ}ようと　{思|おも}って　います。",
+     "meaningVi": "Năm sau tôi cũng định đến đây.",
+     "explainVi": "Thể ý chí của {来|く}る là {来|こ}よう (đọc こ).",
+     "wrongVi": [
+      "",
+      "Thiếu よ.",
+      "Đọc き là sai.",
+      "Không có dạng này."
+     ],
+     "tipVi": "くる → こよう."
+    },
+    {
+     "id": "form-ikou-05",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{帰|かえ}る　→　thể ý chí là（　）",
+     "options": [
+      "{帰|かえ}ろう",
+      "{帰|かえ}りよう",
+      "{帰|かえ}るう",
+      "{帰|かえ}よう"
+     ],
+     "answer": 0,
+     "fullJa": "{帰|かえ}る　→　thể ý chí là　{帰|かえ}ろう",
+     "meaningVi": "về thôi / định về",
+     "explainVi": "{帰|かえ}る là nhóm I: る → ろ + う → {帰|かえ}ろう.",
+     "wrongVi": [
+      "",
+      "Không giữ り.",
+      "Không ghép う vào thể từ điển.",
+      "よう dùng cho nhóm II. {帰|かえ}る là nhóm I (ngoại lệ)."
+     ],
+     "tipVi": "かえる → かえろう."
+    },
+    {
+     "id": "form-ikou-06",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{待|ま}つ　→　thể ý chí là（　）",
+     "options": [
+      "{待|ま}ちよう",
+      "{待|ま}とう",
+      "{待|ま}つう",
+      "{待|ま}たう"
+     ],
+     "answer": 1,
+     "fullJa": "{待|ま}つ　→　thể ý chí là　{待|ま}とう",
+     "meaningVi": "đợi nào / định đợi",
+     "explainVi": "Nhóm I: つ → と + う → {待|ま}とう.",
+     "wrongVi": [
+      "Gốc ます + よう là sai.",
+      "",
+      "Không ghép う vào thể từ điển.",
+      "Hàng お của つ là と."
+     ],
+     "tipVi": "つ → とう."
+    },
+    {
+     "id": "form-ikou-07",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{泳|およ}ぐ　→　thể ý chí là（　）",
+     "options": [
+      "{泳|およ}ごう",
+      "{泳|およ}ぎよう",
+      "{泳|およ}ぐう",
+      "{泳|およ}がう"
+     ],
+     "answer": 0,
+     "fullJa": "{泳|およ}ぐ　→　thể ý chí là　{泳|およ}ごう",
+     "meaningVi": "bơi nào / định bơi",
+     "explainVi": "Nhóm I: ぐ → ご + う → {泳|およ}ごう.",
+     "wrongVi": [
+      "",
+      "Gốc ます + よう là sai.",
+      "Không ghép う vào thể từ điển.",
+      "Hàng お của ぐ là ご."
+     ],
+     "tipVi": "ぐ → ごう."
+    },
+    {
+     "id": "form-ikou-08",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{会社|かいしゃ}を　やめて、{国|くに}へ（　）と　{思|おも}って　います。",
+     "options": [
+      "{帰|かえ}れ",
+      "{帰|かえ}ろう",
+      "{帰|かえ}りましょう",
+      "{帰|かえ}りよう"
+     ],
+     "answer": 1,
+     "fullJa": "{会社|かいしゃ}を　やめて、{国|くに}へ　{帰|かえ}ろうと　{思|おも}って　います。",
+     "meaningVi": "Tôi định nghỉ việc ở công ty rồi về nước.",
+     "explainVi": "Vようと　{思|おも}って　います = định làm V. Trước と phải là thể ý chí thông thường.",
+     "wrongVi": [
+      "{帰|かえ}れ là thể mệnh lệnh.",
+      "",
+      "～ましょう là lời rủ lịch sự, không đứng trước と　{思|おも}って　います.",
+      "{帰|かえ}る là nhóm I, không dùng よう."
+     ],
+     "tipVi": "Định làm: Vよう + と　{思|おも}って　います."
+    },
+    {
+     "id": "form-ikou-09",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{見|み}る　→　thể ý chí là（　）",
+     "options": [
+      "{見|み}おう",
+      "{見|み}よう",
+      "{見|み}りよう",
+      "{見|み}ろう"
+     ],
+     "answer": 1,
+     "fullJa": "{見|み}る　→　thể ý chí là　{見|み}よう",
+     "meaningVi": "xem nào / định xem",
+     "explainVi": "Nhóm II: bỏ る, thêm よう → {見|み}よう.",
+     "wrongVi": [
+      "おう là cách nhóm I.",
+      "",
+      "Không giữ り.",
+      "Không có dạng này."
+     ],
+     "tipVi": "みる → みよう."
+    },
+    {
+     "id": "form-ikou-10",
+     "covers": [
+      "ikou"
+     ],
+     "coversVi": [
+      "Thể ý chí"
+     ],
+     "prompt": "{会|あ}う　→　thể ý chí là（　）",
+     "options": [
+      "{会|あ}よう",
+      "{会|あ}いよう",
+      "{会|あ}わう",
+      "{会|あ}おう"
+     ],
+     "answer": 3,
+     "fullJa": "{会|あ}う　→　thể ý chí là　{会|あ}おう",
+     "meaningVi": "gặp nhau nào / định gặp",
+     "explainVi": "Nhóm I đuôi う: う → お + う → {会|あ}おう.",
+     "wrongVi": [
+      "Thiếu お.",
+      "Gốc ます + よう là sai.",
+      "わ dùng cho thể ない.",
+      ""
+     ],
+     "tipVi": "う → おう: あう → あおう, かう → かおう."
+    }
+   ]
+  },
+  {
+   "id": "form-meirei",
+   "titleVi": "Thể mệnh lệnh, cấm chỉ",
+   "subtitleVi": "Ra lệnh: え, ろ, しろ, こい; cấm: Vるな",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-meirei-01",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "（Huấn luyện viên hét）もっと　{速|はや}く（　）！",
+     "options": [
+      "{走|はし}るろ",
+      "{走|はし}れろ",
+      "{走|はし}れ",
+      "{走|はし}ろ"
+     ],
+     "answer": 2,
+     "fullJa": "もっと　{速|はや}く　{走|はし}れ！",
+     "meaningVi": "Chạy nhanh hơn nữa!",
+     "explainVi": "Thể mệnh lệnh nhóm I: đổi âm cuối sang hàng え. {走|はし}る (nhóm I ngoại lệ) → {走|はし}れ.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "Thừa ろ.",
+      "",
+      "ろ là cách của nhóm II. {走|はし}る là nhóm I."
+     ],
+     "tipVi": "Nhóm I: u → e. はしる → はしれ, いく → いけ."
+    },
+    {
+     "id": "form-meirei-02",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "（Bố gọi con）{早|はや}く（　）！",
+     "options": [
+      "{起|お}きれ",
+      "{起|お}けろ",
+      "{起|お}きろ",
+      "{起|お}きるろ"
+     ],
+     "answer": 2,
+     "fullJa": "{早|はや}く　{起|お}きろ！",
+     "meaningVi": "Dậy mau!",
+     "explainVi": "Thể mệnh lệnh nhóm II: bỏ る, thêm ろ → {起|お}きろ.",
+     "wrongVi": [
+      "れ là cách nhóm I.",
+      "Không có dạng này.",
+      "",
+      "Không giữ る."
+     ],
+     "tipVi": "Nhóm II: bỏ る + ろ."
+    },
+    {
+     "id": "form-meirei-03",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "こっちへ（　）！",
+     "options": [
+      "{来|き}ろ",
+      "{来|く}れ",
+      "{来|こ}い",
+      "{来|こ}れ"
+     ],
+     "answer": 2,
+     "fullJa": "こっちへ　{来|こ}い！",
+     "meaningVi": "Lại đây!",
+     "explainVi": "Thể mệnh lệnh của {来|く}る là {来|こ}い.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "くれ là mệnh lệnh của くれる (cho tôi).",
+      "",
+      "Không có dạng này."
+     ],
+     "tipVi": "くる → こい, する → しろ."
+    },
+    {
+     "id": "form-meirei-04",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "ちゃんと　{勉強|べんきょう}（　）！",
+     "options": [
+      "せろ",
+      "しれ",
+      "すれ",
+      "しろ"
+     ],
+     "answer": 3,
+     "fullJa": "ちゃんと　{勉強|べんきょう}しろ！",
+     "meaningVi": "Học hành cho đàng hoàng vào!",
+     "explainVi": "Thể mệnh lệnh của する là しろ.",
+     "wrongVi": [
+      "Không dùng せろ.",
+      "Không có dạng này.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "する → しろ."
+    },
+    {
+     "id": "form-meirei-05",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "（Biển báo）ここに　{車|くるま}を（　）。",
+     "options": [
+      "{止|と}めな",
+      "{止|と}めないな",
+      "{止|と}めるな",
+      "{止|と}めろな"
+     ],
+     "answer": 2,
+     "fullJa": "ここに　{車|くるま}を　{止|と}めるな。",
+     "meaningVi": "Cấm đỗ xe ở đây.",
+     "explainVi": "Thể cấm chỉ: thể từ điển + な → {止|と}めるな (đừng đỗ).",
+     "wrongVi": [
+      "Phải dùng thể từ điển {止|と}める, không bỏ る.",
+      "Không ghép な sau thể ない.",
+      "",
+      "Không ghép な sau thể mệnh lệnh."
+     ],
+     "tipVi": "Cấm: Vる + な. いくな, たべるな, するな."
+    },
+    {
+     "id": "form-meirei-06",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "{危|あぶ}ない！（　）！",
+     "options": [
+      "{触|さわ}るな",
+      "{触|さわ}らな",
+      "{触|さわ}れな",
+      "{触|さわ}ってな"
+     ],
+     "answer": 0,
+     "fullJa": "{危|あぶ}ない！　{触|さわ}るな！",
+     "meaningVi": "Nguy hiểm! Đừng chạm vào!",
+     "explainVi": "Thể cấm chỉ: {触|さわ}る + な.",
+     "wrongVi": [
+      "",
+      "Không có dạng này.",
+      "Không ghép な vào thể mệnh lệnh.",
+      "Không ghép な vào thể て."
+     ],
+     "tipVi": "Vる + な = cấm."
+    },
+    {
+     "id": "form-meirei-07",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "{待|ま}つ　→　thể mệnh lệnh là（　）",
+     "options": [
+      "{待|ま}て",
+      "{待|ま}ちろ",
+      "{待|ま}たれ",
+      "{待|ま}つろ"
+     ],
+     "answer": 0,
+     "fullJa": "{待|ま}つ　→　thể mệnh lệnh là　{待|ま}て",
+     "meaningVi": "Đợi đó!",
+     "explainVi": "Nhóm I: つ → て → {待|ま}て.",
+     "wrongVi": [
+      "",
+      "ろ là cách nhóm II.",
+      "Không có dạng này.",
+      "Không có dạng này."
+     ],
+     "tipVi": "つ → て: まつ → まて."
+    },
+    {
+     "id": "form-meirei-08",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "{飲|の}む　→　thể mệnh lệnh là（　）",
+     "options": [
+      "{飲|の}もう",
+      "{飲|の}まろ",
+      "{飲|の}め",
+      "{飲|の}みろ"
+     ],
+     "answer": 2,
+     "fullJa": "{飲|の}む　→　thể mệnh lệnh là　{飲|の}め",
+     "meaningVi": "Uống đi!",
+     "explainVi": "Nhóm I: む → め → {飲|の}め.",
+     "wrongVi": [
+      "{飲|の}もう là thể ý chí (uống nào).",
+      "Không có dạng này.",
+      "",
+      "Gốc ます + ろ là sai."
+     ],
+     "tipVi": "む → め."
+    },
+    {
+     "id": "form-meirei-09",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "{入|はい}る　→　thể cấm chỉ là（　）",
+     "options": [
+      "{入|はい}れな",
+      "{入|はい}らないな",
+      "{入|はい}らな",
+      "{入|はい}るな"
+     ],
+     "answer": 3,
+     "fullJa": "{入|はい}る　→　thể cấm chỉ là　{入|はい}るな",
+     "meaningVi": "Cấm vào!",
+     "explainVi": "Thể từ điển + な → {入|はい}るな.",
+     "wrongVi": [
+      "Không ghép な vào thể mệnh lệnh.",
+      "Không ghép な vào thể ない.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "Biển báo: {入|はい}るな = cấm vào."
+    },
+    {
+     "id": "form-meirei-10",
+     "covers": [
+      "meirei"
+     ],
+     "coversVi": [
+      "Thể mệnh lệnh, cấm chỉ"
+     ],
+     "prompt": "{頑張|がんば}る　→　thể mệnh lệnh là（　）",
+     "options": [
+      "{頑張|がんば}ろ",
+      "{頑張|がんば}りろ",
+      "{頑張|がんば}れ",
+      "{頑張|がんば}るれ"
+     ],
+     "answer": 2,
+     "fullJa": "{頑張|がんば}る　→　thể mệnh lệnh là　{頑張|がんば}れ",
+     "meaningVi": "Cố lên!",
+     "explainVi": "{頑張|がんば}る là nhóm I: る → れ → {頑張|がんば}れ. Câu cổ vũ rất hay gặp.",
+     "wrongVi": [
+      "ろ là cách nhóm II.",
+      "Gốc ます + ろ là sai.",
+      "",
+      "Không có dạng này."
+     ],
+     "tipVi": "がんばれ! = cố lên!"
+    }
+   ]
+  },
+  {
+   "id": "form-ba",
+   "titleVi": "Thể điều kiện ば",
+   "subtitleVi": "Nếu: えば, れば, ければ, なら, なければ",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-ba-01",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "この　ボタンを（　）、ドアが　{開|あ}きます。",
+     "options": [
+      "{押|お}せば",
+      "{押|お}さば",
+      "{押|お}すれば",
+      "{押|お}しば"
+     ],
+     "answer": 0,
+     "fullJa": "この　ボタンを　{押|お}せば、ドアが　{開|あ}きます。",
+     "meaningVi": "Ấn nút này thì cửa sẽ mở.",
+     "explainVi": "Thể ば nhóm I: đổi âm cuối sang hàng え rồi thêm ば. す → せ → {押|お}せば.",
+     "wrongVi": [
+      "",
+      "Hàng え của す là せ, không phải さ.",
+      "すれば là thể ば của する.",
+      "Gốc ます + ば là sai."
+     ],
+     "tipVi": "Nhóm I: u → e + ば."
+    },
+    {
+     "id": "form-ba-02",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{明日|あした}　{雨|あめ}が（　）、{行|い}きません。",
+     "options": [
+      "{降|ふ}りれば",
+      "{降|ふ}るば",
+      "{降|ふ}らば",
+      "{降|ふ}れば"
+     ],
+     "answer": 3,
+     "fullJa": "{明日|あした}　{雨|あめ}が　{降|ふ}れば、{行|い}きません。",
+     "meaningVi": "Nếu mai trời mưa thì tôi không đi.",
+     "explainVi": "{降|ふ}る (nhóm I): る → れ + ば → {降|ふ}れば.",
+     "wrongVi": [
+      "Gốc ます + れば là sai.",
+      "Không ghép ば vào thể từ điển.",
+      "ら là hàng あ, không dùng cho thể ば.",
+      ""
+     ],
+     "tipVi": "ふる → ふれば."
+    },
+    {
+     "id": "form-ba-03",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "（　）、{買|か}います。",
+     "options": [
+      "{安|やす}かれば",
+      "{安|やす}いれば",
+      "{安|やす}ければ",
+      "{安|やす}くば"
+     ],
+     "answer": 2,
+     "fullJa": "{安|やす}ければ、{買|か}います。",
+     "meaningVi": "Nếu rẻ thì tôi mua.",
+     "explainVi": "Tính từ い: bỏ い, thêm ければ → {安|やす}ければ.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "Không giữ い.",
+      "",
+      "Thiếu けれ."
+     ],
+     "tipVi": "い → ければ."
+    },
+    {
+     "id": "form-ba-04",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{時間|じかん}が（　）、{手伝|てつだ}います。",
+     "options": [
+      "ありれば",
+      "あれば",
+      "あるば",
+      "あれれば"
+     ],
+     "answer": 1,
+     "fullJa": "{時間|じかん}が　あれば、{手伝|てつだ}います。",
+     "meaningVi": "Nếu có thời gian thì tôi sẽ giúp.",
+     "explainVi": "ある → あれば.",
+     "wrongVi": [
+      "Gốc ます + れば là sai.",
+      "",
+      "Không ghép ば vào thể từ điển.",
+      "Thừa れ."
+     ],
+     "tipVi": "ある → あれば."
+    },
+    {
+     "id": "form-ba-05",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{田中|たなか}さんが（　）、パーティーは　{楽|たの}しく　なります。",
+     "options": [
+      "{来|こ}れば",
+      "{来|く}るば",
+      "{来|き}れば",
+      "{来|く}れば"
+     ],
+     "answer": 3,
+     "fullJa": "{田中|たなか}さんが　{来|く}れば、パーティーは　{楽|たの}しく　なります。",
+     "meaningVi": "Nếu anh Tanaka đến thì bữa tiệc sẽ vui.",
+     "explainVi": "Thể ば của {来|く}る là {来|く}れば (đọc く).",
+     "wrongVi": [
+      "Đọc こ là sai.",
+      "Không ghép ば vào thể từ điển.",
+      "Đọc き là sai.",
+      ""
+     ],
+     "tipVi": "くる → くれば, する → すれば."
+    },
+    {
+     "id": "form-ba-06",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{練習|れんしゅう}（　）、{上手|じょうず}に　なります。",
+     "options": [
+      "されば",
+      "しれば",
+      "すれば",
+      "すば"
+     ],
+     "answer": 2,
+     "fullJa": "{練習|れんしゅう}すれば、{上手|じょうず}に　なります。",
+     "meaningVi": "Nếu luyện tập thì sẽ giỏi lên.",
+     "explainVi": "Thể ば của する là すれば.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "Không có dạng này.",
+      "",
+      "Thiếu れ."
+     ],
+     "tipVi": "する → すれば."
+    },
+    {
+     "id": "form-ba-07",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{天気|てんき}が（　）、{富士山|ふじさん}が　{見|み}えます。",
+     "options": [
+      "よければ",
+      "よいれば",
+      "いいば",
+      "いければ"
+     ],
+     "answer": 0,
+     "fullJa": "{天気|てんき}が　よければ、{富士山|ふじさん}が　{見|み}えます。",
+     "meaningVi": "Nếu trời đẹp thì nhìn thấy núi Phú Sĩ.",
+     "explainVi": "いい khi chia đổi thành よ: よければ.",
+     "wrongVi": [
+      "",
+      "Không giữ い.",
+      "Không ghép ば vào いい.",
+      "いい chia thì đổi thành よ."
+     ],
+     "tipVi": "いい → よければ."
+    },
+    {
+     "id": "form-ba-08",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{暇|ひま}（　）、{手伝|てつだ}って　ください。",
+     "options": [
+      "なら",
+      "ければ",
+      "だば",
+      "れば"
+     ],
+     "answer": 0,
+     "fullJa": "{暇|ひま}　なら、{手伝|てつだ}って　ください。",
+     "meaningVi": "Nếu rảnh thì giúp tôi nhé.",
+     "explainVi": "Tính từ な và danh từ: dùng なら (dạng điều kiện tương đương ば).",
+     "wrongVi": [
+      "",
+      "ければ chỉ dùng cho tính từ い.",
+      "Không có dạng này.",
+      "れば dùng cho động từ."
+     ],
+     "tipVi": "Aな / N + なら."
+    },
+    {
+     "id": "form-ba-09",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{食|た}べる　→　thể ば là（　）",
+     "options": [
+      "{食|た}べれば",
+      "{食|た}べるば",
+      "{食|た}べば",
+      "{食|た}べければ"
+     ],
+     "answer": 0,
+     "fullJa": "{食|た}べる　→　thể ば là　{食|た}べれば",
+     "meaningVi": "nếu ăn",
+     "explainVi": "Nhóm II: bỏ る, thêm れば → {食|た}べれば.",
+     "wrongVi": [
+      "",
+      "Không ghép ば vào thể từ điển.",
+      "Thiếu れ.",
+      "ければ dùng cho tính từ い."
+     ],
+     "tipVi": "Nhóm II: bỏ る + れば."
+    },
+    {
+     "id": "form-ba-10",
+     "covers": [
+      "ba"
+     ],
+     "coversVi": [
+      "Thể điều kiện ば"
+     ],
+     "prompt": "{急|いそ}が（　）、{電車|でんしゃ}に　{間|ま}に{合|あ}いません。",
+     "options": [
+      "ないれば",
+      "なかれば",
+      "なければ",
+      "ないば"
+     ],
+     "answer": 2,
+     "fullJa": "{急|いそ}が　なければ、{電車|でんしゃ}に　{間|ま}に{合|あ}いません。",
+     "meaningVi": "Không nhanh lên thì sẽ không kịp tàu.",
+     "explainVi": "Phủ định + ば: ない → なければ (giống tính từ い).",
+     "wrongVi": [
+      "Không giữ い.",
+      "Không có dạng này.",
+      "",
+      "Không ghép ば vào ない."
+     ],
+     "tipVi": "ない → なければ."
+    }
+   ]
+  },
+  {
+   "id": "form-ukemi",
+   "titleVi": "Thể bị động",
+   "subtitleVi": "Bị, được: あれる, られる, される, こられる",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-ukemi-01",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "わたしは　{先生|せんせい}に（　）。",
+     "options": [
+      "{褒|ほ}められました",
+      "{褒|ほ}まれました",
+      "{褒|ほ}めれました",
+      "{褒|ほ}めさせました"
+     ],
+     "answer": 0,
+     "fullJa": "わたしは　{先生|せんせい}に　{褒|ほ}められました。",
+     "meaningVi": "Tôi được thầy giáo khen.",
+     "explainVi": "Thể bị động nhóm II: bỏ る, thêm られる. {褒|ほ}める → {褒|ほ}められる → {褒|ほ}められました. Người làm hành động đi với に.",
+     "wrongVi": [
+      "",
+      "{褒|ほ}める là nhóm II, không chia như nhóm I.",
+      "Thiếu ら.",
+      "させる là thể sai khiến."
+     ],
+     "tipVi": "Nhóm II: bỏ る + られる."
+    },
+    {
+     "id": "form-ukemi-02",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "わたしは　{犬|いぬ}に　{手|て}を（　）。",
+     "options": [
+      "{噛|か}みられました",
+      "{噛|か}まれました",
+      "{噛|か}めました",
+      "{噛|か}ませました"
+     ],
+     "answer": 1,
+     "fullJa": "わたしは　{犬|いぬ}に　{手|て}を　{噛|か}まれました。",
+     "meaningVi": "Tôi bị chó cắn vào tay.",
+     "explainVi": "Thể bị động nhóm I: đổi âm cuối sang hàng あ rồi thêm れる. む → ま → {噛|か}まれる.",
+     "wrongVi": [
+      "Gốc ます + られる là sai.",
+      "",
+      "{噛|か}めます là thể khả năng.",
+      "{噛|か}ませます là thể sai khiến."
+     ],
+     "tipVi": "Nhóm I: u → a + れる."
+    },
+    {
+     "id": "form-ukemi-03",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "わたしは　{電車|でんしゃ}で　{足|あし}を（　）。",
+     "options": [
+      "{踏|ふ}めました",
+      "{踏|ふ}まれました",
+      "{踏|ふ}みられました",
+      "{踏|ふ}まされました"
+     ],
+     "answer": 1,
+     "fullJa": "わたしは　{電車|でんしゃ}で　{足|あし}を　{踏|ふ}まれました。",
+     "meaningVi": "Tôi bị giẫm vào chân trên tàu.",
+     "explainVi": "{踏|ふ}む → {踏|ふ}まれる. Bị động thường dùng khi mình chịu thiệt.",
+     "wrongVi": [
+      "Thể khả năng.",
+      "",
+      "Gốc ます + られる là sai.",
+      "Đó là bị động sai khiến (bị bắt giẫm)."
+     ],
+     "tipVi": "ふむ → ふまれる."
+    },
+    {
+     "id": "form-ukemi-04",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "この　お{寺|てら}は　８００{年|ねん}{前|まえ}に（　）。",
+     "options": [
+      "{建|た}たれました",
+      "{建|た}てさせました",
+      "{建|た}てれました",
+      "{建|た}てられました"
+     ],
+     "answer": 3,
+     "fullJa": "この　お{寺|てら}は　８００{年|ねん}{前|まえ}に　{建|た}てられました。",
+     "meaningVi": "Ngôi chùa này được xây dựng 800 năm trước.",
+     "explainVi": "{建|た}てる (nhóm II) → {建|た}てられる. Bị động dùng khi nói về công trình, sự việc mà không nhắc người làm.",
+     "wrongVi": [
+      "Chia như nhóm I là sai.",
+      "Thể sai khiến.",
+      "Thiếu ら.",
+      ""
+     ],
+     "tipVi": "Công trình, sản phẩm: ～られました."
+    },
+    {
+     "id": "form-ukemi-05",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "{来|く}る　→　thể bị động là（　）",
+     "options": [
+      "{来|こ}られる",
+      "{来|こ}れる",
+      "{来|き}られる",
+      "{来|く}られる"
+     ],
+     "answer": 0,
+     "fullJa": "{来|く}る　→　thể bị động là　{来|こ}られる",
+     "meaningVi": "bị (ai) đến (gây phiền)",
+     "explainVi": "Thể bị động của {来|く}る là {来|こ}られる, giống thể khả năng.",
+     "wrongVi": [
+      "",
+      "Thiếu ら.",
+      "Đọc き là sai.",
+      "Đọc く là sai."
+     ],
+     "tipVi": "くる → こられる."
+    },
+    {
+     "id": "form-ukemi-06",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "する　→　thể bị động là（　）",
+     "options": [
+      "すられる",
+      "される",
+      "させる",
+      "しられる"
+     ],
+     "answer": 1,
+     "fullJa": "する　→　thể bị động là　される",
+     "meaningVi": "bị làm / được làm",
+     "explainVi": "Thể bị động của する là される.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "",
+      "させる là thể sai khiến.",
+      "Không có dạng này."
+     ],
+     "tipVi": "する → される."
+    },
+    {
+     "id": "form-ukemi-07",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "{言|い}う　→　thể bị động là（　）",
+     "options": [
+      "{言|い}あれる",
+      "{言|い}いれる",
+      "{言|い}われる",
+      "{言|い}えられる"
+     ],
+     "answer": 2,
+     "fullJa": "{言|い}う　→　thể bị động là　{言|い}われる",
+     "meaningVi": "bị nói / được nói",
+     "explainVi": "Đuôi う đổi thành わ (giống thể ない): {言|い}わない → {言|い}われる.",
+     "wrongVi": [
+      "う phải thành わ, không phải あ.",
+      "Gốc ます + れる là sai.",
+      "",
+      "Không có dạng này."
+     ],
+     "tipVi": "う → われる: いう → いわれる."
+    },
+    {
+     "id": "form-ukemi-08",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "わたしは　{母|はは}（　）{叱|しか}られました。",
+     "options": [
+      "を",
+      "に",
+      "が",
+      "で"
+     ],
+     "answer": 1,
+     "fullJa": "わたしは　{母|はは}に　{叱|しか}られました。",
+     "meaningVi": "Tôi bị mẹ mắng.",
+     "explainVi": "Câu bị động: người chịu là chủ ngữ (わたしは), người làm đi với に.",
+     "wrongVi": [
+      "を không dùng cho người làm hành động.",
+      "",
+      "が không dùng cho người làm trong câu bị động.",
+      "で không chỉ người làm."
+     ],
+     "tipVi": "Bị động: (người làm)に + Vれる/られる."
+    },
+    {
+     "id": "form-ukemi-09",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "{日本|にほん}の　アニメは　{世界中|せかいじゅう}で（　）。",
+     "options": [
+      "{見|み}させて　います",
+      "{見|み}られて　います",
+      "{見|み}れて　います",
+      "{見|み}せて　います"
+     ],
+     "answer": 1,
+     "fullJa": "{日本|にほん}の　アニメは　{世界中|せかいじゅう}で　{見|み}られて　います。",
+     "meaningVi": "Phim hoạt hình Nhật được xem khắp thế giới.",
+     "explainVi": "{見|み}る → {見|み}られる. Vられて　います = đang được (nhiều người) làm.",
+     "wrongVi": [
+      "Thể sai khiến.",
+      "",
+      "Thiếu ら.",
+      "{見|み}せる là \"cho xem\"."
+     ],
+     "tipVi": "Được nhiều người làm: ～られて　います."
+    },
+    {
+     "id": "form-ukemi-10",
+     "covers": [
+      "ukemi"
+     ],
+     "coversVi": [
+      "Thể bị động"
+     ],
+     "prompt": "{雨|あめ}に（　）、{服|ふく}が　ぬれました。",
+     "options": [
+      "{降|ふ}って",
+      "{降|ふ}らせて",
+      "{降|ふ}られて",
+      "{降|ふ}れて"
+     ],
+     "answer": 2,
+     "fullJa": "{雨|あめ}に　{降|ふ}られて、{服|ふく}が　ぬれました。",
+     "meaningVi": "Bị mắc mưa nên quần áo ướt hết.",
+     "explainVi": "Bị động gây phiền: {雨|あめ}に　{降|ふ}られる = bị mắc mưa (mình chịu ảnh hưởng xấu).",
+     "wrongVi": [
+      "{雨|あめ}に　{降|ふ}って sai trợ từ và sai nghĩa. Thể chủ động phải là {雨|あめ}が　{降|ふ}って.",
+      "Thể sai khiến.",
+      "",
+      "{降|ふ}れる không phải bị động."
+     ],
+     "tipVi": "Bị phiền vì việc người/vật khác làm: bị động."
+    }
+   ]
+  },
+  {
+   "id": "form-shieki",
+   "titleVi": "Thể sai khiến",
+   "subtitleVi": "Bắt, cho làm: あせる, させる, こさせる",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-shieki-01",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{先生|せんせい}は　{学生|がくせい}に　{作文|さくぶん}を（　）。",
+     "options": [
+      "{書|か}けさせました",
+      "{書|か}かれました",
+      "{書|か}きさせました",
+      "{書|か}かせました"
+     ],
+     "answer": 3,
+     "fullJa": "{先生|せんせい}は　{学生|がくせい}に　{作文|さくぶん}を　{書|か}かせました。",
+     "meaningVi": "Thầy giáo bắt học sinh viết bài văn.",
+     "explainVi": "Thể sai khiến nhóm I: đổi âm cuối sang hàng あ rồi thêm せる. {書|か}く → {書|か}かせる. Người bị bắt làm đi với に.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "Thể bị động.",
+      "Gốc ます + させる là sai.",
+      ""
+     ],
+     "tipVi": "Nhóm I: u → a + せる."
+    },
+    {
+     "id": "form-shieki-02",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{母|はは}は　{子|こ}どもに　{野菜|やさい}を（　）。",
+     "options": [
+      "{食|た}べさせました",
+      "{食|た}べせました",
+      "{食|た}べさせられました",
+      "{食|た}べられました"
+     ],
+     "answer": 0,
+     "fullJa": "{母|はは}は　{子|こ}どもに　{野菜|やさい}を　{食|た}べさせました。",
+     "meaningVi": "Mẹ bắt con ăn rau.",
+     "explainVi": "Nhóm II: bỏ る, thêm させる → {食|た}べさせる.",
+     "wrongVi": [
+      "",
+      "Thiếu さ.",
+      "Thể bị động sai khiến (bị bắt ăn), chủ ngữ phải là người bị bắt.",
+      "Thể bị động."
+     ],
+     "tipVi": "Nhóm II: bỏ る + させる."
+    },
+    {
+     "id": "form-shieki-03",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{部長|ぶちょう}は　わたしを　{大阪|おおさか}へ　{出張|しゅっちょう}（　）。",
+     "options": [
+      "しせました",
+      "されました",
+      "すさせました",
+      "させました"
+     ],
+     "answer": 3,
+     "fullJa": "{部長|ぶちょう}は　わたしを　{大阪|おおさか}へ　{出張|しゅっちょう}させました。",
+     "meaningVi": "Trưởng phòng cho tôi đi công tác Osaka.",
+     "explainVi": "Thể sai khiến của する là させる.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "Thể bị động.",
+      "Không có dạng này.",
+      ""
+     ],
+     "tipVi": "する → させる."
+    },
+    {
+     "id": "form-shieki-04",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{子|こ}どもを　{公園|こうえん}で（　）。",
+     "options": [
+      "{遊|あそ}べさせます",
+      "{遊|あそ}ばせます",
+      "{遊|あそ}ばれます",
+      "{遊|あそ}びさせます"
+     ],
+     "answer": 1,
+     "fullJa": "{子|こ}どもを　{公園|こうえん}で　{遊|あそ}ばせます。",
+     "meaningVi": "Tôi cho con chơi ở công viên.",
+     "explainVi": "{遊|あそ}ぶ → {遊|あそ}ばせる. Với động từ không có tân ngữ, người được cho làm đi với を.",
+     "wrongVi": [
+      "Không có dạng này.",
+      "",
+      "Thể bị động.",
+      "Gốc ます + させる là sai."
+     ],
+     "tipVi": "Tự động từ: (người)を + Vせる."
+    },
+    {
+     "id": "form-shieki-05",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{来|く}る　→　thể sai khiến là（　）",
+     "options": [
+      "{来|き}させる",
+      "{来|く}させる",
+      "{来|こ}させる",
+      "{来|こ}せる"
+     ],
+     "answer": 2,
+     "fullJa": "{来|く}る　→　thể sai khiến là　{来|こ}させる",
+     "meaningVi": "bắt đến / cho đến",
+     "explainVi": "Thể sai khiến của {来|く}る là {来|こ}させる.",
+     "wrongVi": [
+      "Đọc き là sai.",
+      "Đọc く là sai.",
+      "",
+      "Thiếu さ."
+     ],
+     "tipVi": "くる → こさせる."
+    },
+    {
+     "id": "form-shieki-06",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{待|ま}つ　→　thể sai khiến là（　）",
+     "options": [
+      "{待|ま}たせる",
+      "{待|ま}ちさせる",
+      "{待|ま}たれる",
+      "{待|ま}てせる"
+     ],
+     "answer": 0,
+     "fullJa": "{待|ま}つ　→　thể sai khiến là　{待|ま}たせる",
+     "meaningVi": "bắt đợi",
+     "explainVi": "Nhóm I: つ → た + せる → {待|ま}たせる. Câu hay gặp: お{待|ま}たせしました (xin lỗi đã để chờ).",
+     "wrongVi": [
+      "",
+      "Gốc ます + させる là sai.",
+      "Thể bị động.",
+      "Không có dạng này."
+     ],
+     "tipVi": "まつ → またせる."
+    },
+    {
+     "id": "form-shieki-07",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "すみません、{少|すこ}し（　）いただけませんか。",
+     "options": [
+      "{休|やす}めて",
+      "{休|やす}まれて",
+      "{休|やす}みさせて",
+      "{休|やす}ませて"
+     ],
+     "answer": 3,
+     "fullJa": "すみません、{少|すこ}し　{休|やす}ませて　いただけませんか。",
+     "meaningVi": "Xin lỗi, cho tôi nghỉ một chút được không ạ?",
+     "explainVi": "Vさせて　いただけませんか = xin cho tôi được làm V. {休|やす}む → {休|やす}ませる → {休|やす}ませて.",
+     "wrongVi": [
+      "{休|やす}めて là thể て của {休|やす}める (cho nghỉ ngơi), không đúng mẫu.",
+      "Thể bị động.",
+      "Gốc ます + させる là sai.",
+      ""
+     ],
+     "tipVi": "Xin phép lịch sự: Vさせて　いただけませんか."
+    },
+    {
+     "id": "form-shieki-08",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{妹|いもうと}（　）{買|か}い{物|もの}に　{行|い}かせました。",
+     "options": [
+      "へ",
+      "が",
+      "で",
+      "を"
+     ],
+     "answer": 3,
+     "fullJa": "{妹|いもうと}を　{買|か}い{物|もの}に　{行|い}かせました。",
+     "meaningVi": "Tôi cho em gái đi mua sắm.",
+     "explainVi": "{行|い}く không có tân ngữ, nên người được cho đi đánh dấu bằng を.",
+     "wrongVi": [
+      "へ chỉ hướng.",
+      "が không dùng cho người bị sai khiến.",
+      "で chỉ nơi chốn.",
+      ""
+     ],
+     "tipVi": "Tự động từ → を. Tha động từ (đã có を) → に."
+    },
+    {
+     "id": "form-shieki-09",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{言|い}う　→　thể sai khiến là（　）",
+     "options": [
+      "{言|い}わせる",
+      "{言|い}あせる",
+      "{言|い}いさせる",
+      "{言|い}われる"
+     ],
+     "answer": 0,
+     "fullJa": "{言|い}う　→　thể sai khiến là　{言|い}わせる",
+     "meaningVi": "bắt nói / để cho nói",
+     "explainVi": "Đuôi う → わ + せる → {言|い}わせる.",
+     "wrongVi": [
+      "",
+      "う phải thành わ.",
+      "Gốc ます + させる là sai.",
+      "Thể bị động."
+     ],
+     "tipVi": "いう → いわせる."
+    },
+    {
+     "id": "form-shieki-10",
+     "covers": [
+      "shieki"
+     ],
+     "coversVi": [
+      "Thể sai khiến"
+     ],
+     "prompt": "{父|ちち}は　わたしに　ピアノを（　）。",
+     "options": [
+      "{習|なら}いさせました",
+      "{習|なら}われました",
+      "{習|なら}わせました",
+      "{習|なら}あせました"
+     ],
+     "answer": 2,
+     "fullJa": "{父|ちち}は　わたしに　ピアノを　{習|なら}わせました。",
+     "meaningVi": "Bố cho tôi học piano.",
+     "explainVi": "{習|なら}う → {習|なら}わせる. Đã có tân ngữ ピアノを nên người được cho học đi với に.",
+     "wrongVi": [
+      "Gốc ます + させる là sai.",
+      "Thể bị động.",
+      "",
+      "う phải thành わ."
+     ],
+     "tipVi": "ならう → ならわせる."
+    }
+   ]
+  },
+  {
+   "id": "form-shiekiukemi",
+   "titleVi": "Thể bị động sai khiến",
+   "subtitleVi": "Bị bắt làm: あされる, させられる",
+   "groupVi": "Kiểm tra từng thể N4",
+   "questions": [
+    {
+     "id": "form-shiekiukemi-01",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "わたしは　{母|はは}に　{野菜|やさい}を（　）。",
+     "options": [
+      "{食|た}べさせました",
+      "{食|た}べされました",
+      "{食|た}べられさせました",
+      "{食|た}べさせられました"
+     ],
+     "answer": 3,
+     "fullJa": "わたしは　{母|はは}に　{野菜|やさい}を　{食|た}べさせられました。",
+     "meaningVi": "Tôi bị mẹ bắt ăn rau.",
+     "explainVi": "Bị động sai khiến = bị bắt làm. Nhóm II: bỏ る + させられる.",
+     "wrongVi": [
+      "Đó là thể sai khiến: tôi bắt (ai đó) ăn.",
+      "Thiếu せら.",
+      "Sai thứ tự. させ (sai khiến) trước, られ (bị động) sau.",
+      ""
+     ],
+     "tipVi": "Nhóm II: させられる."
+    },
+    {
+     "id": "form-shiekiukemi-02",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{子|こ}どもの　とき、ピアノを（　）。",
+     "options": [
+      "{習|なら}わされました",
+      "{習|なら}われました",
+      "{習|なら}いさせられました",
+      "{習|なら}わせました"
+     ],
+     "answer": 0,
+     "fullJa": "{子|こ}どもの　とき、ピアノを　{習|なら}わされました。",
+     "meaningVi": "Hồi nhỏ tôi bị bắt học piano.",
+     "explainVi": "Nhóm I có dạng ngắn: hàng あ + される. {習|なら}う → {習|なら}わされる.",
+     "wrongVi": [
+      "",
+      "Thể bị động thường.",
+      "Gốc ます + させられる là sai.",
+      "Thể sai khiến: tôi bắt người khác học."
+     ],
+     "tipVi": "Nhóm I: u → a + される."
+    },
+    {
+     "id": "form-shiekiukemi-03",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{部長|ぶちょう}に　{残業|ざんぎょう}（　）。",
+     "options": [
+      "されさせました",
+      "させられました",
+      "させました",
+      "しられました"
+     ],
+     "answer": 1,
+     "fullJa": "{部長|ぶちょう}に　{残業|ざんぎょう}させられました。",
+     "meaningVi": "Tôi bị trưởng phòng bắt làm thêm giờ.",
+     "explainVi": "Bị động sai khiến của する là させられる.",
+     "wrongVi": [
+      "Sai thứ tự.",
+      "",
+      "Thể sai khiến.",
+      "Không có dạng này."
+     ],
+     "tipVi": "する → させられる."
+    },
+    {
+     "id": "form-shiekiukemi-04",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{先輩|せんぱい}に　お{酒|さけ}を（　）。",
+     "options": [
+      "{飲|の}まされました",
+      "{飲|の}まれました",
+      "{飲|の}ませました",
+      "{飲|の}みさせられました"
+     ],
+     "answer": 0,
+     "fullJa": "{先輩|せんぱい}に　お{酒|さけ}を　{飲|の}まされました。",
+     "meaningVi": "Tôi bị đàn anh bắt uống rượu.",
+     "explainVi": "{飲|の}む → {飲|の}まされる.",
+     "wrongVi": [
+      "",
+      "Thể bị động thường.",
+      "Thể sai khiến.",
+      "Gốc ます + させられる là sai."
+     ],
+     "tipVi": "のむ → のまされる."
+    },
+    {
+     "id": "form-shiekiukemi-05",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{来|く}る　→　thể bị động sai khiến là（　）",
+     "options": [
+      "{来|き}させられる",
+      "{来|こ}させられる",
+      "{来|こ}させる",
+      "{来|こ}られさせる"
+     ],
+     "answer": 1,
+     "fullJa": "{来|く}る　→　thể bị động sai khiến là　{来|こ}させられる",
+     "meaningVi": "bị bắt đến",
+     "explainVi": "{来|く}る → {来|こ}させられる.",
+     "wrongVi": [
+      "Đọc き là sai.",
+      "",
+      "Thể sai khiến.",
+      "Sai thứ tự."
+     ],
+     "tipVi": "くる → こさせられる."
+    },
+    {
+     "id": "form-shiekiukemi-06",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{話|はな}す　→　thể bị động sai khiến là（　）",
+     "options": [
+      "{話|はな}さされる",
+      "{話|はな}させられる",
+      "{話|はな}しさせられる",
+      "{話|はな}される"
+     ],
+     "answer": 1,
+     "fullJa": "{話|はな}す　→　thể bị động sai khiến là　{話|はな}させられる",
+     "meaningVi": "bị bắt nói",
+     "explainVi": "Động từ đuôi す không dùng dạng ngắn さされる (khó đọc), mà dùng dạng đầy đủ させられる.",
+     "wrongVi": [
+      "Dạng ngắn không dùng với đuôi す.",
+      "",
+      "Gốc ます + させられる là sai.",
+      "Thể bị động thường."
+     ],
+     "tipVi": "Đuôi す: させられる (はなさせられる)."
+    },
+    {
+     "id": "form-shiekiukemi-07",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{駅|えき}で　１{時間|じかん}も（　）。",
+     "options": [
+      "{待|ま}たされました",
+      "{待|ま}ちさせられました",
+      "{待|ま}たれました",
+      "{待|ま}たせました"
+     ],
+     "answer": 0,
+     "fullJa": "{駅|えき}で　１{時間|じかん}も　{待|ま}たされました。",
+     "meaningVi": "Tôi bị bắt đợi ở ga những một tiếng.",
+     "explainVi": "{待|ま}つ → {待|ま}たされる: bị (người khác) bắt phải chờ.",
+     "wrongVi": [
+      "",
+      "Gốc ます + させられる là sai.",
+      "Thể bị động thường.",
+      "Thể sai khiến: tôi bắt người khác đợi."
+     ],
+     "tipVi": "まつ → またされる."
+    },
+    {
+     "id": "form-shiekiukemi-08",
+     "covers": [
+      "shiekiukemi"
+     ],
+     "coversVi": [
+      "Thể bị động sai khiến"
+     ],
+     "prompt": "{書|か}く　→　thể bị động sai khiến là（　）",
+     "options": [
+      "{書|か}かせる",
+      "{書|か}かされる",
+      "{書|か}きさせられる",
+      "{書|か}かれる"
+     ],
+     "answer": 1,
+     "fullJa": "{書|か}く　→　thể bị động sai khiến là　{書|か}かされる",
+     "meaningVi": "bị bắt viết",
+     "explainVi": "Nhóm I: か + される → {書|か}かされる.",
+     "wrongVi": [
+      "Thể sai khiến.",
+      "",
+      "Gốc ます + させられる là sai.",
+      "Thể bị động thường."
+     ],
+     "tipVi": "かく → かかされる."
+    }
+   ]
+  },
+  {
    "id": "check-forms",
-   "titleVi": "Các thể",
+   "titleVi": "Tổng hợp các thể N5",
    "subtitleVi": "ます, て, ない, từ điển, た, たら・ても, thể thông thường",
+   "groupVi": "Tổng hợp",
    "questions": [
     {
      "id": "check-forms-01",
@@ -848,6 +4938,7 @@
    "id": "check-g1-5",
    "titleVi": "Ngữ pháp bài 1–5",
    "subtitleVi": "は・です, の, こ・そ・あ・ど, giờ, đi lại",
+   "groupVi": "Ngữ pháp N5",
    "questions": [
     {
      "id": "check-g1-5-01",
@@ -1584,6 +5675,7 @@
    "id": "check-g6-10",
    "titleVi": "Ngữ pháp bài 6–10",
    "subtitleVi": "を・で, mời rủ, cho nhận, tính từ, あります・います",
+   "groupVi": "Ngữ pháp N5",
    "questions": [
     {
      "id": "check-g6-10-01",
@@ -2293,6 +6385,7 @@
    "id": "check-g11-15",
    "titleVi": "Ngữ pháp bài 11–15",
    "subtitleVi": "Số đếm, so sánh, ほしい・たい, thể て",
+   "groupVi": "Ngữ pháp N5",
    "questions": [
     {
      "id": "check-g11-15-01",
@@ -2921,6 +7014,7 @@
    "id": "check-g16-20",
    "titleVi": "Ngữ pháp bài 16–20",
    "subtitleVi": "Nối câu, ない, こと, た, thể thông thường",
+   "groupVi": "Ngữ pháp N5",
    "questions": [
     {
      "id": "check-g16-20-01",
@@ -3414,6 +7508,7 @@
    "id": "check-g21-25",
    "titleVi": "Ngữ pháp bài 21–25",
    "subtitleVi": "とおもいます, bổ nghĩa danh từ, とき, cho nhận, たら・ても",
+   "groupVi": "Ngữ pháp N5",
    "questions": [
     {
      "id": "check-g21-25-01",

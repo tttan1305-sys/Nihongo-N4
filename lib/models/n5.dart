@@ -364,12 +364,16 @@ class N5CheckSet {
   final String id;
   final String titleVi;
   final String subtitleVi;
+
+  /// Nhóm hiển thị trong tab Kiểm tra (Kiểm tra từng thể N5, Ngữ pháp N5…).
+  final String groupVi;
   final List<N5CheckQuestion> questions;
 
   const N5CheckSet({
     required this.id,
     required this.titleVi,
     required this.subtitleVi,
+    this.groupVi = '',
     required this.questions,
   });
 
@@ -377,6 +381,7 @@ class N5CheckSet {
     id: j['id'] as String,
     titleVi: j['titleVi'] as String,
     subtitleVi: j['subtitleVi'] as String? ?? '',
+    groupVi: j['groupVi'] as String? ?? '',
     questions: _list(j['questions'], N5CheckQuestion.fromJson),
   );
 }
@@ -482,23 +487,103 @@ class N5Kanji {
 }
 
 /// Toàn bộ phần Tổng hợp N5.
+/// Bảng động từ theo nhóm (assets/n5/verb_groups.json, sinh bằng
+/// tools/gen_verb_groups.py): mỗi nhóm chia theo đuôi thể từ điển.
+class VerbGroupTable {
+  final int group;
+  final String name;
+  final String nameJa;
+  final String descVi;
+  final String tipVi;
+  final List<VerbEndingRow> rows;
+
+  const VerbGroupTable({
+    required this.group,
+    required this.name,
+    required this.nameJa,
+    required this.descVi,
+    required this.tipVi,
+    required this.rows,
+  });
+
+  int get verbCount => rows.fold(0, (n, r) => n + r.verbs.length);
+
+  factory VerbGroupTable.fromJson(Map<String, dynamic> j) => VerbGroupTable(
+    group: j['group'] as int,
+    name: j['name'] as String,
+    nameJa: j['nameJa'] as String? ?? '',
+    descVi: j['descVi'] as String? ?? '',
+    tipVi: j['tipVi'] as String? ?? '',
+    rows: _list(j['rows'], VerbEndingRow.fromJson),
+  );
+}
+
+/// Các động từ cùng một đuôi (う, つ, る… hoặc える, いる).
+class VerbEndingRow {
+  final String ending;
+  final String teRuleVi;
+  final List<GroupedVerb> verbs;
+
+  const VerbEndingRow({
+    required this.ending,
+    required this.teRuleVi,
+    required this.verbs,
+  });
+
+  factory VerbEndingRow.fromJson(Map<String, dynamic> j) => VerbEndingRow(
+    ending: j['ending'] as String,
+    teRuleVi: j['teRuleVi'] as String? ?? '',
+    verbs: _list(j['verbs'], GroupedVerb.fromJson),
+  );
+}
+
+class GroupedVerb {
+  final String dictionary;
+  final String masu;
+  final String te;
+  final String hanViet;
+  final String meaningVi;
+  final String noteVi;
+
+  const GroupedVerb({
+    required this.dictionary,
+    required this.masu,
+    required this.te,
+    this.hanViet = '',
+    required this.meaningVi,
+    this.noteVi = '',
+  });
+
+  factory GroupedVerb.fromJson(Map<String, dynamic> j) => GroupedVerb(
+    dictionary: j['dict'] as String,
+    masu: j['masu'] as String,
+    te: j['te'] as String,
+    hanViet: j['hanViet'] as String? ?? '',
+    meaningVi: j['meaningVi'] as String,
+    noteVi: j['noteVi'] as String? ?? '',
+  );
+}
+
 class N5Data {
-  final FormsData forms;
+  /// Các thể động từ (chỉ phần N5 có).
+  final FormsData? forms;
   final List<N5GrammarLesson> grammar;
   final List<N5Topic> topics;
   final List<NoteSection> notes;
   final List<N5Test> tests;
   final List<N5Kanji> kanji;
   final List<N5CheckSet> checks;
+  final List<VerbGroupTable> verbGroups;
 
   const N5Data({
-    required this.forms,
+    this.forms,
     required this.grammar,
     required this.topics,
     this.notes = const [],
     this.tests = const [],
     this.kanji = const [],
     this.checks = const [],
+    this.verbGroups = const [],
   });
 
   int get grammarCount => grammar.fold(0, (n, l) => n + l.points.length);

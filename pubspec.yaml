@@ -28,6 +28,8 @@ flutter:
   assets:
     - assets/lessons/
     - assets/n5/
+    - assets/n3/
+    - assets/n2/
     - assets/audio/
     - assets/images/
   fonts:

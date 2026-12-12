@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import '../data/n5_repository.dart';
@@ -20,73 +22,108 @@ class N5Screen extends StatelessWidget {
   final N5Repository repository;
   final ProgressStore progress;
   final Speaker speaker;
-  final int initialTab;
 
-  /// Thứ tự tab "Kiểm tra" (các thể và ngữ pháp).
-  static const checksTab = 5;
+  /// Phần mở sẵn khi vào màn hình (bỏ qua nếu trình độ này không có phần đó).
+  final N5Section initialSection;
 
   const N5Screen({
     super.key,
     required this.repository,
     required this.progress,
     required this.speaker,
-    this.initialTab = 0,
+    this.initialSection = N5Section.notes,
   });
+
+  /// Các phần có dữ liệu ở trình độ này, theo thứ tự tab.
+  static List<N5Section> sectionsOf(N5Data data) => [
+    if (data.notes.isNotEmpty) N5Section.notes,
+    if (data.forms != null) N5Section.forms,
+    if (data.verbGroups.isNotEmpty) N5Section.verbGroups,
+    if (data.grammar.isNotEmpty) N5Section.grammar,
+    if (data.topics.isNotEmpty) N5Section.vocab,
+    if (data.tests.isNotEmpty) N5Section.tests,
+    if (data.checks.isNotEmpty) N5Section.checks,
+  ];
+
+  Widget _body(N5Section section, N5Data data) => switch (section) {
+    N5Section.notes => _NotesTab(sections: data.notes, speaker: speaker),
+    N5Section.forms => _FormsTab(data: data.forms!, speaker: speaker),
+    N5Section.verbGroups => _VerbGroupsTab(
+      groups: data.verbGroups,
+      speaker: speaker,
+    ),
+    N5Section.grammar => _GrammarTab(lessons: data.grammar, speaker: speaker),
+    N5Section.vocab => _VocabTab(topics: data.topics, speaker: speaker),
+    N5Section.tests => _TestsTab(
+      tests: data.tests,
+      progress: progress,
+      level: repository.levelName,
+    ),
+    N5Section.checks => _ChecksTab(
+      sets: data.checks,
+      progress: progress,
+      speaker: speaker,
+    ),
+  };
 
   @override
   Widget build(BuildContext context) {
-    return DefaultTabController(
-      length: 6,
-      initialIndex: initialTab,
-      child: Scaffold(
-        appBar: AppBar(
-          title: const Text('Tổng hợp N5'),
-          bottom: const TabBar(
-            isScrollable: true,
-            tabAlignment: TabAlignment.start,
-            tabs: [
-              Tab(key: ValueKey('n5-tab-notes'), text: 'Cần nhớ'),
-              Tab(key: ValueKey('n5-tab-forms'), text: 'Các thể'),
-              Tab(key: ValueKey('n5-tab-grammar'), text: 'Ngữ pháp'),
-              Tab(key: ValueKey('n5-tab-vocab'), text: 'Từ vựng'),
-              Tab(key: ValueKey('n5-tab-tests'), text: 'Đề test'),
-              Tab(key: ValueKey('n5-tab-checks'), text: 'Kiểm tra thể & NP'),
-            ],
-          ),
-        ),
-        body: ContentScale(
-          child: FutureBuilder<N5Data>(
-            future: repository.load(),
-            builder: (context, snapshot) {
-              if (snapshot.hasError) {
-                return Center(
-                  child: Text('Lỗi đọc dữ liệu: ${snapshot.error}'),
-                );
-              }
-              final data = snapshot.data;
-              if (data == null) {
-                return const Center(child: CircularProgressIndicator());
-              }
-              return TabBarView(
-                children: [
-                  _NotesTab(sections: data.notes, speaker: speaker),
-                  _FormsTab(data: data.forms, speaker: speaker),
-                  _GrammarTab(lessons: data.grammar, speaker: speaker),
-                  _VocabTab(topics: data.topics, speaker: speaker),
-                  _TestsTab(tests: data.tests, progress: progress),
-                  _ChecksTab(
-                    sets: data.checks,
-                    progress: progress,
-                    speaker: speaker,
-                  ),
+    final title = Text('Tổng hợp ${repository.levelName}');
+    return FutureBuilder<N5Data>(
+      future: repository.load(),
+      builder: (context, snapshot) {
+        final data = snapshot.data;
+        if (data == null) {
+          return Scaffold(
+            appBar: AppBar(title: title),
+            body: Center(
+              child: snapshot.hasError
+                  ? Text('Lỗi đọc dữ liệu: ${snapshot.error}')
+                  : const CircularProgressIndicator(),
+            ),
+          );
+        }
+        final sections = sectionsOf(data);
+        return DefaultTabController(
+          length: sections.length,
+          initialIndex: max(0, sections.indexOf(initialSection)),
+          child: Scaffold(
+            appBar: AppBar(
+              title: title,
+              bottom: TabBar(
+                isScrollable: true,
+                tabAlignment: TabAlignment.start,
+                tabs: [
+                  for (final s in sections)
+                    Tab(key: ValueKey('n5-tab-${s.key}'), text: s.label),
                 ],
-              );
-            },
+              ),
+            ),
+            body: ContentScale(
+              child: TabBarView(
+                children: [for (final s in sections) _body(s, data)],
+              ),
+            ),
           ),
-        ),
-      ),
+        );
+      },
     );
   }
+}
+
+/// Các phần của màn hình tổng hợp một trình độ.
+enum N5Section {
+  notes('notes', 'Cần nhớ'),
+  forms('forms', 'Các thể'),
+  verbGroups('verb-groups', 'Nhóm động từ'),
+  grammar('grammar', 'Ngữ pháp'),
+  vocab('vocab', 'Từ vựng'),
+  tests('tests', 'Đề test'),
+  checks('checks', 'Kiểm tra thể & NP');
+
+  final String key;
+  final String label;
+  const N5Section(this.key, this.label);
 }
 
 void _openQuiz(BuildContext context, String title, List<Question> questions) {
@@ -283,6 +320,154 @@ class _VerbTable extends StatelessWidget {
                 DataCell(Text('${v.group}')),
                 for (final c in columns) DataCell(RubyText(v.forms[c] ?? '')),
                 DataCell(Text(v.meaningVi)),
+              ],
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Bảng động từ nhóm I, II, III, mỗi nhóm chia theo đuôi thể từ điển.
+class _VerbGroupsTab extends StatelessWidget {
+  final List<VerbGroupTable> groups;
+  final Speaker speaker;
+
+  const _VerbGroupsTab({required this.groups, required this.speaker});
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final total = groups.fold(0, (n, g) => n + g.verbCount);
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        Text(
+          '$total động từ N5 chia theo 3 nhóm, kèm âm Hán Việt, nghĩa, thể '
+          'ます và thể て. Nhóm I xếp theo đuôi để dễ nhớ cách chia thể て.',
+        ),
+        const SizedBox(height: 12),
+        FilledButton.icon(
+          key: const ValueKey('n5-verb-group-quiz'),
+          icon: const Icon(Icons.quiz),
+          label: const Text('Luyện đoán nhóm (10 câu)'),
+          onPressed: () =>
+              _openQuiz(context, 'Đoán nhóm động từ', verbGroupQuiz(groups)),
+        ),
+        const SizedBox(height: 8),
+        for (final g in groups)
+          ExpansionTile(
+            key: ValueKey('n5-verb-group-${g.group}'),
+            initiallyExpanded: g.group == 1,
+            tilePadding: EdgeInsets.zero,
+            title: Text(
+              '${g.name}　${g.nameJa}',
+              style: text.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+            ),
+            subtitle: Text('${g.verbCount} động từ'),
+            childrenPadding: const EdgeInsets.only(bottom: 16),
+            expandedCrossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              RubyText(g.descVi),
+              const SizedBox(height: 8),
+              Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: AppColors.orange.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Icon(Icons.lightbulb, color: AppColors.orange),
+                    const SizedBox(width: 8),
+                    Expanded(child: RubyText(g.tipVi)),
+                  ],
+                ),
+              ),
+              for (final r in g.rows) ...[
+                const SizedBox(height: 16),
+                Text(
+                  'Đuôi ${r.ending}',
+                  style: text.titleSmall?.copyWith(
+                    color: Theme.of(context).colorScheme.primary,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                RubyText('Thể て: ${r.teRuleVi}', style: text.bodySmall),
+                _GroupedVerbTable(verbs: r.verbs, speaker: speaker),
+              ],
+            ],
+          ),
+      ],
+    );
+  }
+}
+
+class _GroupedVerbTable extends StatelessWidget {
+  final List<GroupedVerb> verbs;
+  final Speaker speaker;
+
+  const _GroupedVerbTable({required this.verbs, required this.speaker});
+
+  @override
+  Widget build(BuildContext context) {
+    final small = Theme.of(context).textTheme.bodySmall;
+    return SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      child: DataTable(
+        columnSpacing: 16,
+        horizontalMargin: 4,
+        dataRowMaxHeight: double.infinity,
+        columns: const [
+          DataColumn(label: Text('Động từ · nghĩa')),
+          DataColumn(label: Text('Thể ます')),
+          DataColumn(label: Text('Thể て')),
+        ],
+        rows: [
+          for (final v in verbs)
+            DataRow(
+              cells: [
+                DataCell(
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 170),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 6),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              RubyText(v.dictionary),
+                              ListenButton(
+                                speaker: speaker,
+                                lesson: n5AudioLesson,
+                                audioId: 'vg-${plainText(v.dictionary)}',
+                                text: plainText(v.dictionary),
+                              ),
+                            ],
+                          ),
+                          Text(
+                            [
+                              if (v.hanViet.isNotEmpty) v.hanViet,
+                              v.meaningVi,
+                            ].join(' · '),
+                            style: small,
+                          ),
+                          if (v.noteVi.isNotEmpty)
+                            RubyText(
+                              v.noteVi,
+                              style: small?.copyWith(color: AppColors.orange),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+                DataCell(RubyText(v.masu)),
+                DataCell(RubyText(v.te)),
               ],
             ),
         ],
@@ -568,8 +753,13 @@ class _NotesTab extends StatelessWidget {
 class _TestsTab extends StatelessWidget {
   final List<N5Test> tests;
   final ProgressStore progress;
+  final String level;
 
-  const _TestsTab({required this.tests, required this.progress});
+  const _TestsTab({
+    required this.tests,
+    required this.progress,
+    required this.level,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -578,9 +768,10 @@ class _TestsTab extends StatelessWidget {
       builder: (context, _) => ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          const Text(
-            'Mỗi đề 20 câu theo dạng đề JLPT N5: chữ Hán, từ vựng, ngữ pháp, '
-            'đọc hiểu. Làm hết rồi nộp bài để xem đáp án và giải thích từng câu.',
+          Text(
+            'Mỗi đề ${tests.first.questions.length} câu theo dạng đề JLPT '
+            '$level: chữ Hán, từ vựng, ngữ pháp, đọc hiểu. Làm hết rồi nộp bài '
+            'để xem đáp án và giải thích từng câu.',
           ),
           const SizedBox(height: 8),
           for (final t in tests)
@@ -629,17 +820,29 @@ class _ChecksTab extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         children: [
           Text(
-            '$total câu kiểm tra hết các thể động từ và mọi mẫu ngữ pháp '
-            'bài 1–25. Chọn xong mỗi câu là xem ngay câu đúng, ý nghĩa, '
-            'phân tích, vì sao các đáp án khác sai và mẹo nhớ.',
+            '$total câu: mỗi thể động từ N5 và N4 có một bài riêng, thêm bài '
+            'tổng hợp các thể và các bài ngữ pháp bài 1–25. Chọn xong mỗi câu '
+            'là xem ngay câu đúng, phân tích, vì sao các đáp án khác sai, mẹo '
+            'nhớ và dịch nghĩa.',
           ),
-          const SizedBox(height: 8),
-          for (final s in sets)
+          for (final (i, s) in sets.indexed) ...[
+            if (i == 0 || sets[i - 1].groupVi != s.groupVi)
+              Padding(
+                key: ValueKey('n5-check-group-${s.groupVi}'),
+                padding: const EdgeInsets.fromLTRB(4, 16, 4, 6),
+                child: Text(
+                  s.groupVi,
+                  style: Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
+              ),
             Card(
               child: ListTile(
                 key: ValueKey('n5-check-${s.id}'),
                 leading: Icon(
-                  s.id == 'check-forms' ? Icons.transform : Icons.fact_check,
+                  s.id.startsWith('form-') || s.id == 'check-forms'
+                      ? Icons.transform
+                      : Icons.fact_check,
                   size: 32,
                 ),
                 title: Text(s.titleVi),
@@ -664,6 +867,7 @@ class _ChecksTab extends StatelessWidget {
                 ),
               ),
             ),
+          ],
         ],
       ),
     );

@@ -9,52 +9,76 @@ import '../models/n5.dart';
 /// Số bài dùng cho giọng đọc phần N5 (file `assets/audio/5_<id>.mp3` nếu có).
 const n5AudioLesson = 5;
 
-/// Đọc phần Tổng hợp N5 trong assets/n5/.
+/// Đọc phần tổng hợp của một trình độ trong `assets/<level>/` (n5, n3, n2).
+/// Trình độ nào thiếu file (như forms.json, checks.json) thì phần đó để trống.
 class N5Repository {
   final AssetBundle bundle;
+
+  /// Thư mục dữ liệu: 'n5', 'n3', 'n2'.
+  final String level;
   N5Data? _cache;
 
-  N5Repository({AssetBundle? bundle}) : bundle = bundle ?? rootBundle;
+  N5Repository({AssetBundle? bundle, this.level = 'n5'})
+    : bundle = bundle ?? rootBundle;
 
-  Future<Map<String, dynamic>> _json(String name) async =>
-      jsonDecode(await bundle.loadString('assets/n5/$name.json'))
-          as Map<String, dynamic>;
+  /// Tên hiển thị: N5, N3…
+  String get levelName => level.toUpperCase();
+
+  /// Dữ liệu đã tải xong (null nếu chưa gọi [load]).
+  N5Data? get cached => _cache;
+
+  Future<Map<String, dynamic>> _json(String name) async {
+    final String raw;
+    try {
+      raw = await bundle.loadString('assets/$level/$name.json');
+    } catch (_) {
+      // Trình độ này không có phần [name].
+      return const {};
+    }
+    return jsonDecode(raw) as Map<String, dynamic>;
+  }
 
   Future<N5Data> load() async {
     final cached = _cache;
     if (cached != null) return cached;
-    final forms = FormsData.fromJson(await _json('forms'));
+    final formsJson = await _json('forms');
+    final forms = formsJson.isEmpty ? null : FormsData.fromJson(formsJson);
     final grammar = await _json('grammar');
     final vocab = await _json('vocab');
     final notes = await _json('notes');
     final tests = await _json('tests');
     final kanji = await _json('kanji');
     final checks = await _json('checks');
+    final verbGroups = await _json('verb_groups');
     return _cache = N5Data(
       forms: forms,
       grammar: [
-        for (final l in grammar['lessons'] as List)
+        for (final l in grammar['lessons'] as List? ?? const [])
           N5GrammarLesson.fromJson(l as Map<String, dynamic>),
       ],
       topics: [
-        for (final t in vocab['topics'] as List)
+        for (final t in vocab['topics'] as List? ?? const [])
           N5Topic.fromJson(t as Map<String, dynamic>),
       ],
       notes: [
-        for (final n in notes['sections'] as List)
+        for (final n in notes['sections'] as List? ?? const [])
           NoteSection.fromJson(n as Map<String, dynamic>),
       ],
       tests: [
-        for (final t in tests['tests'] as List)
+        for (final t in tests['tests'] as List? ?? const [])
           N5Test.fromJson(t as Map<String, dynamic>),
       ],
       kanji: [
-        for (final k in kanji['kanji'] as List)
+        for (final k in kanji['kanji'] as List? ?? const [])
           N5Kanji.fromJson(k as Map<String, dynamic>),
       ],
       checks: [
-        for (final c in checks['sets'] as List)
+        for (final c in checks['sets'] as List? ?? const [])
           N5CheckSet.fromJson(c as Map<String, dynamic>),
+      ],
+      verbGroups: [
+        for (final g in verbGroups['groups'] as List? ?? const [])
+          VerbGroupTable.fromJson(g as Map<String, dynamic>),
       ],
     );
   }
@@ -102,6 +126,36 @@ List<Question> conjugationQuiz(FormsData data, {int count = 10, Random? rnd}) {
           translationVi: '${v.dictionary}: $meaning (${data.formLabels[key]})',
         );
       }(),
+  ];
+}
+
+/// Luyện phân nhóm: hỏi động từ thuộc nhóm I, II hay III.
+List<Question> verbGroupQuiz(
+  List<VerbGroupTable> groups, {
+  int count = 10,
+  Random? rnd,
+}) {
+  rnd ??= Random();
+  final names = [for (final g in groups) g.name];
+  final verbs = [
+    for (final g in groups)
+      for (final r in g.rows)
+        for (final v in r.verbs) (g, v),
+  ]..shuffle(rnd);
+  return [
+    for (final (g, v) in verbs.take(count))
+      _question(
+        '${v.dictionary} (${v.meaningVi}) thuộc nhóm nào?',
+        g.name,
+        names,
+        rnd,
+        explanationVi: [
+          '${g.name}: thể ます là ${v.masu}, thể て là ${v.te}.',
+          if (v.noteVi.isNotEmpty) v.noteVi,
+        ].join(' '),
+        translationJa: v.dictionary,
+        translationVi: v.meaningVi,
+      ),
   ];
 }
 

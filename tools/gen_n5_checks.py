@@ -17,7 +17,15 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, os.path.dirname(__file__))
-from n5_checks_data import SETS  # noqa: E402
+from n5_checks_data import SETS as GRAMMAR_SETS  # noqa: E402
+from form_checks_data import FORM_SETS, FORM_TITLES  # noqa: E402
+
+# Thứ tự hiển thị: từng thể N5, từng thể N4, tổng hợp các thể, ngữ pháp N5.
+SETS = FORM_SETS + [
+    dict(s, groupVi="Tổng hợp" if s["id"] == "check-forms" else "Ngữ pháp N5",
+         titleVi="Tổng hợp các thể N5" if s["id"] == "check-forms" else s["titleVi"])
+    for s in GRAMMAR_SETS
+]
 
 KANJI = re.compile(r"[一-鿿㐀-䶿々]")
 KANJI_RUN = re.compile(r"[一-鿿㐀-䶿々]+")
@@ -37,7 +45,7 @@ SINGLE = ("か", "よ", "ね", "を", "の", "に", "が", "は", "と", "で", 
 
 def _glued(after, particle):
     """Phần sau chỗ trống có viết liền với đáp án không."""
-    if not after or after[0] in "　。、？」…":
+    if not after or after[0] in "　。、？！」…":
         return True
     if after.startswith(("です", "から、")):
         return True
@@ -48,7 +56,7 @@ def _glued(after, particle):
 def fill_blank(body, answer):
     before, after = body.split(BLANK)
     particle = answer in PARTICLES
-    attach = particle or answer.startswith(ATTACH) or (answer.startswith("し") and before.endswith("}"))
+    attach = particle or answer.startswith(ATTACH) or (answer.startswith(("し", "すれ", "させ", "され")) and before.endswith("}"))
     if before and not attach and before[-1] not in "　（「：、。":
         before += "　"
     if not _glued(after, particle):
@@ -127,6 +135,7 @@ def main():
     for lesson in grammar["lessons"]:
         for p in lesson["points"]:
             titles[p["id"]] = p["pattern"]
+    titles.update(FORM_TITLES)
 
     global_dict = build_dictionary()
     errors = []
@@ -184,9 +193,9 @@ def main():
             }
             questions.append(question)
         sets.append({"id": s["id"], "titleVi": s["titleVi"], "subtitleVi": s["subtitleVi"],
-                     "questions": questions})
+                     "groupVi": s["groupVi"], "questions": questions})
 
-    missing = [i for i in form_ids + grammar_ids if i not in covered]
+    missing = [i for i in form_ids + grammar_ids + list(FORM_TITLES) if i not in covered]
     if missing:
         errors.append("Chưa có câu hỏi cho: " + ", ".join(missing))
     if errors:

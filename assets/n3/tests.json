@@ -1,0 +1,636 @@
+{
+ "tests": [
+  {
+   "id": "n3-test1",
+   "titleVi": "Đề 1",
+   "passages": [
+    {
+     "id": "n3-test1-p1",
+     "ja": "{私|わたし}は{去年|きょねん}から{日本|にほん}の{会社|かいしゃ}で{働|はたら}いている。{最初|さいしょ}は{敬語|けいご}が{難|むずか}しくて、{電話|でんわ}に{出|で}るのが{怖|こわ}かった。しかし、{先輩|せんぱい}が{毎日|まいにち}{少|すこ}しずつ{教|おし}えてくれたおかげで、{今|いま}では{一人|ひとり}でお{客様|きゃくさま}と{話|はな}せるようになった。{来年|らいねん}は{後輩|こうはい}が{入|はい}ってくるので、{今度|こんど}は{私|わたし}が{教|おし}える{番|ばん}だ。",
+     "vi": "Tôi làm việc ở công ty Nhật từ năm ngoái. Lúc đầu kính ngữ khó nên tôi sợ nghe điện thoại. Nhưng nhờ đàn anh mỗi ngày chỉ cho từng chút, giờ tôi đã có thể tự nói chuyện với khách hàng. Năm sau sẽ có đàn em vào, nên lần này đến lượt tôi chỉ dạy."
+    }
+   ],
+   "questions": [
+    {
+     "id": "n3-test1-q01",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{彼|かれ}はとても【正直】な{人|ひと}だ。",
+     "options": [
+      "しょうじき",
+      "せいじき",
+      "せいちょく",
+      "しょうちょく"
+     ],
+     "answer": 0,
+     "explanationVi": "{正直|しょうじき} = しょうじき (thật thà). 【正】 đọc しょう trong từ này (không phải せい), 【直】 đọc じき.",
+     "translationVi": "Anh ấy là người rất thật thà."
+    },
+    {
+     "id": "n3-test1-q02",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{会議|かいぎ}の【資料】を{準備|じゅんび}してください。",
+     "options": [
+      "じりょう",
+      "しりょう",
+      "しりょ",
+      "しりゅう"
+     ],
+     "answer": 1,
+     "explanationVi": "{資料|しりょう} = しりょう (tài liệu), có trường âm う. しりょ thiếu trường âm.",
+     "translationVi": "Hãy chuẩn bị tài liệu cho cuộc họp."
+    },
+    {
+     "id": "n3-test1-q03",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{道|みち}が【渋滞】している。",
+     "options": [
+      "じゅうたい",
+      "しゅたい",
+      "しゅうたい",
+      "じゅたい"
+     ],
+     "answer": 0,
+     "explanationVi": "{渋滞|じゅうたい} = じゅうたい (tắc đường). 【渋】 đọc じゅう (âm đục, trường âm).",
+     "translationVi": "Đường đang tắc."
+    },
+    {
+     "id": "n3-test1-q04",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{雪|ゆき}が【溶けた】。",
+     "options": [
+      "とけた",
+      "よけた",
+      "かけた",
+      "ぬけた"
+     ],
+     "answer": 0,
+     "explanationVi": "{溶|と}ける = とける (tan chảy).",
+     "translationVi": "Tuyết đã tan."
+    },
+    {
+     "id": "n3-test1-q05",
+     "type": "writing",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{書類|しょるい}を【ていしゅつ】してください。",
+     "options": [
+      "停出",
+      "提室",
+      "定出",
+      "提出"
+     ],
+     "answer": 3,
+     "explanationVi": "ていしゅつ (nộp) viết là {提出|ていしゅつ}: 【提】 (đưa ra) + 【出】 (ra). 【停】 là dừng, 【定】 là định.",
+     "translationVi": "Hãy nộp giấy tờ."
+    },
+    {
+     "id": "n3-test1-q06",
+     "type": "writing",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{彼|かれ}は【じしん】のある{顔|かお}をしていた。",
+     "options": [
+      "自身",
+      "時進",
+      "自信",
+      "地震"
+     ],
+     "answer": 2,
+     "explanationVi": "じしん có nhiều chữ: {自信|じしん} (tự tin), {地震|じしん} (động đất), {自身|じしん} (bản thân). Ở đây là vẻ mặt tự tin: {自信|じしん}.",
+     "translationVi": "Anh ấy có vẻ mặt đầy tự tin."
+    },
+    {
+     "id": "n3-test1-q07",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{試合|しあい}に{負|ま}けて、とても（　）。",
+     "options": [
+      "くやしい",
+      "まぶしい",
+      "うらやましい",
+      "なつかしい"
+     ],
+     "answer": 0,
+     "explanationVi": "くやしい = tức, cay cú (khi thua). なつかしい: hoài niệm; うらやましい: ghen tị; まぶしい: chói mắt.",
+     "translationVi": "Thua trận đấu nên tôi rất cay cú."
+    },
+    {
+     "id": "n3-test1-q08",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{締|し}め{切|き}りに（　）{間|ま}に{合|あ}った。",
+     "options": [
+      "うっかり",
+      "ぎりぎり",
+      "ぐっすり",
+      "がっかり"
+     ],
+     "answer": 1,
+     "explanationVi": "ぎりぎり = sát nút, vừa kịp. ぐっすり: (ngủ) say; うっかり: sơ ý; がっかり: thất vọng.",
+     "translationVi": "Tôi vừa kịp hạn chót."
+    },
+    {
+     "id": "n3-test1-q09",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{会議|かいぎ}の{時間|じかん}が{変|か}わったら、すぐ（　）してください。",
+     "options": [
+      "しんぱい",
+      "えんりょ",
+      "れんらく",
+      "せつやく"
+     ],
+     "answer": 2,
+     "explanationVi": "{連絡|れんらく}する = liên lạc. えんりょ: ngại; しんぱい: lo lắng; せつやく: tiết kiệm.",
+     "translationVi": "Nếu giờ họp thay đổi thì hãy liên lạc ngay."
+    },
+    {
+     "id": "n3-test1-q10",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{医者|いしゃ}に{運動|うんどう}するよう（　）。",
+     "options": [
+      "ことわられた",
+      "すすめられた",
+      "あやまられた",
+      "うたがわれた"
+     ],
+     "answer": 1,
+     "explanationVi": "{勧|すす}める = khuyên. Bị động すすめられた: được khuyên. ことわる: từ chối; あやまる: xin lỗi; うたがう: nghi ngờ.",
+     "translationVi": "Tôi được bác sĩ khuyên nên tập thể dục."
+    },
+    {
+     "id": "n3-test1-q11",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{若|わか}い（　）、いろいろな{経験|けいけん}をしたほうがいい。",
+     "options": [
+      "とたんに",
+      "たびに",
+      "うちに",
+      "あいだ"
+     ],
+     "answer": 2,
+     "explanationVi": "Aい ＋ うちに: nhân lúc còn… うちに nhấn mạnh làm trước khi trạng thái thay đổi. とたん đi với Vた; たびに đi với Vる/Nの.",
+     "translationVi": "Nhân lúc còn trẻ thì nên trải nghiệm nhiều thứ."
+    },
+    {
+     "id": "n3-test1-q12",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "ドアを{開|あ}けた（　）、{猫|ねこ}が{飛|と}び{出|だ}してきた。",
+     "options": [
+      "{最中|さいちゅう}に",
+      "ばかりに",
+      "うちに",
+      "とたん"
+     ],
+     "answer": 3,
+     "explanationVi": "Vた ＋ とたん: vừa… thì ngay lập tức. {最中|さいちゅう}に đi với Vている/Nの.",
+     "translationVi": "Vừa mở cửa thì con mèo lao ra."
+    },
+    {
+     "id": "n3-test1-q13",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{先生|せんせい}の（　）、{試験|しけん}に{合格|ごうかく}できました。",
+     "options": [
+      "わりに",
+      "せいで",
+      "おかげで",
+      "くせに"
+     ],
+     "answer": 2,
+     "explanationVi": "Kết quả tốt và biết ơn: おかげで. せいで dùng cho kết quả xấu; くせに: chê trách; わりに: không tương xứng.",
+     "translationVi": "Nhờ thầy mà em đã đỗ kỳ thi."
+    },
+    {
+     "id": "n3-test1-q14",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "この{店|みせ}は{値段|ねだん}の（　）おいしくない。",
+     "options": [
+      "わりに",
+      "おかげで",
+      "せいで",
+      "ために"
+     ],
+     "answer": 0,
+     "explanationVi": "Nの ＋ わりに: so với… thì không tương xứng (giá cao mà không ngon).",
+     "translationVi": "Quán này so với giá thì không ngon."
+    },
+    {
+     "id": "n3-test1-q15",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{明日|あした}は{大事|だいじ}な{会議|かいぎ}があるから、{休|やす}む（　）。",
+     "options": [
+      "ことはない",
+      "わけにはいかない",
+      "はずだ",
+      "わけがない"
+     ],
+     "answer": 1,
+     "explanationVi": "Vる ＋ わけにはいかない: không thể làm (vì trách nhiệm). わけがない: không thể nào (khả năng); ことはない: không cần.",
+     "translationVi": "Mai có cuộc họp quan trọng nên tôi không thể nghỉ."
+    },
+    {
+     "id": "n3-test1-q16",
+     "type": "order",
+     "section": "Ngữ pháp",
+     "prompt": "{日本語|にほんご}は　＿＿　＿＿　★　＿＿　{面白|おもしろ}くなる。",
+     "options": [
+      "ほど",
+      "{勉強|べんきょう}",
+      "する",
+      "すれば"
+     ],
+     "answer": 2,
+     "explanationVi": "Câu đúng: {日本語|にほんご}は {勉強|べんきょう} すれば する ほど {面白|おもしろ}くなる. Mẫu Vば Vる ほど: càng… càng. Ô ★ là vị trí thứ ba: する.",
+     "translationVi": "Tiếng Nhật càng học càng thú vị."
+    },
+    {
+     "id": "n3-test1-q17",
+     "type": "order",
+     "section": "Ngữ pháp",
+     "prompt": "{電気|でんき}を　＿＿　★　＿＿　＿＿　しまった。",
+     "options": [
+      "{寝|ね}て",
+      "まま",
+      "{部屋|へや}で",
+      "つけた"
+     ],
+     "answer": 1,
+     "explanationVi": "Câu đúng: {電気|でんき}を つけた まま {部屋|へや}で {寝|ね}て しまった. Vた ＋ まま: để nguyên trạng thái. Ô ★ là vị trí thứ hai: まま.",
+     "translationVi": "Tôi lỡ ngủ trong phòng mà vẫn để đèn sáng."
+    },
+    {
+     "id": "n3-test1-q18",
+     "type": "comprehension",
+     "section": "Đọc hiểu",
+     "prompt": "{最初|さいしょ}、「{私|わたし}」は{何|なに}が{怖|こわ}かったか。",
+     "options": [
+      "{会社|かいしゃ}に{行|い}くこと",
+      "{後輩|こうはい}に{教|おし}えること",
+      "{先輩|せんぱい}と{話|はな}すこと",
+      "{電話|でんわ}に{出|で}ること"
+     ],
+     "answer": 3,
+     "explanationVi": "Đoạn văn: {敬語|けいご}が{難|むずか}しくて、{電話|でんわ}に{出|で}るのが{怖|こわ}かった (sợ nghe điện thoại).",
+     "translationVi": "Lúc đầu, 'tôi' sợ điều gì? (Đáp: nghe điện thoại.)",
+     "passage": "n3-test1-p1"
+    },
+    {
+     "id": "n3-test1-q19",
+     "type": "comprehension",
+     "section": "Đọc hiểu",
+     "prompt": "「{私|わたし}」がお{客様|きゃくさま}と{話|はな}せるようになったのはなぜか。",
+     "options": [
+      "{先輩|せんぱい}が{教|おし}えてくれたから",
+      "{学校|がっこう}で{勉強|べんきょう}したから",
+      "{後輩|こうはい}が{入|はい}ったから",
+      "{敬語|けいご}が{簡単|かんたん}だったから"
+     ],
+     "answer": 0,
+     "explanationVi": "{先輩|せんぱい}が{毎日|まいにち}{少|すこ}しずつ{教|おし}えてくれたおかげで: nhờ đàn anh chỉ dạy.",
+     "translationVi": "Vì sao 'tôi' đã có thể nói chuyện với khách? (Đáp: vì đàn anh chỉ dạy.)",
+     "passage": "n3-test1-p1"
+    },
+    {
+     "id": "n3-test1-q20",
+     "type": "comprehension",
+     "section": "Đọc hiểu",
+     "prompt": "「{私|わたし}が{教|おし}える{番|ばん}だ」とはどういう{意味|いみ}か。",
+     "options": [
+      "{会社|かいしゃ}を{辞|や}めて{先生|せんせい}になる",
+      "{今度|こんど}は{自分|じぶん}が{後輩|こうはい}に{教|おし}える",
+      "{先輩|せんぱい}にもう{一度|いちど}{教|おし}えてもらう",
+      "お{客様|きゃくさま}に{敬語|けいご}を{教|おし}える"
+     ],
+     "answer": 1,
+     "explanationVi": "【番】 = lượt. Năm sau có đàn em vào nên đến lượt 'tôi' chỉ dạy họ.",
+     "translationVi": "'Đến lượt tôi chỉ dạy' nghĩa là gì? (Đáp: lần này mình sẽ chỉ dạy đàn em.)",
+     "passage": "n3-test1-p1"
+    }
+   ]
+  },
+  {
+   "id": "n3-test2",
+   "titleVi": "Đề 2",
+   "passages": [
+    {
+     "id": "n3-test2-p1",
+     "ja": "{最近|さいきん}、{家|いえ}で{料理|りょうり}をする{若者|わかもの}が{増|ふ}えているそうだ。{外食|がいしょく}に{比|くら}べて{安|やす}く、{健康|けんこう}にもいいからだ。また、インターネットで{簡単|かんたん}にレシピが{見|み}られるようになったことも{理由|りゆう}の{一|ひと}つだろう。{一方|いっぽう}で、{忙|いそが}しくて{料理|りょうり}をする{時間|じかん}がないという{人|ひと}も{少|すく}なくない。",
+     "vi": "Nghe nói gần đây số người trẻ tự nấu ăn ở nhà đang tăng. Vì so với ăn ngoài thì rẻ và cũng tốt cho sức khỏe. Ngoài ra, việc có thể xem công thức dễ dàng trên Internet có lẽ cũng là một lý do. Mặt khác, cũng không ít người nói rằng họ bận nên không có thời gian nấu ăn."
+    }
+   ],
+   "questions": [
+    {
+     "id": "n3-test2-q01",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{彼女|かのじょ}は{結果|けっか}に【満足】している。",
+     "options": [
+      "まんそく",
+      "まんぞく",
+      "めんぞく",
+      "まんぞう"
+     ],
+     "answer": 1,
+     "explanationVi": "{満足|まんぞく} = まんぞく (hài lòng). 【足】 đọc ぞく (âm đục) trong từ này.",
+     "translationVi": "Cô ấy hài lòng với kết quả."
+    },
+    {
+     "id": "n3-test2-q02",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{台風|たいふう}の【影響】で{電車|でんしゃ}が{止|と}まった。",
+     "options": [
+      "えいきょ",
+      "けいきょう",
+      "えいきょう",
+      "えいこう"
+     ],
+     "answer": 2,
+     "explanationVi": "{影響|えいきょう} = えいきょう (ảnh hưởng).",
+     "translationVi": "Do ảnh hưởng của bão, tàu đã dừng."
+    },
+    {
+     "id": "n3-test2-q03",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{彼|かれ}は{車|くるま}に【詳しい】。",
+     "options": [
+      "くやしい",
+      "けわしい",
+      "くわしい",
+      "きびしい"
+     ],
+     "answer": 2,
+     "explanationVi": "{詳|くわ}しい = くわしい (am hiểu, chi tiết). けわしい ({険|けわ}しい): hiểm trở; きびしい: nghiêm khắc.",
+     "translationVi": "Anh ấy am hiểu về xe."
+    },
+    {
+     "id": "n3-test2-q04",
+     "type": "reading",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{毎月|まいつき}【貯金】している。",
+     "options": [
+      "ちょぎん",
+      "ちょきん",
+      "ちきん",
+      "ちょうきん"
+     ],
+     "answer": 1,
+     "explanationVi": "{貯金|ちょきん} = ちょきん (tiết kiệm tiền). Không có trường âm.",
+     "translationVi": "Tháng nào tôi cũng để dành tiền."
+    },
+    {
+     "id": "n3-test2-q05",
+     "type": "writing",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{荷物|にもつ}をフロントに【あずけた】。",
+     "options": [
+      "預かた",
+      "預けた",
+      "領けた",
+      "頂けた"
+     ],
+     "answer": 1,
+     "explanationVi": "あずける (gửi) viết là {預|あず}ける. {預|あず}かる (giữ hộ) cũng dùng 【預】 nhưng đuôi là かる.",
+     "translationVi": "Tôi gửi hành lý ở quầy lễ tân."
+    },
+    {
+     "id": "n3-test2-q06",
+     "type": "writing",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{国際|こくさい}【こうりゅう】のイベントに{参加|さんか}した。",
+     "options": [
+      "交留",
+      "校流",
+      "交流",
+      "効流"
+     ],
+     "answer": 2,
+     "explanationVi": "こうりゅう (giao lưu) viết là {交流|こうりゅう}: 【交】 (giao) + 【流】 (lưu, dòng chảy).",
+     "translationVi": "Tôi đã tham gia sự kiện giao lưu quốc tế."
+    },
+    {
+     "id": "n3-test2-q07",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{道|みち}に（　）、{交番|こうばん}で{聞|き}いた。",
+     "options": [
+      "さそって",
+      "まよって",
+      "なやんで",
+      "ことわって"
+     ],
+     "answer": 1,
+     "explanationVi": "{道|みち}に{迷|まよ}う = lạc đường. なやむ: phiền não; さそう: rủ; ことわる: từ chối.",
+     "translationVi": "Tôi bị lạc đường nên đã hỏi ở đồn cảnh sát."
+    },
+    {
+     "id": "n3-test2-q08",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{旅行|りょこう}を（　）にしている。",
+     "options": [
+      "しんぱい",
+      "がまん",
+      "たのしみ",
+      "きょうみ"
+     ],
+     "answer": 2,
+     "explanationVi": "〜を{楽|たの}しみにしている = đang mong chờ. Các từ khác không đi với 〜にしている theo nghĩa này.",
+     "translationVi": "Tôi đang mong chờ chuyến du lịch."
+    },
+    {
+     "id": "n3-test2-q09",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "せっかく{来|き}たのに、{店|みせ}が（　）だった。",
+     "options": [
+      "しめきり",
+      "るす",
+      "やすみ",
+      "むりょう"
+     ],
+     "answer": 2,
+     "explanationVi": "{店|みせ}が{休|やす}み = quán nghỉ. るす (vắng nhà) dùng cho người, nhà.",
+     "translationVi": "Đã cất công đến mà quán lại nghỉ."
+    },
+    {
+     "id": "n3-test2-q10",
+     "type": "vocab",
+     "section": "Chữ Hán – Từ vựng",
+     "prompt": "{次第|しだい}に{寒|さむ}く（　）。",
+     "options": [
+      "していった",
+      "してきた",
+      "なっていった",
+      "なってきた"
+     ],
+     "answer": 3,
+     "explanationVi": "Aく ＋ なってくる: dần dần trở nên (đến hiện tại). {次第|しだい}に: dần dần.",
+     "translationVi": "Trời dần trở lạnh."
+    },
+    {
+     "id": "n3-test2-q11",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{天気予報|てんきよほう}（　）、{明日|あした}は{雪|ゆき}らしい。",
+     "options": [
+      "に{対|たい}して",
+      "について",
+      "にとって",
+      "によると"
+     ],
+     "answer": 3,
+     "explanationVi": "Nguồn tin + によると, cuối câu らしい/そうだ. について: về; にとって: đối với ai; に{対|たい}して: đối với (hành động).",
+     "translationVi": "Theo dự báo thời tiết, hình như mai có tuyết."
+    },
+    {
+     "id": "n3-test2-q12",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{私|わたし}（　）、{家族|かぞく}は{一番|いちばん}{大切|たいせつ}だ。",
+     "options": [
+      "にとって",
+      "について",
+      "として",
+      "によって"
+     ],
+     "answer": 0,
+     "explanationVi": "Đánh giá từ lập trường của ai: にとって. として: với tư cách.",
+     "translationVi": "Đối với tôi, gia đình là quan trọng nhất."
+    },
+    {
+     "id": "n3-test2-q13",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{荷物|にもつ}は{昨日|きのう}{送|おく}ったから、{今日|きょう}{着|つ}く（　）。",
+     "options": [
+      "わけがない",
+      "はずだ",
+      "おそれがある",
+      "ことはない"
+     ],
+     "answer": 1,
+     "explanationVi": "Suy luận chắc chắn có căn cứ: はずだ. わけがない: không thể nào; おそれがある: e là (việc xấu).",
+     "translationVi": "Hàng đã gửi hôm qua nên chắc chắn hôm nay đến."
+    },
+    {
+     "id": "n3-test2-q14",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{日本|にほん}に{来|き}て、{納豆|なっとう}が{食|た}べられる（　）。",
+     "options": [
+      "ようにした",
+      "ようになった",
+      "ことになった",
+      "ことにした"
+     ],
+     "answer": 1,
+     "explanationVi": "Thay đổi năng lực: Vる (khả năng) ＋ ようになる. ことになる: được quyết định; ようにする: cố gắng.",
+     "translationVi": "Từ khi đến Nhật, tôi đã ăn được natto."
+    },
+    {
+     "id": "n3-test2-q15",
+     "type": "grammar",
+     "section": "Ngữ pháp",
+     "prompt": "{雨|あめ}に（　）、{風|かぜ}も{強|つよ}くなってきた。",
+     "options": [
+      "{加|くわ}えて",
+      "{対|たい}して",
+      "{比|くら}べて",
+      "よって"
+     ],
+     "answer": 0,
+     "explanationVi": "N に{加|くわ}えて: thêm vào N (bổ sung cùng chiều). に{比|くら}べて: so với.",
+     "translationVi": "Không chỉ mưa, gió cũng mạnh dần lên."
+    },
+    {
+     "id": "n3-test2-q16",
+     "type": "order",
+     "section": "Ngữ pháp",
+     "prompt": "{子|こ}どもの{頃|ころ}は、　＿＿　＿＿　★　＿＿　ものだ。",
+     "options": [
+      "{泳|およ}いだ",
+      "{友達|ともだち}と",
+      "この{川|かわ}で",
+      "よく"
+     ],
+     "answer": 2,
+     "explanationVi": "Câu đúng: よく {友達|ともだち}と この{川|かわ}で {泳|およ}いだ ものだ. Vた ＋ ものだ: hồi trước thường hay. Ô ★ là vị trí thứ ba: この{川|かわ}で. Thứ tự: よく → {友達|ともだち}と → この{川|かわ}で → {泳|およ}いだ.",
+     "translationVi": "Hồi nhỏ tôi thường hay bơi ở con sông này với bạn."
+    },
+    {
+     "id": "n3-test2-q17",
+     "type": "order",
+     "section": "Ngữ pháp",
+     "prompt": "{健康|けんこう}の　＿＿　★　＿＿　＿＿　います。",
+     "options": [
+      "ために",
+      "{毎日|まいにち}",
+      "{食|た}べるようにして",
+      "{野菜|やさい}を"
+     ],
+     "answer": 1,
+     "explanationVi": "Câu đúng: {健康|けんこう}の ために {毎日|まいにち} {野菜|やさい}を {食|た}べるようにして います. Ô ★ là vị trí thứ hai: {毎日|まいにち}.",
+     "translationVi": "Vì sức khỏe, ngày nào tôi cũng cố gắng ăn rau."
+    },
+    {
+     "id": "n3-test2-q18",
+     "type": "comprehension",
+     "section": "Đọc hiểu",
+     "prompt": "{家|いえ}で{料理|りょうり}をする{若者|わかもの}が{増|ふ}えた{理由|りゆう}として、{合|あ}っていないものはどれか。",
+     "options": [
+      "{健康|けんこう}にいいから",
+      "{料理|りょうり}{教室|きょうしつ}が{増|ふ}えたから",
+      "レシピが{簡単|かんたん}に{見|み}られるから",
+      "{外食|がいしょく}より{安|やす}いから"
+     ],
+     "answer": 1,
+     "explanationVi": "Đoạn văn nêu 3 lý do: rẻ hơn ăn ngoài, tốt cho sức khỏe, xem công thức dễ trên mạng. Không nhắc đến lớp học nấu ăn.",
+     "translationVi": "Đâu KHÔNG phải lý do người trẻ tự nấu ăn tăng lên? (Đáp: vì lớp học nấu ăn tăng.)",
+     "passage": "n3-test2-p1"
+    },
+    {
+     "id": "n3-test2-q19",
+     "type": "comprehension",
+     "section": "Đọc hiểu",
+     "prompt": "「{少|すく}なくない」とはどういう{意味|いみ}か。",
+     "options": [
+      "ほとんどいない",
+      "{全|まった}くいない",
+      "かなり{多|おお}い",
+      "とても{少|すく}ない"
+     ],
+     "answer": 2,
+     "explanationVi": "{少|すく}なくない = không ít, tức là khá nhiều.",
+     "translationVi": "'Không ít' nghĩa là gì? (Đáp: khá nhiều.)",
+     "passage": "n3-test2-p1"
+    },
+    {
+     "id": "n3-test2-q20",
+     "type": "comprehension",
+     "section": "Đọc hiểu",
+     "prompt": "この{文章|ぶんしょう}の{内容|ないよう}と{合|あ}っているものはどれか。",
+     "options": [
+      "{若者|わかもの}はみんな{料理|りょうり}をする",
+      "{外食|がいしょく}のほうが{健康|けんこう}にいい",
+      "{料理|りょうり}をする{時間|じかん}がない{人|ひと}もいる",
+      "インターネットではレシピが{見|み}られない"
+     ],
+     "answer": 2,
+     "explanationVi": "Câu cuối: {忙|いそが}しくて{料理|りょうり}をする{時間|じかん}がないという{人|ひと}も{少|すく}なくない.",
+     "translationVi": "Điều nào đúng với nội dung? (Đáp: cũng có người không có thời gian nấu ăn.)",
+     "passage": "n3-test2-p1"
+    }
+   ]
+  }
+ ]
+}

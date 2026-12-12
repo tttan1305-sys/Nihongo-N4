@@ -1,0 +1,957 @@
+{
+ "groups": [
+  {
+   "group": 1,
+   "name": "Nhóm I",
+   "nameJa": "Ⅰグループ",
+   "descVi": "Thể từ điển tận cùng bằng một âm hàng う: う, つ, る, む, ぶ, ぬ, く, ぐ, す. Khi chia thể ます, đổi âm cuối sang hàng い rồi thêm ます: {書|か}く → {書|か}きます.",
+   "tipVi": "Nhìn thể ます: trước ます là âm hàng い (き, み, り, ち, い, し…) thì gần như chắc là nhóm I. Riêng các từ đuôi る trông như nhóm II ({帰|かえ}る, {入|はい}る, {走|はし}る, {知|し}る, {切|き}る, {要|い}る) vẫn là nhóm I: {帰|かえ}ります, không phải かえます.",
+   "rows": [
+    {
+     "ending": "う",
+     "teRuleVi": "う・つ・る → って",
+     "verbs": [
+      {
+       "dict": "{買|か}う",
+       "masu": "{買|か}います",
+       "te": "{買|か}って",
+       "hanViet": "Mãi",
+       "meaningVi": "mua",
+       "noteVi": ""
+      },
+      {
+       "dict": "{会|あ}う",
+       "masu": "{会|あ}います",
+       "te": "{会|あ}って",
+       "hanViet": "Hội",
+       "meaningVi": "gặp",
+       "noteVi": ""
+      },
+      {
+       "dict": "{使|つか}う",
+       "masu": "{使|つか}います",
+       "te": "{使|つか}って",
+       "hanViet": "Sử",
+       "meaningVi": "dùng",
+       "noteVi": ""
+      },
+      {
+       "dict": "{習|なら}う",
+       "masu": "{習|なら}います",
+       "te": "{習|なら}って",
+       "hanViet": "Tập",
+       "meaningVi": "học (từ ai)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{洗|あら}う",
+       "masu": "{洗|あら}います",
+       "te": "{洗|あら}って",
+       "hanViet": "Tẩy",
+       "meaningVi": "rửa, giặt",
+       "noteVi": ""
+      },
+      {
+       "dict": "{言|い}う",
+       "masu": "{言|い}います",
+       "te": "{言|い}って",
+       "hanViet": "Ngôn",
+       "meaningVi": "nói",
+       "noteVi": ""
+      },
+      {
+       "dict": "{歌|うた}う",
+       "masu": "{歌|うた}います",
+       "te": "{歌|うた}って",
+       "hanViet": "Ca",
+       "meaningVi": "hát",
+       "noteVi": ""
+      },
+      {
+       "dict": "{手伝|てつだ}う",
+       "masu": "{手伝|てつだ}います",
+       "te": "{手伝|てつだ}って",
+       "hanViet": "Thủ Truyền",
+       "meaningVi": "giúp đỡ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{吸|す}う",
+       "masu": "{吸|す}います",
+       "te": "{吸|す}って",
+       "hanViet": "Hấp",
+       "meaningVi": "hút (thuốc)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{払|はら}う",
+       "masu": "{払|はら}います",
+       "te": "{払|はら}って",
+       "hanViet": "Phất",
+       "meaningVi": "trả (tiền)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{思|おも}う",
+       "masu": "{思|おも}います",
+       "te": "{思|おも}って",
+       "hanViet": "Tư",
+       "meaningVi": "nghĩ",
+       "noteVi": ""
+      },
+      {
+       "dict": "もらう",
+       "masu": "もらいます",
+       "te": "もらって",
+       "hanViet": "",
+       "meaningVi": "nhận",
+       "noteVi": ""
+      }
+     ]
+    },
+    {
+     "ending": "つ",
+     "teRuleVi": "う・つ・る → って",
+     "verbs": [
+      {
+       "dict": "{待|ま}つ",
+       "masu": "{待|ま}ちます",
+       "te": "{待|ま}って",
+       "hanViet": "Đãi",
+       "meaningVi": "chờ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{持|も}つ",
+       "masu": "{持|も}ちます",
+       "te": "{持|も}って",
+       "hanViet": "Trì",
+       "meaningVi": "cầm, mang",
+       "noteVi": ""
+      },
+      {
+       "dict": "{立|た}つ",
+       "masu": "{立|た}ちます",
+       "te": "{立|た}って",
+       "hanViet": "Lập",
+       "meaningVi": "đứng",
+       "noteVi": ""
+      }
+     ]
+    },
+    {
+     "ending": "る",
+     "teRuleVi": "う・つ・る → って",
+     "verbs": [
+      {
+       "dict": "{分|わ}かる",
+       "masu": "{分|わ}かります",
+       "te": "{分|わ}かって",
+       "hanViet": "Phân",
+       "meaningVi": "hiểu",
+       "noteVi": ""
+      },
+      {
+       "dict": "{作|つく}る",
+       "masu": "{作|つく}ります",
+       "te": "{作|つく}って",
+       "hanViet": "Tác",
+       "meaningVi": "làm, nấu",
+       "noteVi": ""
+      },
+      {
+       "dict": "{送|おく}る",
+       "masu": "{送|おく}ります",
+       "te": "{送|おく}って",
+       "hanViet": "Tống",
+       "meaningVi": "gửi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{乗|の}る",
+       "masu": "{乗|の}ります",
+       "te": "{乗|の}って",
+       "hanViet": "Thừa",
+       "meaningVi": "lên (xe)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{撮|と}る",
+       "masu": "{撮|と}ります",
+       "te": "{撮|と}って",
+       "hanViet": "Toát",
+       "meaningVi": "chụp (ảnh)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{取|と}る",
+       "masu": "{取|と}ります",
+       "te": "{取|と}って",
+       "hanViet": "Thủ",
+       "meaningVi": "lấy",
+       "noteVi": ""
+      },
+      {
+       "dict": "{座|すわ}る",
+       "masu": "{座|すわ}ります",
+       "te": "{座|すわ}って",
+       "hanViet": "Tọa",
+       "meaningVi": "ngồi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{始|はじ}まる",
+       "masu": "{始|はじ}まります",
+       "te": "{始|はじ}まって",
+       "hanViet": "Thủy",
+       "meaningVi": "bắt đầu",
+       "noteVi": ""
+      },
+      {
+       "dict": "{終|お}わる",
+       "masu": "{終|お}わります",
+       "te": "{終|お}わって",
+       "hanViet": "Chung",
+       "meaningVi": "kết thúc",
+       "noteVi": ""
+      },
+      {
+       "dict": "{曲|ま}がる",
+       "masu": "{曲|ま}がります",
+       "te": "{曲|ま}がって",
+       "hanViet": "Khúc",
+       "meaningVi": "rẽ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{降|ふ}る",
+       "masu": "{降|ふ}ります",
+       "te": "{降|ふ}って",
+       "hanViet": "Giáng",
+       "meaningVi": "(mưa) rơi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{頑張|がんば}る",
+       "masu": "{頑張|がんば}ります",
+       "te": "{頑張|がんば}って",
+       "hanViet": "Ngoan Trương",
+       "meaningVi": "cố gắng",
+       "noteVi": ""
+      },
+      {
+       "dict": "{登|のぼ}る",
+       "masu": "{登|のぼ}ります",
+       "te": "{登|のぼ}って",
+       "hanViet": "Đăng",
+       "meaningVi": "leo (núi)",
+       "noteVi": ""
+      },
+      {
+       "dict": "ある",
+       "masu": "あります",
+       "te": "あって",
+       "hanViet": "",
+       "meaningVi": "có (đồ vật)",
+       "noteVi": "Phủ định là ない, không phải あらない."
+      },
+      {
+       "dict": "{帰|かえ}る",
+       "masu": "{帰|かえ}ります",
+       "te": "{帰|かえ}って",
+       "hanViet": "Quy",
+       "meaningVi": "về",
+       "noteVi": "Ngoại lệ: trông như nhóm II nhưng là nhóm I."
+      },
+      {
+       "dict": "{入|はい}る",
+       "masu": "{入|はい}ります",
+       "te": "{入|はい}って",
+       "hanViet": "Nhập",
+       "meaningVi": "vào",
+       "noteVi": "Ngoại lệ: trông như nhóm II nhưng là nhóm I."
+      },
+      {
+       "dict": "{走|はし}る",
+       "masu": "{走|はし}ります",
+       "te": "{走|はし}って",
+       "hanViet": "Tẩu",
+       "meaningVi": "chạy",
+       "noteVi": "Ngoại lệ: trông như nhóm II nhưng là nhóm I."
+      },
+      {
+       "dict": "{知|し}る",
+       "masu": "{知|し}ります",
+       "te": "{知|し}って",
+       "hanViet": "Tri",
+       "meaningVi": "biết",
+       "noteVi": "Ngoại lệ: trông như nhóm II nhưng là nhóm I."
+      },
+      {
+       "dict": "{切|き}る",
+       "masu": "{切|き}ります",
+       "te": "{切|き}って",
+       "hanViet": "Thiết",
+       "meaningVi": "cắt",
+       "noteVi": "Ngoại lệ: khác {着|き}る (mặc, nhóm II)."
+      },
+      {
+       "dict": "{要|い}る",
+       "masu": "{要|い}ります",
+       "te": "{要|い}って",
+       "hanViet": "Yếu",
+       "meaningVi": "cần",
+       "noteVi": "Ngoại lệ: khác いる (có, ở, nhóm II)."
+      }
+     ]
+    },
+    {
+     "ending": "む",
+     "teRuleVi": "む・ぶ・ぬ → んで",
+     "verbs": [
+      {
+       "dict": "{飲|の}む",
+       "masu": "{飲|の}みます",
+       "te": "{飲|の}んで",
+       "hanViet": "Ẩm",
+       "meaningVi": "uống",
+       "noteVi": ""
+      },
+      {
+       "dict": "{読|よ}む",
+       "masu": "{読|よ}みます",
+       "te": "{読|よ}んで",
+       "hanViet": "Độc",
+       "meaningVi": "đọc",
+       "noteVi": ""
+      },
+      {
+       "dict": "{休|やす}む",
+       "masu": "{休|やす}みます",
+       "te": "{休|やす}んで",
+       "hanViet": "Hưu",
+       "meaningVi": "nghỉ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{住|す}む",
+       "masu": "{住|す}みます",
+       "te": "{住|す}んで",
+       "hanViet": "Trú",
+       "meaningVi": "sống, cư trú",
+       "noteVi": ""
+      },
+      {
+       "dict": "{頼|たの}む",
+       "masu": "{頼|たの}みます",
+       "te": "{頼|たの}んで",
+       "hanViet": "Lại",
+       "meaningVi": "nhờ",
+       "noteVi": ""
+      }
+     ]
+    },
+    {
+     "ending": "ぶ",
+     "teRuleVi": "む・ぶ・ぬ → んで",
+     "verbs": [
+      {
+       "dict": "{遊|あそ}ぶ",
+       "masu": "{遊|あそ}びます",
+       "te": "{遊|あそ}んで",
+       "hanViet": "Du",
+       "meaningVi": "chơi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{呼|よ}ぶ",
+       "masu": "{呼|よ}びます",
+       "te": "{呼|よ}んで",
+       "hanViet": "Hô",
+       "meaningVi": "gọi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{飛|と}ぶ",
+       "masu": "{飛|と}びます",
+       "te": "{飛|と}んで",
+       "hanViet": "Phi",
+       "meaningVi": "bay",
+       "noteVi": ""
+      }
+     ]
+    },
+    {
+     "ending": "ぬ",
+     "teRuleVi": "む・ぶ・ぬ → んで",
+     "verbs": [
+      {
+       "dict": "{死|し}ぬ",
+       "masu": "{死|し}にます",
+       "te": "{死|し}んで",
+       "hanViet": "Tử",
+       "meaningVi": "chết",
+       "noteVi": "Động từ duy nhất đuôi ぬ."
+      }
+     ]
+    },
+    {
+     "ending": "く",
+     "teRuleVi": "く → いて (riêng {行|い}く → {行|い}って)",
+     "verbs": [
+      {
+       "dict": "{書|か}く",
+       "masu": "{書|か}きます",
+       "te": "{書|か}いて",
+       "hanViet": "Thư",
+       "meaningVi": "viết",
+       "noteVi": ""
+      },
+      {
+       "dict": "{聞|き}く",
+       "masu": "{聞|き}きます",
+       "te": "{聞|き}いて",
+       "hanViet": "Văn",
+       "meaningVi": "nghe; hỏi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{働|はたら}く",
+       "masu": "{働|はたら}きます",
+       "te": "{働|はたら}いて",
+       "hanViet": "Động",
+       "meaningVi": "làm việc",
+       "noteVi": ""
+      },
+      {
+       "dict": "{歩|ある}く",
+       "masu": "{歩|ある}きます",
+       "te": "{歩|ある}いて",
+       "hanViet": "Bộ",
+       "meaningVi": "đi bộ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{置|お}く",
+       "masu": "{置|お}きます",
+       "te": "{置|お}いて",
+       "hanViet": "Trí",
+       "meaningVi": "đặt, để",
+       "noteVi": ""
+      },
+      {
+       "dict": "{着|つ}く",
+       "masu": "{着|つ}きます",
+       "te": "{着|つ}いて",
+       "hanViet": "Trước",
+       "meaningVi": "đến nơi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{咲|さ}く",
+       "masu": "{咲|さ}きます",
+       "te": "{咲|さ}いて",
+       "hanViet": "Tiếu",
+       "meaningVi": "(hoa) nở",
+       "noteVi": ""
+      },
+      {
+       "dict": "{行|い}く",
+       "masu": "{行|い}きます",
+       "te": "{行|い}って",
+       "hanViet": "Hành",
+       "meaningVi": "đi",
+       "noteVi": "Ngoại lệ thể て: {行|い}って, {行|い}った (không phải いいて)."
+      }
+     ]
+    },
+    {
+     "ending": "ぐ",
+     "teRuleVi": "ぐ → いで",
+     "verbs": [
+      {
+       "dict": "{泳|およ}ぐ",
+       "masu": "{泳|およ}ぎます",
+       "te": "{泳|およ}いで",
+       "hanViet": "Vịnh",
+       "meaningVi": "bơi",
+       "noteVi": ""
+      },
+      {
+       "dict": "{急|いそ}ぐ",
+       "masu": "{急|いそ}ぎます",
+       "te": "{急|いそ}いで",
+       "hanViet": "Cấp",
+       "meaningVi": "vội",
+       "noteVi": ""
+      },
+      {
+       "dict": "{脱|ぬ}ぐ",
+       "masu": "{脱|ぬ}ぎます",
+       "te": "{脱|ぬ}いで",
+       "hanViet": "Thoát",
+       "meaningVi": "cởi",
+       "noteVi": ""
+      }
+     ]
+    },
+    {
+     "ending": "す",
+     "teRuleVi": "す → して",
+     "verbs": [
+      {
+       "dict": "{話|はな}す",
+       "masu": "{話|はな}します",
+       "te": "{話|はな}して",
+       "hanViet": "Thoại",
+       "meaningVi": "nói chuyện",
+       "noteVi": ""
+      },
+      {
+       "dict": "{貸|か}す",
+       "masu": "{貸|か}します",
+       "te": "{貸|か}して",
+       "hanViet": "Thải",
+       "meaningVi": "cho mượn",
+       "noteVi": ""
+      },
+      {
+       "dict": "{消|け}す",
+       "masu": "{消|け}します",
+       "te": "{消|け}して",
+       "hanViet": "Tiêu",
+       "meaningVi": "tắt",
+       "noteVi": ""
+      },
+      {
+       "dict": "{出|だ}す",
+       "masu": "{出|だ}します",
+       "te": "{出|だ}して",
+       "hanViet": "Xuất",
+       "meaningVi": "nộp, gửi, lấy ra",
+       "noteVi": ""
+      },
+      {
+       "dict": "{返|かえ}す",
+       "masu": "{返|かえ}します",
+       "te": "{返|かえ}して",
+       "hanViet": "Phản",
+       "meaningVi": "trả lại",
+       "noteVi": ""
+      },
+      {
+       "dict": "{押|お}す",
+       "masu": "{押|お}します",
+       "te": "{押|お}して",
+       "hanViet": "Áp",
+       "meaningVi": "ấn",
+       "noteVi": ""
+      },
+      {
+       "dict": "{探|さが}す",
+       "masu": "{探|さが}します",
+       "te": "{探|さが}して",
+       "hanViet": "Thám",
+       "meaningVi": "tìm",
+       "noteVi": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": 2,
+   "name": "Nhóm II",
+   "nameJa": "Ⅱグループ",
+   "descVi": "Thể từ điển tận cùng bằng える hoặc いる (âm trước る thuộc hàng え hoặc hàng い). Chia rất dễ: bỏ る rồi thêm ます / て: {食|た}べる → {食|た}べます → {食|た}べて.",
+   "tipVi": "Thể ます trước ます là âm hàng え ({食|た}べます, {寝|ね}ます) thì chắc chắn là nhóm II. Nhóm II hàng い ít, nên học thuộc: {起|お}きる, {見|み}る, {借|か}りる, {降|お}りる, {浴|あ}びる, いる, できる, {着|き}る.",
+   "rows": [
+    {
+     "ending": "える",
+     "teRuleVi": "bỏ る + て",
+     "verbs": [
+      {
+       "dict": "{食|た}べる",
+       "masu": "{食|た}べます",
+       "te": "{食|た}べて",
+       "hanViet": "Thực",
+       "meaningVi": "ăn",
+       "noteVi": ""
+      },
+      {
+       "dict": "{寝|ね}る",
+       "masu": "{寝|ね}ます",
+       "te": "{寝|ね}て",
+       "hanViet": "Tẩm",
+       "meaningVi": "ngủ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{出|で}る",
+       "masu": "{出|で}ます",
+       "te": "{出|で}て",
+       "hanViet": "Xuất",
+       "meaningVi": "ra, rời",
+       "noteVi": ""
+      },
+      {
+       "dict": "{教|おし}える",
+       "masu": "{教|おし}えます",
+       "te": "{教|おし}えて",
+       "hanViet": "Giáo",
+       "meaningVi": "dạy, chỉ",
+       "noteVi": ""
+      },
+      {
+       "dict": "{忘|わす}れる",
+       "masu": "{忘|わす}れます",
+       "te": "{忘|わす}れて",
+       "hanViet": "Vong",
+       "meaningVi": "quên",
+       "noteVi": ""
+      },
+      {
+       "dict": "{覚|おぼ}える",
+       "masu": "{覚|おぼ}えます",
+       "te": "{覚|おぼ}えて",
+       "hanViet": "Giác",
+       "meaningVi": "nhớ, thuộc",
+       "noteVi": ""
+      },
+      {
+       "dict": "{開|あ}ける",
+       "masu": "{開|あ}けます",
+       "te": "{開|あ}けて",
+       "hanViet": "Khai",
+       "meaningVi": "mở",
+       "noteVi": ""
+      },
+      {
+       "dict": "{閉|し}める",
+       "masu": "{閉|し}めます",
+       "te": "{閉|し}めて",
+       "hanViet": "Bế",
+       "meaningVi": "đóng",
+       "noteVi": ""
+      },
+      {
+       "dict": "つける",
+       "masu": "つけます",
+       "te": "つけて",
+       "hanViet": "",
+       "meaningVi": "bật (đèn, máy)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{見|み}せる",
+       "masu": "{見|み}せます",
+       "te": "{見|み}せて",
+       "hanViet": "Kiến",
+       "meaningVi": "cho xem",
+       "noteVi": ""
+      },
+      {
+       "dict": "{始|はじ}める",
+       "masu": "{始|はじ}めます",
+       "te": "{始|はじ}めて",
+       "hanViet": "Thủy",
+       "meaningVi": "bắt đầu (việc gì)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{出|で}かける",
+       "masu": "{出|で}かけます",
+       "te": "{出|で}かけて",
+       "hanViet": "Xuất",
+       "meaningVi": "ra ngoài",
+       "noteVi": ""
+      },
+      {
+       "dict": "かける",
+       "masu": "かけます",
+       "te": "かけて",
+       "hanViet": "",
+       "meaningVi": "gọi (điện thoại)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{入|い}れる",
+       "masu": "{入|い}れます",
+       "te": "{入|い}れて",
+       "hanViet": "Nhập",
+       "meaningVi": "cho vào",
+       "noteVi": ""
+      },
+      {
+       "dict": "{疲|つか}れる",
+       "masu": "{疲|つか}れます",
+       "te": "{疲|つか}れて",
+       "hanViet": "Bì",
+       "meaningVi": "mệt",
+       "noteVi": ""
+      },
+      {
+       "dict": "{勤|つと}める",
+       "masu": "{勤|つと}めます",
+       "te": "{勤|つと}めて",
+       "hanViet": "Cần",
+       "meaningVi": "làm việc (ở công ty)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{捨|す}てる",
+       "masu": "{捨|す}てます",
+       "te": "{捨|す}てて",
+       "hanViet": "Xá",
+       "meaningVi": "vứt",
+       "noteVi": ""
+      },
+      {
+       "dict": "{止|と}める",
+       "masu": "{止|と}めます",
+       "te": "{止|と}めて",
+       "hanViet": "Chỉ",
+       "meaningVi": "dừng, đỗ (xe)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{調|しら}べる",
+       "masu": "{調|しら}べます",
+       "te": "{調|しら}べて",
+       "hanViet": "Điều",
+       "meaningVi": "tra, tìm hiểu",
+       "noteVi": ""
+      },
+      {
+       "dict": "{答|こた}える",
+       "masu": "{答|こた}えます",
+       "te": "{答|こた}えて",
+       "hanViet": "Đáp",
+       "meaningVi": "trả lời",
+       "noteVi": ""
+      },
+      {
+       "dict": "{考|かんが}える",
+       "masu": "{考|かんが}えます",
+       "te": "{考|かんが}えて",
+       "hanViet": "Khảo",
+       "meaningVi": "suy nghĩ",
+       "noteVi": ""
+      }
+     ]
+    },
+    {
+     "ending": "いる",
+     "teRuleVi": "bỏ る + て",
+     "verbs": [
+      {
+       "dict": "{起|お}きる",
+       "masu": "{起|お}きます",
+       "te": "{起|お}きて",
+       "hanViet": "Khởi",
+       "meaningVi": "thức dậy",
+       "noteVi": ""
+      },
+      {
+       "dict": "{見|み}る",
+       "masu": "{見|み}ます",
+       "te": "{見|み}て",
+       "hanViet": "Kiến",
+       "meaningVi": "xem, nhìn",
+       "noteVi": ""
+      },
+      {
+       "dict": "{借|か}りる",
+       "masu": "{借|か}ります",
+       "te": "{借|か}りて",
+       "hanViet": "Tá",
+       "meaningVi": "mượn",
+       "noteVi": ""
+      },
+      {
+       "dict": "{降|お}りる",
+       "masu": "{降|お}ります",
+       "te": "{降|お}りて",
+       "hanViet": "Giáng",
+       "meaningVi": "xuống (xe)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{浴|あ}びる",
+       "masu": "{浴|あ}びます",
+       "te": "{浴|あ}びて",
+       "hanViet": "Dục",
+       "meaningVi": "tắm (vòi sen)",
+       "noteVi": ""
+      },
+      {
+       "dict": "いる",
+       "masu": "います",
+       "te": "いて",
+       "hanViet": "",
+       "meaningVi": "có, ở (người, con vật)",
+       "noteVi": ""
+      },
+      {
+       "dict": "できる",
+       "masu": "できます",
+       "te": "できて",
+       "hanViet": "",
+       "meaningVi": "có thể, làm được",
+       "noteVi": ""
+      },
+      {
+       "dict": "{着|き}る",
+       "masu": "{着|き}ます",
+       "te": "{着|き}て",
+       "hanViet": "Trước",
+       "meaningVi": "mặc (áo)",
+       "noteVi": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": 3,
+   "name": "Nhóm III",
+   "nameJa": "Ⅲグループ",
+   "descVi": "Chỉ có hai động từ bất quy tắc: する và {来|く}る, cùng các từ \"danh từ + する\". Phải học thuộc cách chia.",
+   "tipVi": "する → します → して. {来|く}る đổi cả cách đọc: {来|き}ます, {来|き}て, {来|こ}ない. Danh từ + する chia như する: {勉強|べんきょう}します, {勉強|べんきょう}して.",
+   "rows": [
+    {
+     "ending": "する・くる",
+     "teRuleVi": "する → して, くる → きて",
+     "verbs": [
+      {
+       "dict": "する",
+       "masu": "します",
+       "te": "して",
+       "hanViet": "",
+       "meaningVi": "làm",
+       "noteVi": ""
+      },
+      {
+       "dict": "{来|く}る",
+       "masu": "{来|き}ます",
+       "te": "{来|き}て",
+       "hanViet": "Lai",
+       "meaningVi": "đến",
+       "noteVi": "Cách đọc chữ 来 đổi theo thể: く・き・こ."
+      },
+      {
+       "dict": "{持|も}って{来|く}る",
+       "masu": "{持|も}って{来|き}ます",
+       "te": "{持|も}って{来|き}て",
+       "hanViet": "Trì Lai",
+       "meaningVi": "mang đến",
+       "noteVi": "Chia như {来|く}る: {持|も}って{来|き}ます."
+      }
+     ]
+    },
+    {
+     "ending": "danh từ + する",
+     "teRuleVi": "する → して",
+     "verbs": [
+      {
+       "dict": "{勉強|べんきょう}する",
+       "masu": "{勉強|べんきょう}します",
+       "te": "{勉強|べんきょう}して",
+       "hanViet": "Miễn Cường",
+       "meaningVi": "học",
+       "noteVi": ""
+      },
+      {
+       "dict": "{仕事|しごと}する",
+       "masu": "{仕事|しごと}します",
+       "te": "{仕事|しごと}して",
+       "hanViet": "Sĩ Sự",
+       "meaningVi": "làm việc",
+       "noteVi": ""
+      },
+      {
+       "dict": "{結婚|けっこん}する",
+       "masu": "{結婚|けっこん}します",
+       "te": "{結婚|けっこん}して",
+       "hanViet": "Kết Hôn",
+       "meaningVi": "kết hôn",
+       "noteVi": ""
+      },
+      {
+       "dict": "{買|か}い{物|もの}する",
+       "masu": "{買|か}い{物|もの}します",
+       "te": "{買|か}い{物|もの}して",
+       "hanViet": "Mãi Vật",
+       "meaningVi": "mua sắm",
+       "noteVi": ""
+      },
+      {
+       "dict": "{散歩|さんぽ}する",
+       "masu": "{散歩|さんぽ}します",
+       "te": "{散歩|さんぽ}して",
+       "hanViet": "Tán Bộ",
+       "meaningVi": "đi dạo",
+       "noteVi": ""
+      },
+      {
+       "dict": "{電話|でんわ}する",
+       "masu": "{電話|でんわ}します",
+       "te": "{電話|でんわ}して",
+       "hanViet": "Điện Thoại",
+       "meaningVi": "gọi điện thoại",
+       "noteVi": ""
+      },
+      {
+       "dict": "{練習|れんしゅう}する",
+       "masu": "{練習|れんしゅう}します",
+       "te": "{練習|れんしゅう}して",
+       "hanViet": "Luyện Tập",
+       "meaningVi": "luyện tập",
+       "noteVi": ""
+      },
+      {
+       "dict": "{運転|うんてん}する",
+       "masu": "{運転|うんてん}します",
+       "te": "{運転|うんてん}して",
+       "hanViet": "Vận Chuyển",
+       "meaningVi": "lái (xe)",
+       "noteVi": ""
+      },
+      {
+       "dict": "{旅行|りょこう}する",
+       "masu": "{旅行|りょこう}します",
+       "te": "{旅行|りょこう}して",
+       "hanViet": "Lữ Hành",
+       "meaningVi": "du lịch",
+       "noteVi": ""
+      },
+      {
+       "dict": "{出張|しゅっちょう}する",
+       "masu": "{出張|しゅっちょう}します",
+       "te": "{出張|しゅっちょう}して",
+       "hanViet": "Xuất Trương",
+       "meaningVi": "đi công tác",
+       "noteVi": ""
+      },
+      {
+       "dict": "{掃除|そうじ}する",
+       "masu": "{掃除|そうじ}します",
+       "te": "{掃除|そうじ}して",
+       "hanViet": "Tảo Trừ",
+       "meaningVi": "dọn dẹp",
+       "noteVi": ""
+      },
+      {
+       "dict": "{洗濯|せんたく}する",
+       "masu": "{洗濯|せんたく}します",
+       "te": "{洗濯|せんたく}して",
+       "hanViet": "Tẩy Trạc",
+       "meaningVi": "giặt giũ",
+       "noteVi": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

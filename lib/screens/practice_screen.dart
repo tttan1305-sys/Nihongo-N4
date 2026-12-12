@@ -149,17 +149,17 @@ class PracticeScreen extends StatelessWidget {
                 key: const ValueKey('practice-n5-checks'),
                 icon: Icons.fact_check_rounded,
                 color: AppColors.green,
-                title: 'Kiểm tra các thể và ngữ pháp N5',
+                title: 'Kiểm tra các thể và ngữ pháp',
                 subtitle:
                     '${n5Data.checks.fold(0, (n, s) => n + s.questions.length)} câu '
-                    'phủ hết các thể và mẫu ngữ pháp, có phân tích từng câu',
+                    'mỗi thể N5, N4 một bài riêng và mọi mẫu ngữ pháp N5, có phân tích từng câu',
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => N5Screen(
                       repository: n5,
                       progress: progress,
                       speaker: speaker,
-                      initialTab: N5Screen.checksTab,
+                      initialSection: N5Section.checks,
                     ),
                   ),
                 ),

@@ -33,6 +33,12 @@ Kế hoạch chi tiết: [docs/KE_HOACH.md](docs/KE_HOACH.md)
 
 Dịch nghĩa sau mọi lời giải thích (yêu cầu 2026-10-29): khung "Dịch nghĩa" (`widgets/translation_note.dart`) ở cuối kiểm tra thể & NP, đề test (100 câu + 5 đoạn văn, `tools/n5_tests_translations.py`), phân tích câu ví dụ, các bài trắc nghiệm, luyện nghe, sắp xếp câu, gõ câu, ngữ pháp bài 26. ✅ 2026-10-29, bạn duyệt, đã đẩy.
 
+Kiểm tra từng thể (yêu cầu 2026-10-31): 15 bài riêng, 147 câu: 8 thể N5 (ます, て, ない, từ điển, た, たら, ても, thông thường) và 7 thể N4 (khả năng, ý chí, mệnh lệnh/cấm chỉ, ば, bị động, sai khiến, bị động sai khiến). Dữ liệu `tools/form_checks_data*.py` → `tools/gen_n5_checks.py` → `assets/n5/checks.json` (21 bài, 292 câu, mỗi bài có `groupVi`); tab Kiểm tra chia nhóm; bản đọc `docs/kiem-tra-tung-the.md`. ⏳ 2026-10-31 chờ bạn duyệt rồi mới đẩy.
+
+Bảng động từ nhóm I, II, III (yêu cầu 2026-11-06): tab "Nhóm động từ" trong Tổng hợp N5, 106 động từ (I: 62 xếp theo đuôi う・つ・る・む・ぶ・ぬ・く・ぐ・す, II: 29 đuôi える/いる, III: 15), mỗi từ có Hán Việt, nghĩa, thể ます, thể て, ghi chú ngoại lệ; bài "Luyện đoán nhóm". Dữ liệu `tools/verb_groups_data.py` → `tools/gen_verb_groups.py` → `assets/n5/verb_groups.json`. ⏳ chờ bạn duyệt rồi mới đẩy.
+
+Tab trình độ N5 | N4 | N3 | N2 + nội dung N3, N2 (yêu cầu 2026-11-10): màn hình chính có hàng tab trình độ (lưu `settings.level`); N4 hiện lộ trình bài học, các trình độ khác mở Tổng hợp. N3: 12 bài, 82 mẫu ngữ pháp; N2: 11 bài, 77 mẫu (mỗi mẫu 2–3 ví dụ, ví dụ đầu có phân tích, có dịch nghĩa). Mỗi trình độ 300 từ vựng / 15 chủ đề (Hán Việt, ví dụ) và 2 đề test × 20 câu có giải thích. Dữ liệu `tools/n3_*_data*.py`, `tools/n2_*_data*.py` → `tools/gen_level.py <n3|n2>` → `assets/<level>/{grammar,vocab,tests}.json`. Chưa có Kanji và Kiểm tra cho N3/N2. ⏳ chờ bạn duyệt rồi mới đẩy.
+
 Màn hình: `screens/n5_screen.dart`, mở từ thẻ "Tổng hợp N5" ở trang chủ, không khóa. Chưa đưa từ N5 vào flashcard (mã thẻ hiện theo số bài N4).
 
 ## Giao diện mới theo ảnh mẫu (bạn yêu cầu 2026-10-22)

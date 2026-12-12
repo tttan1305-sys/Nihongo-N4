@@ -1,0 +1,3694 @@
+{
+ "topics": [
+  {
+   "id": "n3t01",
+   "titleVi": "Con người, tính cách",
+   "words": [
+    {
+     "id": "n3v001",
+     "word": "{性格|せいかく}",
+     "hanViet": "Tính Cách",
+     "kana": "せいかく",
+     "meaningVi": "tính cách",
+     "example": {
+      "id": "n3e001",
+      "ja": "{彼|かれ}は{明|あか}るい{性格|せいかく}だ。",
+      "vi": "Anh ấy có tính cách vui vẻ."
+     }
+    },
+    {
+     "id": "n3v002",
+     "word": "{素直|すなお}",
+     "hanViet": "Tố Trực",
+     "kana": "すなお",
+     "meaningVi": "ngoan, thẳng thắn, dễ bảo",
+     "example": {
+      "id": "n3e002",
+      "ja": "{彼女|かのじょ}は{素直|すなお}に{謝|あやま}った。",
+      "vi": "Cô ấy đã thẳng thắn xin lỗi."
+     }
+    },
+    {
+     "id": "n3v003",
+     "word": "{真面目|まじめ}",
+     "hanViet": "Chân Diện Mục",
+     "kana": "まじめ",
+     "meaningVi": "nghiêm túc, chăm chỉ",
+     "example": {
+      "id": "n3e003",
+      "ja": "{田中|たなか}さんは{真面目|まじめ}に{働|はたら}く。",
+      "vi": "Anh Tanaka làm việc nghiêm túc."
+     }
+    },
+    {
+     "id": "n3v004",
+     "word": "{正直|しょうじき}",
+     "hanViet": "Chính Trực",
+     "kana": "しょうじき",
+     "meaningVi": "thật thà; thành thật mà nói",
+     "example": {
+      "id": "n3e004",
+      "ja": "{正直|しょうじき}に{話|はな}してください。",
+      "vi": "Hãy nói thật đi."
+     }
+    },
+    {
+     "id": "n3v005",
+     "word": "{我慢|がまん}",
+     "hanViet": "Ngã Mạn",
+     "kana": "がまん",
+     "meaningVi": "chịu đựng, nhẫn nại",
+     "example": {
+      "id": "n3e005",
+      "ja": "{痛|いた}くても{我慢|がまん}した。",
+      "vi": "Dù đau tôi vẫn chịu đựng."
+     }
+    },
+    {
+     "id": "n3v006",
+     "word": "{自信|じしん}",
+     "hanViet": "Tự Tín",
+     "kana": "じしん",
+     "meaningVi": "sự tự tin",
+     "example": {
+      "id": "n3e006",
+      "ja": "{試験|しけん}に{自信|じしん}がある。",
+      "vi": "Tôi tự tin vào kỳ thi."
+     }
+    },
+    {
+     "id": "n3v007",
+     "word": "{態度|たいど}",
+     "hanViet": "Thái Độ",
+     "kana": "たいど",
+     "meaningVi": "thái độ",
+     "example": {
+      "id": "n3e007",
+      "ja": "{客|きゃく}に{失礼|しつれい}な{態度|たいど}をとるな。",
+      "vi": "Đừng có thái độ thất lễ với khách."
+     }
+    },
+    {
+     "id": "n3v008",
+     "word": "{性別|せいべつ}",
+     "hanViet": "Tính Biệt",
+     "kana": "せいべつ",
+     "meaningVi": "giới tính",
+     "example": {
+      "id": "n3e008",
+      "ja": "ここに{性別|せいべつ}を{書|か}いてください。",
+      "vi": "Hãy ghi giới tính vào đây."
+     }
+    },
+    {
+     "id": "n3v009",
+     "word": "{年齢|ねんれい}",
+     "hanViet": "Niên Linh",
+     "kana": "ねんれい",
+     "meaningVi": "tuổi tác",
+     "example": {
+      "id": "n3e009",
+      "ja": "{年齢|ねんれい}は{関係|かんけい}ない。",
+      "vi": "Tuổi tác không quan trọng."
+     }
+    },
+    {
+     "id": "n3v010",
+     "word": "{夫婦|ふうふ}",
+     "hanViet": "Phu Phụ",
+     "kana": "ふうふ",
+     "meaningVi": "vợ chồng",
+     "example": {
+      "id": "n3e010",
+      "ja": "{隣|となり}の{夫婦|ふうふ}はとても{仲|なか}がいい。",
+      "vi": "Cặp vợ chồng nhà bên rất hòa thuận."
+     }
+    },
+    {
+     "id": "n3v011",
+     "word": "{親戚|しんせき}",
+     "hanViet": "Thân Thích",
+     "kana": "しんせき",
+     "meaningVi": "họ hàng",
+     "example": {
+      "id": "n3e011",
+      "ja": "お{正月|しょうがつ}に{親戚|しんせき}が{集|あつ}まる。",
+      "vi": "Dịp Tết họ hàng tụ họp."
+     }
+    },
+    {
+     "id": "n3v012",
+     "word": "{先輩|せんぱい}",
+     "hanViet": "Tiên Bối",
+     "kana": "せんぱい",
+     "meaningVi": "đàn anh, tiền bối",
+     "example": {
+      "id": "n3e012",
+      "ja": "{先輩|せんぱい}に{仕事|しごと}を{教|おし}えてもらった。",
+      "vi": "Tôi được đàn anh chỉ việc."
+     }
+    },
+    {
+     "id": "n3v013",
+     "word": "{後輩|こうはい}",
+     "hanViet": "Hậu Bối",
+     "kana": "こうはい",
+     "meaningVi": "đàn em, hậu bối",
+     "example": {
+      "id": "n3e013",
+      "ja": "{後輩|こうはい}の{面倒|めんどう}を{見|み}る。",
+      "vi": "Tôi chăm lo cho đàn em."
+     }
+    },
+    {
+     "id": "n3v014",
+     "word": "{知|し}り{合|あ}い",
+     "hanViet": "Tri Hợp",
+     "kana": "しりあい",
+     "meaningVi": "người quen",
+     "example": {
+      "id": "n3e014",
+      "ja": "{知|し}り{合|あ}いに{仕事|しごと}を{紹介|しょうかい}してもらった。",
+      "vi": "Tôi được người quen giới thiệu việc."
+     }
+    },
+    {
+     "id": "n3v015",
+     "word": "{他人|たにん}",
+     "hanViet": "Tha Nhân",
+     "kana": "たにん",
+     "meaningVi": "người khác, người dưng",
+     "example": {
+      "id": "n3e015",
+      "ja": "{他人|たにん}に{迷惑|めいわく}をかけないで。",
+      "vi": "Đừng làm phiền người khác."
+     }
+    },
+    {
+     "id": "n3v016",
+     "word": "{自身|じしん}",
+     "hanViet": "Tự Thân",
+     "kana": "じしん",
+     "meaningVi": "bản thân, tự mình",
+     "example": {
+      "id": "n3e016",
+      "ja": "{自分自身|じぶんじしん}で{決|き}めなさい。",
+      "vi": "Hãy tự mình quyết định."
+     }
+    },
+    {
+     "id": "n3v017",
+     "word": "{気|き}が{強|つよ}い",
+     "hanViet": "Khí Cường",
+     "kana": "きがつよい",
+     "meaningVi": "cứng cỏi, mạnh mẽ",
+     "example": {
+      "id": "n3e017",
+      "ja": "{妹|いもうと}は{気|き}が{強|つよ}い。",
+      "vi": "Em gái tôi rất cứng cỏi."
+     }
+    },
+    {
+     "id": "n3v018",
+     "word": "{優|やさ}しい",
+     "hanViet": "Ưu",
+     "kana": "やさしい",
+     "meaningVi": "hiền, tốt bụng",
+     "example": {
+      "id": "n3e018",
+      "ja": "{祖母|そぼ}はいつも{優|やさ}しい。",
+      "vi": "Bà tôi lúc nào cũng hiền."
+     }
+    },
+    {
+     "id": "n3v019",
+     "word": "{賢|かしこ}い",
+     "hanViet": "Hiền",
+     "kana": "かしこい",
+     "meaningVi": "thông minh, khôn",
+     "example": {
+      "id": "n3e019",
+      "ja": "この{犬|いぬ}はとても{賢|かしこ}い。",
+      "vi": "Con chó này rất khôn."
+     }
+    },
+    {
+     "id": "n3v020",
+     "word": "わがまま",
+     "hanViet": "",
+     "kana": "わがまま",
+     "meaningVi": "ích kỷ, bướng",
+     "example": {
+      "id": "n3e020",
+      "ja": "わがままを{言|い}わないで。",
+      "vi": "Đừng nói những điều bướng bỉnh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t02",
+   "titleVi": "Cảm xúc, tâm trạng",
+   "words": [
+    {
+     "id": "n3v021",
+     "word": "{感動|かんどう}",
+     "hanViet": "Cảm Động",
+     "kana": "かんどう",
+     "meaningVi": "cảm động",
+     "example": {
+      "id": "n3e021",
+      "ja": "その{映画|えいが}に{感動|かんどう}した。",
+      "vi": "Tôi cảm động vì bộ phim đó."
+     }
+    },
+    {
+     "id": "n3v022",
+     "word": "{感謝|かんしゃ}",
+     "hanViet": "Cảm Tạ",
+     "kana": "かんしゃ",
+     "meaningVi": "cảm ơn, biết ơn",
+     "example": {
+      "id": "n3e022",
+      "ja": "{皆様|みなさま}に{感謝|かんしゃ}しています。",
+      "vi": "Tôi biết ơn mọi người."
+     }
+    },
+    {
+     "id": "n3v023",
+     "word": "{緊張|きんちょう}",
+     "hanViet": "Khẩn Trương",
+     "kana": "きんちょう",
+     "meaningVi": "căng thẳng, hồi hộp",
+     "example": {
+      "id": "n3e023",
+      "ja": "{面接|めんせつ}で{緊張|きんちょう}した。",
+      "vi": "Tôi hồi hộp khi phỏng vấn."
+     }
+    },
+    {
+     "id": "n3v024",
+     "word": "{安心|あんしん}",
+     "hanViet": "An Tâm",
+     "kana": "あんしん",
+     "meaningVi": "yên tâm",
+     "example": {
+      "id": "n3e024",
+      "ja": "{無事|ぶじ}だと{聞|き}いて{安心|あんしん}した。",
+      "vi": "Nghe nói bình an, tôi yên tâm."
+     }
+    },
+    {
+     "id": "n3v025",
+     "word": "{不安|ふあん}",
+     "hanViet": "Bất An",
+     "kana": "ふあん",
+     "meaningVi": "bất an, lo lắng",
+     "example": {
+      "id": "n3e025",
+      "ja": "{将来|しょうらい}が{不安|ふあん}だ。",
+      "vi": "Tôi lo lắng cho tương lai."
+     }
+    },
+    {
+     "id": "n3v026",
+     "word": "{後悔|こうかい}",
+     "hanViet": "Hậu Hối",
+     "kana": "こうかい",
+     "meaningVi": "hối hận",
+     "example": {
+      "id": "n3e026",
+      "ja": "{言|い}ったことを{後悔|こうかい}している。",
+      "vi": "Tôi hối hận vì điều đã nói."
+     }
+    },
+    {
+     "id": "n3v027",
+     "word": "{満足|まんぞく}",
+     "hanViet": "Mãn Túc",
+     "kana": "まんぞく",
+     "meaningVi": "hài lòng",
+     "example": {
+      "id": "n3e027",
+      "ja": "{結果|けっか}に{満足|まんぞく}している。",
+      "vi": "Tôi hài lòng với kết quả."
+     }
+    },
+    {
+     "id": "n3v028",
+     "word": "{感情|かんじょう}",
+     "hanViet": "Cảm Tình",
+     "kana": "かんじょう",
+     "meaningVi": "cảm xúc",
+     "example": {
+      "id": "n3e028",
+      "ja": "{感情|かんじょう}を{顔|かお}に{出|だ}さない。",
+      "vi": "Không để lộ cảm xúc ra mặt."
+     }
+    },
+    {
+     "id": "n3v029",
+     "word": "{興味|きょうみ}",
+     "hanViet": "Hứng Vị",
+     "kana": "きょうみ",
+     "meaningVi": "hứng thú, quan tâm",
+     "example": {
+      "id": "n3e029",
+      "ja": "{日本|にほん}の{文化|ぶんか}に{興味|きょうみ}がある。",
+      "vi": "Tôi quan tâm đến văn hóa Nhật."
+     }
+    },
+    {
+     "id": "n3v030",
+     "word": "{楽|たの}しみ",
+     "hanViet": "Lạc",
+     "kana": "たのしみ",
+     "meaningVi": "niềm vui, mong chờ",
+     "example": {
+      "id": "n3e030",
+      "ja": "{旅行|りょこう}を{楽|たの}しみにしている。",
+      "vi": "Tôi đang mong chờ chuyến du lịch."
+     }
+    },
+    {
+     "id": "n3v031",
+     "word": "{悩|なや}む",
+     "hanViet": "Não",
+     "kana": "なやむ",
+     "meaningVi": "phiền não, băn khoăn",
+     "example": {
+      "id": "n3e031",
+      "ja": "{進路|しんろ}について{悩|なや}んでいる。",
+      "vi": "Tôi đang băn khoăn về con đường tương lai."
+     }
+    },
+    {
+     "id": "n3v032",
+     "word": "{驚|おどろ}く",
+     "hanViet": "Kinh",
+     "kana": "おどろく",
+     "meaningVi": "ngạc nhiên",
+     "example": {
+      "id": "n3e032",
+      "ja": "{値段|ねだん}の{高|たか}さに{驚|おどろ}いた。",
+      "vi": "Tôi ngạc nhiên vì giá đắt."
+     }
+    },
+    {
+     "id": "n3v033",
+     "word": "{慌|あわ}てる",
+     "hanViet": "Hoảng",
+     "kana": "あわてる",
+     "meaningVi": "hoảng hốt, vội vàng",
+     "example": {
+      "id": "n3e033",
+      "ja": "{慌|あわ}てて{家|いえ}を{出|で}た。",
+      "vi": "Tôi vội vàng ra khỏi nhà."
+     }
+    },
+    {
+     "id": "n3v034",
+     "word": "{喜|よろこ}ぶ",
+     "hanViet": "Hỷ",
+     "kana": "よろこぶ",
+     "meaningVi": "vui mừng",
+     "example": {
+      "id": "n3e034",
+      "ja": "{母|はは}はプレゼントを{喜|よろこ}んだ。",
+      "vi": "Mẹ vui mừng vì món quà."
+     }
+    },
+    {
+     "id": "n3v035",
+     "word": "{恥|は}ずかしい",
+     "hanViet": "Sỉ",
+     "kana": "はずかしい",
+     "meaningVi": "xấu hổ, ngại",
+     "example": {
+      "id": "n3e035",
+      "ja": "{人前|ひとまえ}で{話|はな}すのは{恥|は}ずかしい。",
+      "vi": "Nói trước đám đông thì ngại."
+     }
+    },
+    {
+     "id": "n3v036",
+     "word": "{悔|くや}しい",
+     "hanViet": "Hối",
+     "kana": "くやしい",
+     "meaningVi": "tức, cay cú",
+     "example": {
+      "id": "n3e036",
+      "ja": "{試合|しあい}に{負|ま}けて{悔|くや}しい。",
+      "vi": "Thua trận nên tức quá."
+     }
+    },
+    {
+     "id": "n3v037",
+     "word": "{寂|さび}しい",
+     "hanViet": "Tịch",
+     "kana": "さびしい",
+     "meaningVi": "cô đơn, buồn",
+     "example": {
+      "id": "n3e037",
+      "ja": "{一人|ひとり}で{住|す}むのは{寂|さび}しい。",
+      "vi": "Sống một mình thì cô đơn."
+     }
+    },
+    {
+     "id": "n3v038",
+     "word": "{羨|うらや}ましい",
+     "hanViet": "Tiện",
+     "kana": "うらやましい",
+     "meaningVi": "ghen tị, thèm muốn",
+     "example": {
+      "id": "n3e038",
+      "ja": "{長|なが}い{休|やす}みがあって{羨|うらや}ましい。",
+      "vi": "Có kỳ nghỉ dài, thật đáng ghen tị."
+     }
+    },
+    {
+     "id": "n3v039",
+     "word": "{懐|なつ}かしい",
+     "hanViet": "Hoài",
+     "kana": "なつかしい",
+     "meaningVi": "nhớ nhung, hoài niệm",
+     "example": {
+      "id": "n3e039",
+      "ja": "この{歌|うた}は{懐|なつ}かしい。",
+      "vi": "Bài hát này gợi nhớ ngày xưa."
+     }
+    },
+    {
+     "id": "n3v040",
+     "word": "{怖|こわ}い",
+     "hanViet": "Bố",
+     "kana": "こわい",
+     "meaningVi": "sợ, đáng sợ",
+     "example": {
+      "id": "n3e040",
+      "ja": "{地震|じしん}が{怖|こわ}い。",
+      "vi": "Tôi sợ động đất."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t03",
+   "titleVi": "Công việc, công ty",
+   "words": [
+    {
+     "id": "n3v041",
+     "word": "{就職|しゅうしょく}",
+     "hanViet": "Tựu Chức",
+     "kana": "しゅうしょく",
+     "meaningVi": "tìm được việc, vào làm",
+     "example": {
+      "id": "n3e041",
+      "ja": "{大学|だいがく}を{出|で}て{銀行|ぎんこう}に{就職|しゅうしょく}した。",
+      "vi": "Tốt nghiệp xong tôi vào làm ở ngân hàng."
+     }
+    },
+    {
+     "id": "n3v042",
+     "word": "{退職|たいしょく}",
+     "hanViet": "Thoái Chức",
+     "kana": "たいしょく",
+     "meaningVi": "nghỉ việc, về hưu",
+     "example": {
+      "id": "n3e042",
+      "ja": "{父|ちち}は{来年|らいねん}{退職|たいしょく}する。",
+      "vi": "Bố tôi năm sau nghỉ hưu."
+     }
+    },
+    {
+     "id": "n3v043",
+     "word": "{給料|きゅうりょう}",
+     "hanViet": "Cấp Liệu",
+     "kana": "きゅうりょう",
+     "meaningVi": "lương",
+     "example": {
+      "id": "n3e043",
+      "ja": "{給料|きゅうりょう}が{上|あ}がった。",
+      "vi": "Lương đã tăng."
+     }
+    },
+    {
+     "id": "n3v044",
+     "word": "{残業|ざんぎょう}",
+     "hanViet": "Tàn Nghiệp",
+     "kana": "ざんぎょう",
+     "meaningVi": "làm thêm giờ",
+     "example": {
+      "id": "n3e044",
+      "ja": "{今日|きょう}も{残業|ざんぎょう}だ。",
+      "vi": "Hôm nay lại làm thêm giờ."
+     }
+    },
+    {
+     "id": "n3v045",
+     "word": "{出張|しゅっちょう}",
+     "hanViet": "Xuất Trương",
+     "kana": "しゅっちょう",
+     "meaningVi": "công tác",
+     "example": {
+      "id": "n3e045",
+      "ja": "{来週|らいしゅう}{大阪|おおさか}へ{出張|しゅっちょう}する。",
+      "vi": "Tuần sau tôi đi công tác Osaka."
+     }
+    },
+    {
+     "id": "n3v046",
+     "word": "{会議|かいぎ}",
+     "hanViet": "Hội Nghị",
+     "kana": "かいぎ",
+     "meaningVi": "cuộc họp",
+     "example": {
+      "id": "n3e046",
+      "ja": "{会議|かいぎ}は3{時|じ}からです。",
+      "vi": "Cuộc họp bắt đầu lúc 3 giờ."
+     }
+    },
+    {
+     "id": "n3v047",
+     "word": "{書類|しょるい}",
+     "hanViet": "Thư Loại",
+     "kana": "しょるい",
+     "meaningVi": "giấy tờ, hồ sơ",
+     "example": {
+      "id": "n3e047",
+      "ja": "{書類|しょるい}に{名前|なまえ}を{書|か}く。",
+      "vi": "Ghi tên vào giấy tờ."
+     }
+    },
+    {
+     "id": "n3v048",
+     "word": "{締|し}め{切|き}り",
+     "hanViet": "Đế Thiết",
+     "kana": "しめきり",
+     "meaningVi": "hạn chót",
+     "example": {
+      "id": "n3e048",
+      "ja": "{締|し}め{切|き}りは{金曜日|きんようび}だ。",
+      "vi": "Hạn chót là thứ Sáu."
+     }
+    },
+    {
+     "id": "n3v049",
+     "word": "{担当|たんとう}",
+     "hanViet": "Đảm Đương",
+     "kana": "たんとう",
+     "meaningVi": "phụ trách",
+     "example": {
+      "id": "n3e049",
+      "ja": "この{件|けん}は{私|わたし}が{担当|たんとう}します。",
+      "vi": "Việc này do tôi phụ trách."
+     }
+    },
+    {
+     "id": "n3v050",
+     "word": "{上司|じょうし}",
+     "hanViet": "Thượng Ti",
+     "kana": "じょうし",
+     "meaningVi": "cấp trên",
+     "example": {
+      "id": "n3e050",
+      "ja": "{上司|じょうし}に{報告|ほうこく}する。",
+      "vi": "Báo cáo với cấp trên."
+     }
+    },
+    {
+     "id": "n3v051",
+     "word": "{部下|ぶか}",
+     "hanViet": "Bộ Hạ",
+     "kana": "ぶか",
+     "meaningVi": "cấp dưới",
+     "example": {
+      "id": "n3e051",
+      "ja": "{部下|ぶか}を{育|そだ}てるのは{難|むずか}しい。",
+      "vi": "Đào tạo cấp dưới thật khó."
+     }
+    },
+    {
+     "id": "n3v052",
+     "word": "{同僚|どうりょう}",
+     "hanViet": "Đồng Liêu",
+     "kana": "どうりょう",
+     "meaningVi": "đồng nghiệp",
+     "example": {
+      "id": "n3e052",
+      "ja": "{同僚|どうりょう}と{昼|ひる}ご{飯|はん}を{食|た}べる。",
+      "vi": "Ăn trưa với đồng nghiệp."
+     }
+    },
+    {
+     "id": "n3v053",
+     "word": "{報告|ほうこく}",
+     "hanViet": "Báo Cáo",
+     "kana": "ほうこく",
+     "meaningVi": "báo cáo",
+     "example": {
+      "id": "n3e053",
+      "ja": "{結果|けっか}を{報告|ほうこく}してください。",
+      "vi": "Hãy báo cáo kết quả."
+     }
+    },
+    {
+     "id": "n3v054",
+     "word": "{連絡|れんらく}",
+     "hanViet": "Liên Lạc",
+     "kana": "れんらく",
+     "meaningVi": "liên lạc",
+     "example": {
+      "id": "n3e054",
+      "ja": "{着|つ}いたら{連絡|れんらく}します。",
+      "vi": "Đến nơi tôi sẽ liên lạc."
+     }
+    },
+    {
+     "id": "n3v055",
+     "word": "{相談|そうだん}",
+     "hanViet": "Tương Đàm",
+     "kana": "そうだん",
+     "meaningVi": "trao đổi, bàn bạc",
+     "example": {
+      "id": "n3e055",
+      "ja": "{先生|せんせい}に{相談|そうだん}した。",
+      "vi": "Tôi đã trao đổi với thầy."
+     }
+    },
+    {
+     "id": "n3v056",
+     "word": "{予定|よてい}",
+     "hanViet": "Dự Định",
+     "kana": "よてい",
+     "meaningVi": "dự định, lịch",
+     "example": {
+      "id": "n3e056",
+      "ja": "{明日|あした}の{予定|よてい}は？",
+      "vi": "Lịch ngày mai thế nào?"
+     }
+    },
+    {
+     "id": "n3v057",
+     "word": "{計画|けいかく}",
+     "hanViet": "Kế Họa",
+     "kana": "けいかく",
+     "meaningVi": "kế hoạch",
+     "example": {
+      "id": "n3e057",
+      "ja": "{旅行|りょこう}の{計画|けいかく}を{立|た}てる。",
+      "vi": "Lập kế hoạch du lịch."
+     }
+    },
+    {
+     "id": "n3v058",
+     "word": "{経験|けいけん}",
+     "hanViet": "Kinh Nghiệm",
+     "kana": "けいけん",
+     "meaningVi": "kinh nghiệm",
+     "example": {
+      "id": "n3e058",
+      "ja": "{営業|えいぎょう}の{経験|けいけん}があります。",
+      "vi": "Tôi có kinh nghiệm kinh doanh."
+     }
+    },
+    {
+     "id": "n3v059",
+     "word": "{面接|めんせつ}",
+     "hanViet": "Diện Tiếp",
+     "kana": "めんせつ",
+     "meaningVi": "phỏng vấn",
+     "example": {
+      "id": "n3e059",
+      "ja": "{明日|あした}、{会社|かいしゃ}の{面接|めんせつ}がある。",
+      "vi": "Mai tôi có buổi phỏng vấn ở công ty."
+     }
+    },
+    {
+     "id": "n3v060",
+     "word": "{応募|おうぼ}",
+     "hanViet": "Ứng Mộ",
+     "kana": "おうぼ",
+     "meaningVi": "ứng tuyển, đăng ký",
+     "example": {
+      "id": "n3e060",
+      "ja": "{求人|きゅうじん}に{応募|おうぼ}した。",
+      "vi": "Tôi đã ứng tuyển vào tin tuyển dụng."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t04",
+   "titleVi": "Học tập, trường học",
+   "words": [
+    {
+     "id": "n3v061",
+     "word": "{授業|じゅぎょう}",
+     "hanViet": "Thụ Nghiệp",
+     "kana": "じゅぎょう",
+     "meaningVi": "giờ học, tiết học",
+     "example": {
+      "id": "n3e061",
+      "ja": "{授業|じゅぎょう}に{遅|おく}れた。",
+      "vi": "Tôi đã trễ giờ học."
+     }
+    },
+    {
+     "id": "n3v062",
+     "word": "{講義|こうぎ}",
+     "hanViet": "Giảng Nghĩa",
+     "kana": "こうぎ",
+     "meaningVi": "bài giảng (đại học)",
+     "example": {
+      "id": "n3e062",
+      "ja": "{講義|こうぎ}のノートを{見|み}せて。",
+      "vi": "Cho mình xem vở bài giảng."
+     }
+    },
+    {
+     "id": "n3v063",
+     "word": "{成績|せいせき}",
+     "hanViet": "Thành Tích",
+     "kana": "せいせき",
+     "meaningVi": "thành tích, điểm số",
+     "example": {
+      "id": "n3e063",
+      "ja": "{成績|せいせき}が{上|あ}がった。",
+      "vi": "Điểm số đã tăng."
+     }
+    },
+    {
+     "id": "n3v064",
+     "word": "{単位|たんい}",
+     "hanViet": "Đơn Vị",
+     "kana": "たんい",
+     "meaningVi": "tín chỉ; đơn vị",
+     "example": {
+      "id": "n3e064",
+      "ja": "{単位|たんい}が{足|た}りない。",
+      "vi": "Tôi không đủ tín chỉ."
+     }
+    },
+    {
+     "id": "n3v065",
+     "word": "{試験|しけん}",
+     "hanViet": "Thí Nghiệm",
+     "kana": "しけん",
+     "meaningVi": "kỳ thi",
+     "example": {
+      "id": "n3e065",
+      "ja": "{試験|しけん}の{範囲|はんい}を{確認|かくにん}する。",
+      "vi": "Kiểm tra phạm vi thi."
+     }
+    },
+    {
+     "id": "n3v066",
+     "word": "{合格|ごうかく}",
+     "hanViet": "Hợp Cách",
+     "kana": "ごうかく",
+     "meaningVi": "đỗ, đạt",
+     "example": {
+      "id": "n3e066",
+      "ja": "N3に{合格|ごうかく}した。",
+      "vi": "Tôi đã đỗ N3."
+     }
+    },
+    {
+     "id": "n3v067",
+     "word": "{復習|ふくしゅう}",
+     "hanViet": "Phục Tập",
+     "kana": "ふくしゅう",
+     "meaningVi": "ôn tập",
+     "example": {
+      "id": "n3e067",
+      "ja": "{毎晩|まいばん}{復習|ふくしゅう}する。",
+      "vi": "Tối nào tôi cũng ôn bài."
+     }
+    },
+    {
+     "id": "n3v068",
+     "word": "{予習|よしゅう}",
+     "hanViet": "Dự Tập",
+     "kana": "よしゅう",
+     "meaningVi": "chuẩn bị bài trước",
+     "example": {
+      "id": "n3e068",
+      "ja": "{予習|よしゅう}してから{授業|じゅぎょう}に{出|で}る。",
+      "vi": "Chuẩn bị bài trước rồi mới lên lớp."
+     }
+    },
+    {
+     "id": "n3v069",
+     "word": "{宿題|しゅくだい}",
+     "hanViet": "Túc Đề",
+     "kana": "しゅくだい",
+     "meaningVi": "bài tập về nhà",
+     "example": {
+      "id": "n3e069",
+      "ja": "{宿題|しゅくだい}を{忘|わす}れた。",
+      "vi": "Tôi quên bài tập."
+     }
+    },
+    {
+     "id": "n3v070",
+     "word": "{課題|かだい}",
+     "hanViet": "Khóa Đề",
+     "kana": "かだい",
+     "meaningVi": "bài tập, nhiệm vụ, vấn đề",
+     "example": {
+      "id": "n3e070",
+      "ja": "{課題|かだい}を{提出|ていしゅつ}する。",
+      "vi": "Nộp bài tập."
+     }
+    },
+    {
+     "id": "n3v071",
+     "word": "{提出|ていしゅつ}",
+     "hanViet": "Đề Xuất",
+     "kana": "ていしゅつ",
+     "meaningVi": "nộp",
+     "example": {
+      "id": "n3e071",
+      "ja": "レポートを{提出|ていしゅつ}した。",
+      "vi": "Tôi đã nộp báo cáo."
+     }
+    },
+    {
+     "id": "n3v072",
+     "word": "{発表|はっぴょう}",
+     "hanViet": "Phát Biểu",
+     "kana": "はっぴょう",
+     "meaningVi": "phát biểu, công bố",
+     "example": {
+      "id": "n3e072",
+      "ja": "{明日|あした}、{授業|じゅぎょう}で{発表|はっぴょう}する。",
+      "vi": "Mai tôi thuyết trình trên lớp."
+     }
+    },
+    {
+     "id": "n3v073",
+     "word": "{質問|しつもん}",
+     "hanViet": "Chất Vấn",
+     "kana": "しつもん",
+     "meaningVi": "câu hỏi",
+     "example": {
+      "id": "n3e073",
+      "ja": "{質問|しつもん}がありますか。",
+      "vi": "Có câu hỏi không?"
+     }
+    },
+    {
+     "id": "n3v074",
+     "word": "{説明|せつめい}",
+     "hanViet": "Thuyết Minh",
+     "kana": "せつめい",
+     "meaningVi": "giải thích",
+     "example": {
+      "id": "n3e074",
+      "ja": "もう{一度|いちど}{説明|せつめい}してください。",
+      "vi": "Xin giải thích lại một lần nữa."
+     }
+    },
+    {
+     "id": "n3v075",
+     "word": "{理解|りかい}",
+     "hanViet": "Lý Giải",
+     "kana": "りかい",
+     "meaningVi": "hiểu, lý giải",
+     "example": {
+      "id": "n3e075",
+      "ja": "{内容|ないよう}を{理解|りかい}した。",
+      "vi": "Tôi đã hiểu nội dung."
+     }
+    },
+    {
+     "id": "n3v076",
+     "word": "{暗記|あんき}",
+     "hanViet": "Ám Ký",
+     "kana": "あんき",
+     "meaningVi": "học thuộc",
+     "example": {
+      "id": "n3e076",
+      "ja": "{単語|たんご}を{暗記|あんき}する。",
+      "vi": "Học thuộc từ vựng."
+     }
+    },
+    {
+     "id": "n3v077",
+     "word": "{専門|せんもん}",
+     "hanViet": "Chuyên Môn",
+     "kana": "せんもん",
+     "meaningVi": "chuyên môn, chuyên ngành",
+     "example": {
+      "id": "n3e077",
+      "ja": "{専門|せんもん}は{経済|けいざい}です。",
+      "vi": "Chuyên ngành của tôi là kinh tế."
+     }
+    },
+    {
+     "id": "n3v078",
+     "word": "{入学|にゅうがく}",
+     "hanViet": "Nhập Học",
+     "kana": "にゅうがく",
+     "meaningVi": "nhập học",
+     "example": {
+      "id": "n3e078",
+      "ja": "4{月|がつ}に{入学|にゅうがく}する。",
+      "vi": "Tháng 4 tôi nhập học."
+     }
+    },
+    {
+     "id": "n3v079",
+     "word": "{卒業|そつぎょう}",
+     "hanViet": "Tốt Nghiệp",
+     "kana": "そつぎょう",
+     "meaningVi": "tốt nghiệp",
+     "example": {
+      "id": "n3e079",
+      "ja": "{来年|らいねん}{卒業|そつぎょう}する{予定|よてい}です。",
+      "vi": "Tôi dự định tốt nghiệp năm sau."
+     }
+    },
+    {
+     "id": "n3v080",
+     "word": "{奨学金|しょうがくきん}",
+     "hanViet": "Tưởng Học Kim",
+     "kana": "しょうがくきん",
+     "meaningVi": "học bổng",
+     "example": {
+      "id": "n3e080",
+      "ja": "{奨学金|しょうがくきん}をもらっている。",
+      "vi": "Tôi đang nhận học bổng."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t05",
+   "titleVi": "Nhà cửa, sinh hoạt",
+   "words": [
+    {
+     "id": "n3v081",
+     "word": "{家賃|やちん}",
+     "hanViet": "Gia Nhẫm",
+     "kana": "やちん",
+     "meaningVi": "tiền thuê nhà",
+     "example": {
+      "id": "n3e081",
+      "ja": "{家賃|やちん}は{月|つき}6{万円|まんえん}だ。",
+      "vi": "Tiền nhà 60.000 yên một tháng."
+     }
+    },
+    {
+     "id": "n3v082",
+     "word": "{引|ひ}っ{越|こ}し",
+     "hanViet": "Dẫn Việt",
+     "kana": "ひっこし",
+     "meaningVi": "chuyển nhà",
+     "example": {
+      "id": "n3e082",
+      "ja": "{来月|らいげつ}{引|ひ}っ{越|こ}しする。",
+      "vi": "Tháng sau tôi chuyển nhà."
+     }
+    },
+    {
+     "id": "n3v083",
+     "word": "{家具|かぐ}",
+     "hanViet": "Gia Cụ",
+     "kana": "かぐ",
+     "meaningVi": "đồ nội thất",
+     "example": {
+      "id": "n3e083",
+      "ja": "{新|あたら}しい{家具|かぐ}を{買|か}った。",
+      "vi": "Tôi đã mua đồ nội thất mới."
+     }
+    },
+    {
+     "id": "n3v084",
+     "word": "{家電|かでん}",
+     "hanViet": "Gia Điện",
+     "kana": "かでん",
+     "meaningVi": "đồ điện gia dụng",
+     "example": {
+      "id": "n3e084",
+      "ja": "{家電|かでん}は{駅前|えきまえ}の{店|みせ}が{安|やす}い。",
+      "vi": "Đồ điện gia dụng ở cửa hàng trước ga rẻ."
+     }
+    },
+    {
+     "id": "n3v085",
+     "word": "{家事|かじ}",
+     "hanViet": "Gia Sự",
+     "kana": "かじ",
+     "meaningVi": "việc nhà",
+     "example": {
+      "id": "n3e085",
+      "ja": "{夫|おっと}と{家事|かじ}を{分|わ}けている。",
+      "vi": "Tôi chia việc nhà với chồng."
+     }
+    },
+    {
+     "id": "n3v086",
+     "word": "{片付|かたづ}ける",
+     "hanViet": "Phiến Phó",
+     "kana": "かたづける",
+     "meaningVi": "dọn dẹp",
+     "example": {
+      "id": "n3e086",
+      "ja": "{机|つくえ}の{上|うえ}を{片付|かたづ}けた。",
+      "vi": "Tôi đã dọn mặt bàn."
+     }
+    },
+    {
+     "id": "n3v087",
+     "word": "ゴミ",
+     "hanViet": "",
+     "kana": "ごみ",
+     "meaningVi": "rác",
+     "example": {
+      "id": "n3e087",
+      "ja": "ゴミは{火曜日|かようび}に{出|だ}す。",
+      "vi": "Rác vứt vào thứ Ba."
+     }
+    },
+    {
+     "id": "n3v088",
+     "word": "{燃|も}えるゴミ",
+     "hanViet": "Nhiên",
+     "kana": "もえるごみ",
+     "meaningVi": "rác cháy được",
+     "example": {
+      "id": "n3e088",
+      "ja": "{燃|も}えるゴミは{月曜日|げつようび}です。",
+      "vi": "Rác cháy được vứt thứ Hai."
+     }
+    },
+    {
+     "id": "n3v089",
+     "word": "{洗濯物|せんたくもの}",
+     "hanViet": "Tẩy Trạc Vật",
+     "kana": "せんたくもの",
+     "meaningVi": "đồ giặt",
+     "example": {
+      "id": "n3e089",
+      "ja": "{洗濯物|せんたくもの}を{干|ほ}す。",
+      "vi": "Phơi đồ giặt."
+     }
+    },
+    {
+     "id": "n3v090",
+     "word": "{干|ほ}す",
+     "hanViet": "Can",
+     "kana": "ほす",
+     "meaningVi": "phơi",
+     "example": {
+      "id": "n3e090",
+      "ja": "{布団|ふとん}を{干|ほ}した。",
+      "vi": "Tôi đã phơi chăn đệm."
+     }
+    },
+    {
+     "id": "n3v091",
+     "word": "{畳|たた}む",
+     "hanViet": "Điệp",
+     "kana": "たたむ",
+     "meaningVi": "gấp",
+     "example": {
+      "id": "n3e091",
+      "ja": "{服|ふく}をきれいに{畳|たた}む。",
+      "vi": "Gấp quần áo gọn gàng."
+     }
+    },
+    {
+     "id": "n3v092",
+     "word": "{散|ち}らかる",
+     "hanViet": "Tán",
+     "kana": "ちらかる",
+     "meaningVi": "bừa bộn",
+     "example": {
+      "id": "n3e092",
+      "ja": "{部屋|へや}が{散|ち}らかっている。",
+      "vi": "Căn phòng đang bừa bộn."
+     }
+    },
+    {
+     "id": "n3v093",
+     "word": "{汚|よご}れる",
+     "hanViet": "Ô",
+     "kana": "よごれる",
+     "meaningVi": "bị bẩn",
+     "example": {
+      "id": "n3e093",
+      "ja": "シャツが{汚|よご}れた。",
+      "vi": "Áo sơ mi bị bẩn."
+     }
+    },
+    {
+     "id": "n3v094",
+     "word": "{節約|せつやく}",
+     "hanViet": "Tiết Ước",
+     "kana": "せつやく",
+     "meaningVi": "tiết kiệm",
+     "example": {
+      "id": "n3e094",
+      "ja": "{電気|でんき}を{節約|せつやく}する。",
+      "vi": "Tiết kiệm điện."
+     }
+    },
+    {
+     "id": "n3v095",
+     "word": "{生活|せいかつ}",
+     "hanViet": "Sinh Hoạt",
+     "kana": "せいかつ",
+     "meaningVi": "cuộc sống, sinh hoạt",
+     "example": {
+      "id": "n3e095",
+      "ja": "{日本|にほん}の{生活|せいかつ}に{慣|な}れた。",
+      "vi": "Tôi đã quen cuộc sống ở Nhật."
+     }
+    },
+    {
+     "id": "n3v096",
+     "word": "{慣|な}れる",
+     "hanViet": "Quán",
+     "kana": "なれる",
+     "meaningVi": "quen",
+     "example": {
+      "id": "n3e096",
+      "ja": "{新|あたら}しい{仕事|しごと}に{慣|な}れてきた。",
+      "vi": "Tôi dần quen công việc mới."
+     }
+    },
+    {
+     "id": "n3v097",
+     "word": "{近所|きんじょ}",
+     "hanViet": "Cận Sở",
+     "kana": "きんじょ",
+     "meaningVi": "hàng xóm, gần nhà",
+     "example": {
+      "id": "n3e097",
+      "ja": "{近所|きんじょ}にコンビニがある。",
+      "vi": "Gần nhà có cửa hàng tiện lợi."
+     }
+    },
+    {
+     "id": "n3v098",
+     "word": "{留守|るす}",
+     "hanViet": "Lưu Thủ",
+     "kana": "るす",
+     "meaningVi": "vắng nhà",
+     "example": {
+      "id": "n3e098",
+      "ja": "{昨日|きのう}{来|き}たけど、{留守|るす}だった。",
+      "vi": "Hôm qua tôi đến nhưng không có ai ở nhà."
+     }
+    },
+    {
+     "id": "n3v099",
+     "word": "{日当|ひあ}たり",
+     "hanViet": "Nhật Đương",
+     "kana": "ひあたり",
+     "meaningVi": "đón nắng",
+     "example": {
+      "id": "n3e099",
+      "ja": "この{部屋|へや}は{日当|ひあ}たりがいい。",
+      "vi": "Phòng này đón nắng tốt."
+     }
+    },
+    {
+     "id": "n3v100",
+     "word": "{修理|しゅうり}",
+     "hanViet": "Tu Lý",
+     "kana": "しゅうり",
+     "meaningVi": "sửa chữa",
+     "example": {
+      "id": "n3e100",
+      "ja": "{冷蔵庫|れいぞうこ}を{修理|しゅうり}してもらった。",
+      "vi": "Tôi đã nhờ sửa tủ lạnh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t06",
+   "titleVi": "Sức khỏe, cơ thể",
+   "words": [
+    {
+     "id": "n3v101",
+     "word": "{健康|けんこう}",
+     "hanViet": "Kiện Khang",
+     "kana": "けんこう",
+     "meaningVi": "sức khỏe",
+     "example": {
+      "id": "n3e101",
+      "ja": "{健康|けんこう}のために{運動|うんどう}する。",
+      "vi": "Tập thể dục vì sức khỏe."
+     }
+    },
+    {
+     "id": "n3v102",
+     "word": "{体調|たいちょう}",
+     "hanViet": "Thể Điều",
+     "kana": "たいちょう",
+     "meaningVi": "thể trạng",
+     "example": {
+      "id": "n3e102",
+      "ja": "{今日|きょう}は{体調|たいちょう}が{悪|わる}い。",
+      "vi": "Hôm nay tôi không được khỏe."
+     }
+    },
+    {
+     "id": "n3v103",
+     "word": "{症状|しょうじょう}",
+     "hanViet": "Chứng Trạng",
+     "kana": "しょうじょう",
+     "meaningVi": "triệu chứng",
+     "example": {
+      "id": "n3e103",
+      "ja": "どんな{症状|しょうじょう}がありますか。",
+      "vi": "Bạn có triệu chứng gì?"
+     }
+    },
+    {
+     "id": "n3v104",
+     "word": "{怪我|けが}",
+     "hanViet": "Quái Ngã",
+     "kana": "けが",
+     "meaningVi": "vết thương, bị thương",
+     "example": {
+      "id": "n3e104",
+      "ja": "{転|ころ}んで{怪我|けが}をした。",
+      "vi": "Tôi ngã và bị thương."
+     }
+    },
+    {
+     "id": "n3v105",
+     "word": "{咳|せき}",
+     "hanViet": "Khái",
+     "kana": "せき",
+     "meaningVi": "ho",
+     "example": {
+      "id": "n3e105",
+      "ja": "{咳|せき}が{止|と}まらない。",
+      "vi": "Ho mãi không dứt."
+     }
+    },
+    {
+     "id": "n3v106",
+     "word": "{頭痛|ずつう}",
+     "hanViet": "Đầu Thống",
+     "kana": "ずつう",
+     "meaningVi": "đau đầu",
+     "example": {
+      "id": "n3e106",
+      "ja": "{朝|あさ}から{頭痛|ずつう}がする。",
+      "vi": "Từ sáng tôi đã đau đầu."
+     }
+    },
+    {
+     "id": "n3v107",
+     "word": "{吐|は}き{気|け}",
+     "hanViet": "Thổ Khí",
+     "kana": "はきけ",
+     "meaningVi": "buồn nôn",
+     "example": {
+      "id": "n3e107",
+      "ja": "{少|すこ}し{吐|は}き{気|け}がする。",
+      "vi": "Tôi hơi buồn nôn."
+     }
+    },
+    {
+     "id": "n3v108",
+     "word": "{入院|にゅういん}",
+     "hanViet": "Nhập Viện",
+     "kana": "にゅういん",
+     "meaningVi": "nhập viện",
+     "example": {
+      "id": "n3e108",
+      "ja": "{祖父|そふ}が{入院|にゅういん}した。",
+      "vi": "Ông tôi đã nhập viện."
+     }
+    },
+    {
+     "id": "n3v109",
+     "word": "{退院|たいいん}",
+     "hanViet": "Thoái Viện",
+     "kana": "たいいん",
+     "meaningVi": "xuất viện",
+     "example": {
+      "id": "n3e109",
+      "ja": "{来週|らいしゅう}{退院|たいいん}できる。",
+      "vi": "Tuần sau có thể xuất viện."
+     }
+    },
+    {
+     "id": "n3v110",
+     "word": "{手術|しゅじゅつ}",
+     "hanViet": "Thủ Thuật",
+     "kana": "しゅじゅつ",
+     "meaningVi": "phẫu thuật",
+     "example": {
+      "id": "n3e110",
+      "ja": "{手術|しゅじゅつ}は{成功|せいこう}した。",
+      "vi": "Ca phẫu thuật đã thành công."
+     }
+    },
+    {
+     "id": "n3v111",
+     "word": "{診察|しんさつ}",
+     "hanViet": "Chẩn Sát",
+     "kana": "しんさつ",
+     "meaningVi": "khám bệnh",
+     "example": {
+      "id": "n3e111",
+      "ja": "{診察|しんさつ}を{受|う}ける。",
+      "vi": "Đi khám bệnh."
+     }
+    },
+    {
+     "id": "n3v112",
+     "word": "{治|なお}る",
+     "hanViet": "Trị",
+     "kana": "なおる",
+     "meaningVi": "khỏi (bệnh)",
+     "example": {
+      "id": "n3e112",
+      "ja": "{風邪|かぜ}が{治|なお}った。",
+      "vi": "Tôi đã khỏi cảm."
+     }
+    },
+    {
+     "id": "n3v113",
+     "word": "{倒|たお}れる",
+     "hanViet": "Đảo",
+     "kana": "たおれる",
+     "meaningVi": "ngã, gục",
+     "example": {
+      "id": "n3e113",
+      "ja": "{暑|あつ}さで{倒|たお}れた{人|ひと}がいる。",
+      "vi": "Có người gục vì nóng."
+     }
+    },
+    {
+     "id": "n3v114",
+     "word": "{太|ふと}る",
+     "hanViet": "Thái",
+     "kana": "ふとる",
+     "meaningVi": "béo lên",
+     "example": {
+      "id": "n3e114",
+      "ja": "{最近|さいきん}{少|すこ}し{太|ふと}った。",
+      "vi": "Gần đây tôi hơi béo lên."
+     }
+    },
+    {
+     "id": "n3v115",
+     "word": "{痩|や}せる",
+     "hanViet": "Sấu",
+     "kana": "やせる",
+     "meaningVi": "gầy đi",
+     "example": {
+      "id": "n3e115",
+      "ja": "{運動|うんどう}して{痩|や}せた。",
+      "vi": "Tôi tập thể dục và gầy đi."
+     }
+    },
+    {
+     "id": "n3v116",
+     "word": "{体重|たいじゅう}",
+     "hanViet": "Thể Trọng",
+     "kana": "たいじゅう",
+     "meaningVi": "cân nặng",
+     "example": {
+      "id": "n3e116",
+      "ja": "{体重|たいじゅう}を{量|はか}る。",
+      "vi": "Cân trọng lượng."
+     }
+    },
+    {
+     "id": "n3v117",
+     "word": "{睡眠|すいみん}",
+     "hanViet": "Thụy Miên",
+     "kana": "すいみん",
+     "meaningVi": "giấc ngủ",
+     "example": {
+      "id": "n3e117",
+      "ja": "{睡眠|すいみん}が{足|た}りない。",
+      "vi": "Tôi thiếu ngủ."
+     }
+    },
+    {
+     "id": "n3v118",
+     "word": "{栄養|えいよう}",
+     "hanViet": "Vinh Dưỡng",
+     "kana": "えいよう",
+     "meaningVi": "dinh dưỡng",
+     "example": {
+      "id": "n3e118",
+      "ja": "{栄養|えいよう}のある{物|もの}を{食|た}べよう。",
+      "vi": "Hãy ăn đồ bổ dưỡng."
+     }
+    },
+    {
+     "id": "n3v119",
+     "word": "{骨|ほね}",
+     "hanViet": "Cốt",
+     "kana": "ほね",
+     "meaningVi": "xương",
+     "example": {
+      "id": "n3e119",
+      "ja": "{足|あし}の{骨|ほね}を{折|お}った。",
+      "vi": "Tôi bị gãy xương chân."
+     }
+    },
+    {
+     "id": "n3v120",
+     "word": "{肩|かた}",
+     "hanViet": "Kiên",
+     "kana": "かた",
+     "meaningVi": "vai",
+     "example": {
+      "id": "n3e120",
+      "ja": "{肩|かた}が{凝|こ}っている。",
+      "vi": "Vai tôi bị mỏi cứng."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t07",
+   "titleVi": "Giao thông, đi lại",
+   "words": [
+    {
+     "id": "n3v121",
+     "word": "{交通|こうつう}",
+     "hanViet": "Giao Thông",
+     "kana": "こうつう",
+     "meaningVi": "giao thông",
+     "example": {
+      "id": "n3e121",
+      "ja": "ここは{交通|こうつう}が{便利|べんり}だ。",
+      "vi": "Ở đây giao thông thuận tiện."
+     }
+    },
+    {
+     "id": "n3v122",
+     "word": "{渋滞|じゅうたい}",
+     "hanViet": "Sáp Trệ",
+     "kana": "じゅうたい",
+     "meaningVi": "tắc đường",
+     "example": {
+      "id": "n3e122",
+      "ja": "{道|みち}が{渋滞|じゅうたい}している。",
+      "vi": "Đường đang tắc."
+     }
+    },
+    {
+     "id": "n3v123",
+     "word": "{乗|の}り{換|か}える",
+     "hanViet": "Thừa Hoán",
+     "kana": "のりかえる",
+     "meaningVi": "đổi tàu, xe",
+     "example": {
+      "id": "n3e123",
+      "ja": "{新宿|しんじゅく}で{電車|でんしゃ}を{乗|の}り{換|か}える。",
+      "vi": "Đổi tàu ở Shinjuku."
+     }
+    },
+    {
+     "id": "n3v124",
+     "word": "{乗|の}り{遅|おく}れる",
+     "hanViet": "Thừa Trì",
+     "kana": "のりおくれる",
+     "meaningVi": "lỡ chuyến",
+     "example": {
+      "id": "n3e124",
+      "ja": "{終電|しゅうでん}に{乗|の}り{遅|おく}れた。",
+      "vi": "Tôi lỡ chuyến tàu cuối."
+     }
+    },
+    {
+     "id": "n3v125",
+     "word": "{運賃|うんちん}",
+     "hanViet": "Vận Nhẫm",
+     "kana": "うんちん",
+     "meaningVi": "tiền vé, cước",
+     "example": {
+      "id": "n3e125",
+      "ja": "バスの{運賃|うんちん}が{上|あ}がった。",
+      "vi": "Giá vé xe buýt đã tăng."
+     }
+    },
+    {
+     "id": "n3v126",
+     "word": "{片道|かたみち}",
+     "hanViet": "Phiến Đạo",
+     "kana": "かたみち",
+     "meaningVi": "một chiều",
+     "example": {
+      "id": "n3e126",
+      "ja": "{片道|かたみち}の{切符|きっぷ}をください。",
+      "vi": "Cho tôi vé một chiều."
+     }
+    },
+    {
+     "id": "n3v127",
+     "word": "{往復|おうふく}",
+     "hanViet": "Vãng Phục",
+     "kana": "おうふく",
+     "meaningVi": "khứ hồi",
+     "example": {
+      "id": "n3e127",
+      "ja": "{往復|おうふく}で2{時間|じかん}かかる。",
+      "vi": "Đi về mất 2 tiếng."
+     }
+    },
+    {
+     "id": "n3v128",
+     "word": "{到着|とうちゃく}",
+     "hanViet": "Đáo Trước",
+     "kana": "とうちゃく",
+     "meaningVi": "đến nơi",
+     "example": {
+      "id": "n3e128",
+      "ja": "{飛行機|ひこうき}が{到着|とうちゃく}した。",
+      "vi": "Máy bay đã đến."
+     }
+    },
+    {
+     "id": "n3v129",
+     "word": "{出発|しゅっぱつ}",
+     "hanViet": "Xuất Phát",
+     "kana": "しゅっぱつ",
+     "meaningVi": "xuất phát",
+     "example": {
+      "id": "n3e129",
+      "ja": "8{時|じ}に{出発|しゅっぱつ}します。",
+      "vi": "Chúng ta xuất phát lúc 8 giờ."
+     }
+    },
+    {
+     "id": "n3v130",
+     "word": "{通勤|つうきん}",
+     "hanViet": "Thông Cần",
+     "kana": "つうきん",
+     "meaningVi": "đi làm (hằng ngày)",
+     "example": {
+      "id": "n3e130",
+      "ja": "{電車|でんしゃ}で{通勤|つうきん}している。",
+      "vi": "Tôi đi làm bằng tàu điện."
+     }
+    },
+    {
+     "id": "n3v131",
+     "word": "{通学|つうがく}",
+     "hanViet": "Thông Học",
+     "kana": "つうがく",
+     "meaningVi": "đi học (hằng ngày)",
+     "example": {
+      "id": "n3e131",
+      "ja": "{自転車|じてんしゃ}で{通学|つうがく}する。",
+      "vi": "Tôi đi học bằng xe đạp."
+     }
+    },
+    {
+     "id": "n3v132",
+     "word": "{免許|めんきょ}",
+     "hanViet": "Miễn Hứa",
+     "kana": "めんきょ",
+     "meaningVi": "giấy phép, bằng lái",
+     "example": {
+      "id": "n3e132",
+      "ja": "{運転免許|うんてんめんきょ}を{取|と}った。",
+      "vi": "Tôi đã lấy bằng lái xe."
+     }
+    },
+    {
+     "id": "n3v133",
+     "word": "{駐車場|ちゅうしゃじょう}",
+     "hanViet": "Trú Xa Trường",
+     "kana": "ちゅうしゃじょう",
+     "meaningVi": "bãi đỗ xe",
+     "example": {
+      "id": "n3e133",
+      "ja": "{駐車場|ちゅうしゃじょう}がいっぱいだ。",
+      "vi": "Bãi đỗ xe đã đầy."
+     }
+    },
+    {
+     "id": "n3v134",
+     "word": "{横断歩道|おうだんほどう}",
+     "hanViet": "Hoành Đoạn Bộ Đạo",
+     "kana": "おうだんほどう",
+     "meaningVi": "vạch qua đường",
+     "example": {
+      "id": "n3e134",
+      "ja": "{横断歩道|おうだんほどう}を{渡|わた}る。",
+      "vi": "Đi qua vạch sang đường."
+     }
+    },
+    {
+     "id": "n3v135",
+     "word": "{交差点|こうさてん}",
+     "hanViet": "Giao Sai Điểm",
+     "kana": "こうさてん",
+     "meaningVi": "ngã tư",
+     "example": {
+      "id": "n3e135",
+      "ja": "{次|つぎ}の{交差点|こうさてん}を{右|みぎ}に{曲|ま}がる。",
+      "vi": "Rẽ phải ở ngã tư tiếp theo."
+     }
+    },
+    {
+     "id": "n3v136",
+     "word": "{事故|じこ}",
+     "hanViet": "Sự Cố",
+     "kana": "じこ",
+     "meaningVi": "tai nạn",
+     "example": {
+      "id": "n3e136",
+      "ja": "{交通事故|こうつうじこ}に{遭|あ}った。",
+      "vi": "Tôi gặp tai nạn giao thông."
+     }
+    },
+    {
+     "id": "n3v137",
+     "word": "{迷|まよ}う",
+     "hanViet": "Mê",
+     "kana": "まよう",
+     "meaningVi": "lạc đường; phân vân",
+     "example": {
+      "id": "n3e137",
+      "ja": "{道|みち}に{迷|まよ}った。",
+      "vi": "Tôi bị lạc đường."
+     }
+    },
+    {
+     "id": "n3v138",
+     "word": "{混|こ}む",
+     "hanViet": "Hỗn",
+     "kana": "こむ",
+     "meaningVi": "đông đúc",
+     "example": {
+      "id": "n3e138",
+      "ja": "{朝|あさ}の{電車|でんしゃ}は{混|こ}む。",
+      "vi": "Tàu buổi sáng đông."
+     }
+    },
+    {
+     "id": "n3v139",
+     "word": "{遅|おく}れる",
+     "hanViet": "Trì",
+     "kana": "おくれる",
+     "meaningVi": "trễ, muộn",
+     "example": {
+      "id": "n3e139",
+      "ja": "バスが10{分|ぷん}{遅|おく}れた。",
+      "vi": "Xe buýt trễ 10 phút."
+     }
+    },
+    {
+     "id": "n3v140",
+     "word": "{観光|かんこう}",
+     "hanViet": "Quan Quang",
+     "kana": "かんこう",
+     "meaningVi": "tham quan, du lịch",
+     "example": {
+      "id": "n3e140",
+      "ja": "{京都|きょうと}を{観光|かんこう}した。",
+      "vi": "Tôi đã tham quan Kyoto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t08",
+   "titleVi": "Mua sắm, tiền bạc",
+   "words": [
+    {
+     "id": "n3v141",
+     "word": "{値段|ねだん}",
+     "hanViet": "Trị Đoạn",
+     "kana": "ねだん",
+     "meaningVi": "giá cả",
+     "example": {
+      "id": "n3e141",
+      "ja": "{値段|ねだん}を{比|くら}べて{買|か}う。",
+      "vi": "So sánh giá rồi mới mua."
+     }
+    },
+    {
+     "id": "n3v142",
+     "word": "{割引|わりびき}",
+     "hanViet": "Cát Dẫn",
+     "kana": "わりびき",
+     "meaningVi": "giảm giá",
+     "example": {
+      "id": "n3e142",
+      "ja": "{学生|がくせい}は2{割引|わりびき}です。",
+      "vi": "Sinh viên được giảm 20%."
+     }
+    },
+    {
+     "id": "n3v143",
+     "word": "{税込|ぜいこみ}",
+     "hanViet": "Thuế Nhập",
+     "kana": "ぜいこみ",
+     "meaningVi": "đã gồm thuế",
+     "example": {
+      "id": "n3e143",
+      "ja": "{税込|ぜいこみ}で1000{円|えん}です。",
+      "vi": "Đã gồm thuế là 1000 yên."
+     }
+    },
+    {
+     "id": "n3v144",
+     "word": "お{釣|つ}り",
+     "hanViet": "Điếu",
+     "kana": "おつり",
+     "meaningVi": "tiền thừa",
+     "example": {
+      "id": "n3e144",
+      "ja": "お{釣|つ}りを{忘|わす}れないでください。",
+      "vi": "Xin đừng quên tiền thừa."
+     }
+    },
+    {
+     "id": "n3v145",
+     "word": "{領収書|りょうしゅうしょ}",
+     "hanViet": "Lĩnh Thu Thư",
+     "kana": "りょうしゅうしょ",
+     "meaningVi": "hóa đơn, biên lai",
+     "example": {
+      "id": "n3e145",
+      "ja": "{領収書|りょうしゅうしょ}をください。",
+      "vi": "Cho tôi hóa đơn."
+     }
+    },
+    {
+     "id": "n3v146",
+     "word": "{支払|しはら}う",
+     "hanViet": "Chi Phất",
+     "kana": "しはらう",
+     "meaningVi": "thanh toán",
+     "example": {
+      "id": "n3e146",
+      "ja": "カードで{支払|しはら}う。",
+      "vi": "Thanh toán bằng thẻ."
+     }
+    },
+    {
+     "id": "n3v147",
+     "word": "{現金|げんきん}",
+     "hanViet": "Hiện Kim",
+     "kana": "げんきん",
+     "meaningVi": "tiền mặt",
+     "example": {
+      "id": "n3e147",
+      "ja": "{現金|げんきん}しか{使|つか}えない。",
+      "vi": "Chỉ dùng được tiền mặt."
+     }
+    },
+    {
+     "id": "n3v148",
+     "word": "{貯金|ちょきん}",
+     "hanViet": "Trữ Kim",
+     "kana": "ちょきん",
+     "meaningVi": "tiết kiệm tiền",
+     "example": {
+      "id": "n3e148",
+      "ja": "{毎月|まいつき}{貯金|ちょきん}している。",
+      "vi": "Tháng nào tôi cũng để dành tiền."
+     }
+    },
+    {
+     "id": "n3v149",
+     "word": "{費用|ひよう}",
+     "hanViet": "Phí Dụng",
+     "kana": "ひよう",
+     "meaningVi": "chi phí",
+     "example": {
+      "id": "n3e149",
+      "ja": "{留学|りゅうがく}の{費用|ひよう}を{調|しら}べる。",
+      "vi": "Tìm hiểu chi phí du học."
+     }
+    },
+    {
+     "id": "n3v150",
+     "word": "{無料|むりょう}",
+     "hanViet": "Vô Liệu",
+     "kana": "むりょう",
+     "meaningVi": "miễn phí",
+     "example": {
+      "id": "n3e150",
+      "ja": "{子|こ}どもは{無料|むりょう}です。",
+      "vi": "Trẻ em được miễn phí."
+     }
+    },
+    {
+     "id": "n3v151",
+     "word": "{品物|しなもの}",
+     "hanViet": "Phẩm Vật",
+     "kana": "しなもの",
+     "meaningVi": "hàng hóa, đồ vật",
+     "example": {
+      "id": "n3e151",
+      "ja": "{品物|しなもの}が{届|とど}いた。",
+      "vi": "Hàng đã đến."
+     }
+    },
+    {
+     "id": "n3v152",
+     "word": "{在庫|ざいこ}",
+     "hanViet": "Tại Khố",
+     "kana": "ざいこ",
+     "meaningVi": "hàng tồn kho",
+     "example": {
+      "id": "n3e152",
+      "ja": "この{色|いろ}は{在庫|ざいこ}がない。",
+      "vi": "Màu này hết hàng."
+     }
+    },
+    {
+     "id": "n3v153",
+     "word": "{売|う}り{切|き}れ",
+     "hanViet": "Mại Thiết",
+     "kana": "うりきれ",
+     "meaningVi": "bán hết",
+     "example": {
+      "id": "n3e153",
+      "ja": "チケットは{売|う}り{切|き}れだった。",
+      "vi": "Vé đã bán hết."
+     }
+    },
+    {
+     "id": "n3v154",
+     "word": "{注文|ちゅうもん}",
+     "hanViet": "Chú Văn",
+     "kana": "ちゅうもん",
+     "meaningVi": "đặt hàng, gọi món",
+     "example": {
+      "id": "n3e154",
+      "ja": "ネットで{本|ほん}を{注文|ちゅうもん}した。",
+      "vi": "Tôi đã đặt sách trên mạng."
+     }
+    },
+    {
+     "id": "n3v155",
+     "word": "{返品|へんぴん}",
+     "hanViet": "Phản Phẩm",
+     "kana": "へんぴん",
+     "meaningVi": "trả hàng",
+     "example": {
+      "id": "n3e155",
+      "ja": "{壊|こわ}れていたので{返品|へんぴん}した。",
+      "vi": "Vì bị hỏng nên tôi đã trả hàng."
+     }
+    },
+    {
+     "id": "n3v156",
+     "word": "{配達|はいたつ}",
+     "hanViet": "Phối Đạt",
+     "kana": "はいたつ",
+     "meaningVi": "giao hàng",
+     "example": {
+      "id": "n3e156",
+      "ja": "{荷物|にもつ}を{配達|はいたつ}する。",
+      "vi": "Giao hàng."
+     }
+    },
+    {
+     "id": "n3v157",
+     "word": "{贅沢|ぜいたく}",
+     "hanViet": "Chuế Trạch",
+     "kana": "ぜいたく",
+     "meaningVi": "xa xỉ",
+     "example": {
+      "id": "n3e157",
+      "ja": "たまには{贅沢|ぜいたく}したい。",
+      "vi": "Thỉnh thoảng tôi muốn xa xỉ một chút."
+     }
+    },
+    {
+     "id": "n3v158",
+     "word": "{得|とく}",
+     "hanViet": "Đắc",
+     "kana": "とく",
+     "meaningVi": "lợi, có lợi",
+     "example": {
+      "id": "n3e158",
+      "ja": "まとめて{買|か}うと{得|とく}だ。",
+      "vi": "Mua gộp thì lợi hơn."
+     }
+    },
+    {
+     "id": "n3v159",
+     "word": "{損|そん}",
+     "hanViet": "Tổn",
+     "kana": "そん",
+     "meaningVi": "lỗ, thiệt",
+     "example": {
+      "id": "n3e159",
+      "ja": "{安|やす}い{物|もの}を{買|か}って{損|そん}した。",
+      "vi": "Mua đồ rẻ nên bị thiệt."
+     }
+    },
+    {
+     "id": "n3v160",
+     "word": "{両替|りょうがえ}",
+     "hanViet": "Lưỡng Thế",
+     "kana": "りょうがえ",
+     "meaningVi": "đổi tiền",
+     "example": {
+      "id": "n3e160",
+      "ja": "{空港|くうこう}で{両替|りょうがえ}した。",
+      "vi": "Tôi đổi tiền ở sân bay."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t09",
+   "titleVi": "Thiên nhiên, thời tiết",
+   "words": [
+    {
+     "id": "n3v161",
+     "word": "{天候|てんこう}",
+     "hanViet": "Thiên Hậu",
+     "kana": "てんこう",
+     "meaningVi": "thời tiết, khí hậu",
+     "example": {
+      "id": "n3e161",
+      "ja": "{天候|てんこう}が{悪|わる}くて{中止|ちゅうし}になった。",
+      "vi": "Vì thời tiết xấu nên bị hủy."
+     }
+    },
+    {
+     "id": "n3v162",
+     "word": "{気温|きおん}",
+     "hanViet": "Khí Ôn",
+     "kana": "きおん",
+     "meaningVi": "nhiệt độ không khí",
+     "example": {
+      "id": "n3e162",
+      "ja": "{気温|きおん}が{下|さ}がった。",
+      "vi": "Nhiệt độ đã giảm."
+     }
+    },
+    {
+     "id": "n3v163",
+     "word": "{湿度|しつど}",
+     "hanViet": "Thấp Độ",
+     "kana": "しつど",
+     "meaningVi": "độ ẩm",
+     "example": {
+      "id": "n3e163",
+      "ja": "{夏|なつ}は{湿度|しつど}が{高|たか}い。",
+      "vi": "Mùa hè độ ẩm cao."
+     }
+    },
+    {
+     "id": "n3v164",
+     "word": "{晴|は}れる",
+     "hanViet": "Tình",
+     "kana": "はれる",
+     "meaningVi": "trời quang, nắng",
+     "example": {
+      "id": "n3e164",
+      "ja": "{明日|あした}は{晴|は}れるだろう。",
+      "vi": "Mai có lẽ trời nắng."
+     }
+    },
+    {
+     "id": "n3v165",
+     "word": "{曇|くも}る",
+     "hanViet": "Đàm",
+     "kana": "くもる",
+     "meaningVi": "nhiều mây, âm u",
+     "example": {
+      "id": "n3e165",
+      "ja": "{午後|ごご}から{曇|くも}ってきた。",
+      "vi": "Từ chiều trời âm u dần."
+     }
+    },
+    {
+     "id": "n3v166",
+     "word": "{嵐|あらし}",
+     "hanViet": "Lam",
+     "kana": "あらし",
+     "meaningVi": "bão tố",
+     "example": {
+      "id": "n3e166",
+      "ja": "{嵐|あらし}で{木|き}が{倒|たお}れた。",
+      "vi": "Cây đổ vì bão."
+     }
+    },
+    {
+     "id": "n3v167",
+     "word": "{雷|かみなり}",
+     "hanViet": "Lôi",
+     "kana": "かみなり",
+     "meaningVi": "sấm sét",
+     "example": {
+      "id": "n3e167",
+      "ja": "{雷|かみなり}が{鳴|な}っている。",
+      "vi": "Sấm đang rền."
+     }
+    },
+    {
+     "id": "n3v168",
+     "word": "{地震|じしん}",
+     "hanViet": "Địa Chấn",
+     "kana": "じしん",
+     "meaningVi": "động đất",
+     "example": {
+      "id": "n3e168",
+      "ja": "{夜中|よなか}に{地震|じしん}があった。",
+      "vi": "Nửa đêm có động đất."
+     }
+    },
+    {
+     "id": "n3v169",
+     "word": "{津波|つなみ}",
+     "hanViet": "Tân Ba",
+     "kana": "つなみ",
+     "meaningVi": "sóng thần",
+     "example": {
+      "id": "n3e169",
+      "ja": "{津波|つなみ}に{注意|ちゅうい}してください。",
+      "vi": "Hãy chú ý sóng thần."
+     }
+    },
+    {
+     "id": "n3v170",
+     "word": "{自然|しぜん}",
+     "hanViet": "Tự Nhiên",
+     "kana": "しぜん",
+     "meaningVi": "thiên nhiên; tự nhiên",
+     "example": {
+      "id": "n3e170",
+      "ja": "この{町|まち}は{自然|しぜん}が{豊|ゆた}かだ。",
+      "vi": "Thị trấn này thiên nhiên phong phú."
+     }
+    },
+    {
+     "id": "n3v171",
+     "word": "{環境|かんきょう}",
+     "hanViet": "Hoàn Cảnh",
+     "kana": "かんきょう",
+     "meaningVi": "môi trường",
+     "example": {
+      "id": "n3e171",
+      "ja": "{環境|かんきょう}を{守|まも}ろう。",
+      "vi": "Hãy bảo vệ môi trường."
+     }
+    },
+    {
+     "id": "n3v172",
+     "word": "{季節|きせつ}",
+     "hanViet": "Quý Tiết",
+     "kana": "きせつ",
+     "meaningVi": "mùa",
+     "example": {
+      "id": "n3e172",
+      "ja": "{好|す}きな{季節|きせつ}は{秋|あき}です。",
+      "vi": "Mùa tôi thích là mùa thu."
+     }
+    },
+    {
+     "id": "n3v173",
+     "word": "{景色|けしき}",
+     "hanViet": "Cảnh Sắc",
+     "kana": "けしき",
+     "meaningVi": "phong cảnh",
+     "example": {
+      "id": "n3e173",
+      "ja": "{山|やま}の{上|うえ}から{景色|けしき}を{見|み}る。",
+      "vi": "Ngắm cảnh từ trên núi."
+     }
+    },
+    {
+     "id": "n3v174",
+     "word": "{星|ほし}",
+     "hanViet": "Tinh",
+     "kana": "ほし",
+     "meaningVi": "ngôi sao",
+     "example": {
+      "id": "n3e174",
+      "ja": "{夜空|よぞら}に{星|ほし}が{光|ひか}っている。",
+      "vi": "Sao đang lấp lánh trên trời đêm."
+     }
+    },
+    {
+     "id": "n3v175",
+     "word": "{島|しま}",
+     "hanViet": "Đảo",
+     "kana": "しま",
+     "meaningVi": "hòn đảo",
+     "example": {
+      "id": "n3e175",
+      "ja": "{日本|にほん}には{島|しま}がたくさんある。",
+      "vi": "Nhật Bản có nhiều đảo."
+     }
+    },
+    {
+     "id": "n3v176",
+     "word": "{森|もり}",
+     "hanViet": "Sâm",
+     "kana": "もり",
+     "meaningVi": "rừng",
+     "example": {
+      "id": "n3e176",
+      "ja": "{森|もり}の{中|なか}を{散歩|さんぽ}する。",
+      "vi": "Đi dạo trong rừng."
+     }
+    },
+    {
+     "id": "n3v177",
+     "word": "{波|なみ}",
+     "hanViet": "Ba",
+     "kana": "なみ",
+     "meaningVi": "sóng",
+     "example": {
+      "id": "n3e177",
+      "ja": "{今日|きょう}は{波|なみ}が{高|たか}い。",
+      "vi": "Hôm nay sóng cao."
+     }
+    },
+    {
+     "id": "n3v178",
+     "word": "{溶|と}ける",
+     "hanViet": "Dung",
+     "kana": "とける",
+     "meaningVi": "tan, chảy",
+     "example": {
+      "id": "n3e178",
+      "ja": "{雪|ゆき}が{溶|と}けた。",
+      "vi": "Tuyết đã tan."
+     }
+    },
+    {
+     "id": "n3v179",
+     "word": "{凍|こお}る",
+     "hanViet": "Đống",
+     "kana": "こおる",
+     "meaningVi": "đóng băng",
+     "example": {
+      "id": "n3e179",
+      "ja": "{道|みち}が{凍|こお}って{危|あぶ}ない。",
+      "vi": "Đường đóng băng nên nguy hiểm."
+     }
+    },
+    {
+     "id": "n3v180",
+     "word": "{蒸|む}し{暑|あつ}い",
+     "hanViet": "Chưng Thử",
+     "kana": "むしあつい",
+     "meaningVi": "oi bức",
+     "example": {
+      "id": "n3e180",
+      "ja": "{今日|きょう}は{蒸|む}し{暑|あつ}い。",
+      "vi": "Hôm nay oi bức."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t10",
+   "titleVi": "Xã hội, tin tức",
+   "words": [
+    {
+     "id": "n3v181",
+     "word": "{社会|しゃかい}",
+     "hanViet": "Xã Hội",
+     "kana": "しゃかい",
+     "meaningVi": "xã hội",
+     "example": {
+      "id": "n3e181",
+      "ja": "{社会|しゃかい}のルールを{守|まも}る。",
+      "vi": "Tuân thủ quy tắc xã hội."
+     }
+    },
+    {
+     "id": "n3v182",
+     "word": "{政治|せいじ}",
+     "hanViet": "Chính Trị",
+     "kana": "せいじ",
+     "meaningVi": "chính trị",
+     "example": {
+      "id": "n3e182",
+      "ja": "{政治|せいじ}に{関心|かんしん}がある。",
+      "vi": "Tôi quan tâm đến chính trị."
+     }
+    },
+    {
+     "id": "n3v183",
+     "word": "{経済|けいざい}",
+     "hanViet": "Kinh Tế",
+     "kana": "けいざい",
+     "meaningVi": "kinh tế",
+     "example": {
+      "id": "n3e183",
+      "ja": "{経済|けいざい}が{回復|かいふく}している。",
+      "vi": "Kinh tế đang phục hồi."
+     }
+    },
+    {
+     "id": "n3v184",
+     "word": "{選挙|せんきょ}",
+     "hanViet": "Tuyển Cử",
+     "kana": "せんきょ",
+     "meaningVi": "bầu cử",
+     "example": {
+      "id": "n3e184",
+      "ja": "{来月|らいげつ}{選挙|せんきょ}がある。",
+      "vi": "Tháng sau có bầu cử."
+     }
+    },
+    {
+     "id": "n3v185",
+     "word": "{法律|ほうりつ}",
+     "hanViet": "Pháp Luật",
+     "kana": "ほうりつ",
+     "meaningVi": "pháp luật",
+     "example": {
+      "id": "n3e185",
+      "ja": "{法律|ほうりつ}を{守|まも}らなければならない。",
+      "vi": "Phải tuân thủ pháp luật."
+     }
+    },
+    {
+     "id": "n3v186",
+     "word": "{事件|じけん}",
+     "hanViet": "Sự Kiện",
+     "kana": "じけん",
+     "meaningVi": "vụ án, sự kiện",
+     "example": {
+      "id": "n3e186",
+      "ja": "{昨日|きのう}、{近所|きんじょ}で{事件|じけん}があった。",
+      "vi": "Hôm qua có vụ án ở gần nhà."
+     }
+    },
+    {
+     "id": "n3v187",
+     "word": "{犯人|はんにん}",
+     "hanViet": "Phạm Nhân",
+     "kana": "はんにん",
+     "meaningVi": "thủ phạm",
+     "example": {
+      "id": "n3e187",
+      "ja": "{犯人|はんにん}が{捕|つか}まった。",
+      "vi": "Thủ phạm đã bị bắt."
+     }
+    },
+    {
+     "id": "n3v188",
+     "word": "{警察|けいさつ}",
+     "hanViet": "Cảnh Sát",
+     "kana": "けいさつ",
+     "meaningVi": "cảnh sát",
+     "example": {
+      "id": "n3e188",
+      "ja": "{警察|けいさつ}に{届|とど}けた。",
+      "vi": "Tôi đã trình báo cảnh sát."
+     }
+    },
+    {
+     "id": "n3v189",
+     "word": "{記事|きじ}",
+     "hanViet": "Ký Sự",
+     "kana": "きじ",
+     "meaningVi": "bài báo",
+     "example": {
+      "id": "n3e189",
+      "ja": "{面白|おもしろ}い{記事|きじ}を{読|よ}んだ。",
+      "vi": "Tôi đã đọc một bài báo thú vị."
+     }
+    },
+    {
+     "id": "n3v190",
+     "word": "{情報|じょうほう}",
+     "hanViet": "Tình Báo",
+     "kana": "じょうほう",
+     "meaningVi": "thông tin",
+     "example": {
+      "id": "n3e190",
+      "ja": "ネットで{情報|じょうほう}を{集|あつ}める。",
+      "vi": "Thu thập thông tin trên mạng."
+     }
+    },
+    {
+     "id": "n3v191",
+     "word": "{人口|じんこう}",
+     "hanViet": "Nhân Khẩu",
+     "kana": "じんこう",
+     "meaningVi": "dân số",
+     "example": {
+      "id": "n3e191",
+      "ja": "{日本|にほん}の{人口|じんこう}は{減|へ}っている。",
+      "vi": "Dân số Nhật đang giảm."
+     }
+    },
+    {
+     "id": "n3v192",
+     "word": "{少子化|しょうしか}",
+     "hanViet": "Thiểu Tử Hóa",
+     "kana": "しょうしか",
+     "meaningVi": "giảm tỉ lệ sinh",
+     "example": {
+      "id": "n3e192",
+      "ja": "{少子化|しょうしか}が{問題|もんだい}になっている。",
+      "vi": "Tỉ lệ sinh giảm đang thành vấn đề."
+     }
+    },
+    {
+     "id": "n3v193",
+     "word": "{高齢化|こうれいか}",
+     "hanViet": "Cao Linh Hóa",
+     "kana": "こうれいか",
+     "meaningVi": "già hóa dân số",
+     "example": {
+      "id": "n3e193",
+      "ja": "{高齢化|こうれいか}が{進|すす}んでいる。",
+      "vi": "Già hóa dân số đang tiến triển."
+     }
+    },
+    {
+     "id": "n3v194",
+     "word": "{国際|こくさい}",
+     "hanViet": "Quốc Tế",
+     "kana": "こくさい",
+     "meaningVi": "quốc tế",
+     "example": {
+      "id": "n3e194",
+      "ja": "{国際|こくさい}{交流|こうりゅう}のイベントに{参加|さんか}した。",
+      "vi": "Tôi đã tham gia sự kiện giao lưu quốc tế."
+     }
+    },
+    {
+     "id": "n3v195",
+     "word": "{平和|へいわ}",
+     "hanViet": "Bình Hòa",
+     "kana": "へいわ",
+     "meaningVi": "hòa bình",
+     "example": {
+      "id": "n3e195",
+      "ja": "{世界|せかい}の{平和|へいわ}を{願|ねが}う。",
+      "vi": "Cầu mong hòa bình thế giới."
+     }
+    },
+    {
+     "id": "n3v196",
+     "word": "{戦争|せんそう}",
+     "hanViet": "Chiến Tranh",
+     "kana": "せんそう",
+     "meaningVi": "chiến tranh",
+     "example": {
+      "id": "n3e196",
+      "ja": "{戦争|せんそう}は{二度|にど}と{起|お}こしてはいけない。",
+      "vi": "Không được để chiến tranh xảy ra lần nữa."
+     }
+    },
+    {
+     "id": "n3v197",
+     "word": "{増加|ぞうか}",
+     "hanViet": "Tăng Gia",
+     "kana": "ぞうか",
+     "meaningVi": "gia tăng",
+     "example": {
+      "id": "n3e197",
+      "ja": "{外国人|がいこくじん}{観光客|かんこうきゃく}が{増加|ぞうか}した。",
+      "vi": "Khách du lịch nước ngoài đã tăng."
+     }
+    },
+    {
+     "id": "n3v198",
+     "word": "{減少|げんしょう}",
+     "hanViet": "Giảm Thiểu",
+     "kana": "げんしょう",
+     "meaningVi": "giảm",
+     "example": {
+      "id": "n3e198",
+      "ja": "{事故|じこ}の{数|かず}が{減少|げんしょう}した。",
+      "vi": "Số vụ tai nạn đã giảm."
+     }
+    },
+    {
+     "id": "n3v199",
+     "word": "{調査|ちょうさ}",
+     "hanViet": "Điều Tra",
+     "kana": "ちょうさ",
+     "meaningVi": "điều tra, khảo sát",
+     "example": {
+      "id": "n3e199",
+      "ja": "アンケート{調査|ちょうさ}をする。",
+      "vi": "Làm khảo sát bằng phiếu hỏi."
+     }
+    },
+    {
+     "id": "n3v200",
+     "word": "{影響|えいきょう}",
+     "hanViet": "Ảnh Hưởng",
+     "kana": "えいきょう",
+     "meaningVi": "ảnh hưởng",
+     "example": {
+      "id": "n3e200",
+      "ja": "{台風|たいふう}の{影響|えいきょう}で{電車|でんしゃ}が{止|と}まった。",
+      "vi": "Do ảnh hưởng của bão, tàu đã dừng."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t11",
+   "titleVi": "Động từ thường gặp (1)",
+   "words": [
+    {
+     "id": "n3v201",
+     "word": "{預|あず}ける",
+     "hanViet": "Dự",
+     "kana": "あずける",
+     "meaningVi": "gửi (đồ, tiền)",
+     "example": {
+      "id": "n3e201",
+      "ja": "{荷物|にもつ}をフロントに{預|あず}けた。",
+      "vi": "Tôi gửi hành lý ở quầy lễ tân."
+     }
+    },
+    {
+     "id": "n3v202",
+     "word": "{預|あず}かる",
+     "hanViet": "Dự",
+     "kana": "あずかる",
+     "meaningVi": "giữ hộ, trông nom",
+     "example": {
+      "id": "n3e202",
+      "ja": "{鍵|かぎ}を{預|あず}かっておきます。",
+      "vi": "Tôi sẽ giữ chìa khóa giúp."
+     }
+    },
+    {
+     "id": "n3v203",
+     "word": "{謝|あやま}る",
+     "hanViet": "Tạ",
+     "kana": "あやまる",
+     "meaningVi": "xin lỗi",
+     "example": {
+      "id": "n3e203",
+      "ja": "{遅刻|ちこく}したことを{謝|あやま}った。",
+      "vi": "Tôi xin lỗi vì đã đến muộn."
+     }
+    },
+    {
+     "id": "n3v204",
+     "word": "{争|あらそ}う",
+     "hanViet": "Tranh",
+     "kana": "あらそう",
+     "meaningVi": "tranh giành, tranh cãi",
+     "example": {
+      "id": "n3e204",
+      "ja": "{兄弟|きょうだい}がおもちゃを{争|あらそ}う。",
+      "vi": "Anh em tranh nhau đồ chơi."
+     }
+    },
+    {
+     "id": "n3v205",
+     "word": "{表|あらわ}す",
+     "hanViet": "Biểu",
+     "kana": "あらわす",
+     "meaningVi": "biểu hiện, thể hiện",
+     "example": {
+      "id": "n3e205",
+      "ja": "{気持|きも}ちを{言葉|ことば}で{表|あらわ}す。",
+      "vi": "Thể hiện cảm xúc bằng lời nói."
+     }
+    },
+    {
+     "id": "n3v206",
+     "word": "{祝|いわ}う",
+     "hanViet": "Chúc",
+     "kana": "いわう",
+     "meaningVi": "chúc mừng",
+     "example": {
+      "id": "n3e206",
+      "ja": "{誕生日|たんじょうび}を{祝|いわ}う。",
+      "vi": "Chúc mừng sinh nhật."
+     }
+    },
+    {
+     "id": "n3v207",
+     "word": "{疑|うたが}う",
+     "hanViet": "Nghi",
+     "kana": "うたがう",
+     "meaningVi": "nghi ngờ",
+     "example": {
+      "id": "n3e207",
+      "ja": "{彼|かれ}の{話|はなし}を{疑|うたが}っている。",
+      "vi": "Tôi đang nghi ngờ lời anh ta."
+     }
+    },
+    {
+     "id": "n3v208",
+     "word": "{訴|うった}える",
+     "hanViet": "Tố",
+     "kana": "うったえる",
+     "meaningVi": "kiện; kêu (đau)",
+     "example": {
+      "id": "n3e208",
+      "ja": "{腹痛|ふくつう}を{訴|うった}える。",
+      "vi": "Kêu đau bụng."
+     }
+    },
+    {
+     "id": "n3v209",
+     "word": "{選|えら}ぶ",
+     "hanViet": "Tuyển",
+     "kana": "えらぶ",
+     "meaningVi": "chọn",
+     "example": {
+      "id": "n3e209",
+      "ja": "{好|す}きな{色|いろ}を{選|えら}んでください。",
+      "vi": "Hãy chọn màu bạn thích."
+     }
+    },
+    {
+     "id": "n3v210",
+     "word": "{追|お}う",
+     "hanViet": "Truy",
+     "kana": "おう",
+     "meaningVi": "đuổi theo",
+     "example": {
+      "id": "n3e210",
+      "ja": "{警察|けいさつ}が{犯人|はんにん}を{追|お}う。",
+      "vi": "Cảnh sát đuổi theo thủ phạm."
+     }
+    },
+    {
+     "id": "n3v211",
+     "word": "{落|お}とす",
+     "hanViet": "Lạc",
+     "kana": "おとす",
+     "meaningVi": "đánh rơi",
+     "example": {
+      "id": "n3e211",
+      "ja": "{財布|さいふ}を{落|お}としてしまった。",
+      "vi": "Tôi lỡ đánh rơi ví."
+     }
+    },
+    {
+     "id": "n3v212",
+     "word": "{抱|かか}える",
+     "hanViet": "Bão",
+     "kana": "かかえる",
+     "meaningVi": "ôm; gánh (vấn đề)",
+     "example": {
+      "id": "n3e212",
+      "ja": "{問題|もんだい}を{抱|かか}えている。",
+      "vi": "Đang gánh nhiều vấn đề."
+     }
+    },
+    {
+     "id": "n3v213",
+     "word": "{隠|かく}す",
+     "hanViet": "Ẩn",
+     "kana": "かくす",
+     "meaningVi": "giấu",
+     "example": {
+      "id": "n3e213",
+      "ja": "{本当|ほんとう}のことを{隠|かく}さないで。",
+      "vi": "Đừng giấu sự thật."
+     }
+    },
+    {
+     "id": "n3v214",
+     "word": "{重|かさ}ねる",
+     "hanViet": "Trọng",
+     "kana": "かさねる",
+     "meaningVi": "chồng lên; tích lũy",
+     "example": {
+      "id": "n3e214",
+      "ja": "{経験|けいけん}を{重|かさ}ねる。",
+      "vi": "Tích lũy kinh nghiệm."
+     }
+    },
+    {
+     "id": "n3v215",
+     "word": "{稼|かせ}ぐ",
+     "hanViet": "Giá",
+     "kana": "かせぐ",
+     "meaningVi": "kiếm (tiền)",
+     "example": {
+      "id": "n3e215",
+      "ja": "アルバイトで{学費|がくひ}を{稼|かせ}ぐ。",
+      "vi": "Kiếm học phí bằng việc làm thêm."
+     }
+    },
+    {
+     "id": "n3v216",
+     "word": "{傾|かたむ}く",
+     "hanViet": "Khuynh",
+     "kana": "かたむく",
+     "meaningVi": "nghiêng",
+     "example": {
+      "id": "n3e216",
+      "ja": "{棚|たな}が{少|すこ}し{傾|かたむ}いている。",
+      "vi": "Cái kệ hơi nghiêng."
+     }
+    },
+    {
+     "id": "n3v217",
+     "word": "{枯|か}れる",
+     "hanViet": "Khô",
+     "kana": "かれる",
+     "meaningVi": "khô héo",
+     "example": {
+      "id": "n3e217",
+      "ja": "{花|はな}が{枯|か}れてしまった。",
+      "vi": "Hoa đã héo mất."
+     }
+    },
+    {
+     "id": "n3v218",
+     "word": "{乾|かわ}く",
+     "hanViet": "Can",
+     "kana": "かわく",
+     "meaningVi": "khô; khát",
+     "example": {
+      "id": "n3e218",
+      "ja": "{洗濯物|せんたくもの}が{乾|かわ}いた。",
+      "vi": "Đồ giặt đã khô."
+     }
+    },
+    {
+     "id": "n3v219",
+     "word": "{効|き}く",
+     "hanViet": "Hiệu",
+     "kana": "きく",
+     "meaningVi": "có hiệu quả (thuốc)",
+     "example": {
+      "id": "n3e219",
+      "ja": "この{薬|くすり}はよく{効|き}く。",
+      "vi": "Thuốc này rất hiệu quả."
+     }
+    },
+    {
+     "id": "n3v220",
+     "word": "{組|く}み{立|た}てる",
+     "hanViet": "Tổ Lập",
+     "kana": "くみたてる",
+     "meaningVi": "lắp ráp",
+     "example": {
+      "id": "n3e220",
+      "ja": "{本棚|ほんだな}を{組|く}み{立|た}てた。",
+      "vi": "Tôi đã lắp giá sách."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t12",
+   "titleVi": "Động từ thường gặp (2)",
+   "words": [
+    {
+     "id": "n3v221",
+     "word": "{比|くら}べる",
+     "hanViet": "Tỷ",
+     "kana": "くらべる",
+     "meaningVi": "so sánh",
+     "example": {
+      "id": "n3e221",
+      "ja": "{二|ふた}つを{比|くら}べてみる。",
+      "vi": "Thử so sánh hai cái."
+     }
+    },
+    {
+     "id": "n3v222",
+     "word": "{断|ことわ}る",
+     "hanViet": "Đoạn",
+     "kana": "ことわる",
+     "meaningVi": "từ chối",
+     "example": {
+      "id": "n3e222",
+      "ja": "{誘|さそ}いを{断|ことわ}った。",
+      "vi": "Tôi đã từ chối lời mời."
+     }
+    },
+    {
+     "id": "n3v223",
+     "word": "{探|さが}す",
+     "hanViet": "Thám",
+     "kana": "さがす",
+     "meaningVi": "tìm kiếm",
+     "example": {
+      "id": "n3e223",
+      "ja": "{部屋|へや}を{探|さが}している。",
+      "vi": "Tôi đang tìm phòng."
+     }
+    },
+    {
+     "id": "n3v224",
+     "word": "{支|ささ}える",
+     "hanViet": "Chi",
+     "kana": "ささえる",
+     "meaningVi": "chống đỡ, nâng đỡ",
+     "example": {
+      "id": "n3e224",
+      "ja": "{家族|かぞく}が{私|わたし}を{支|ささ}えてくれた。",
+      "vi": "Gia đình đã nâng đỡ tôi."
+     }
+    },
+    {
+     "id": "n3v225",
+     "word": "{誘|さそ}う",
+     "hanViet": "Dụ",
+     "kana": "さそう",
+     "meaningVi": "rủ, mời",
+     "example": {
+      "id": "n3e225",
+      "ja": "{友達|ともだち}を{映画|えいが}に{誘|さそ}った。",
+      "vi": "Tôi rủ bạn đi xem phim."
+     }
+    },
+    {
+     "id": "n3v226",
+     "word": "{沈|しず}む",
+     "hanViet": "Trầm",
+     "kana": "しずむ",
+     "meaningVi": "chìm; (mặt trời) lặn",
+     "example": {
+      "id": "n3e226",
+      "ja": "{太陽|たいよう}が{沈|しず}む。",
+      "vi": "Mặt trời lặn."
+     }
+    },
+    {
+     "id": "n3v227",
+     "word": "{従|したが}う",
+     "hanViet": "Tùng",
+     "kana": "したがう",
+     "meaningVi": "tuân theo",
+     "example": {
+      "id": "n3e227",
+      "ja": "{指示|しじ}に{従|したが}ってください。",
+      "vi": "Hãy làm theo chỉ dẫn."
+     }
+    },
+    {
+     "id": "n3v228",
+     "word": "{過|す}ごす",
+     "hanViet": "Quá",
+     "kana": "すごす",
+     "meaningVi": "trải qua (thời gian)",
+     "example": {
+      "id": "n3e228",
+      "ja": "{休日|きゅうじつ}は{家|いえ}で{過|す}ごした。",
+      "vi": "Ngày nghỉ tôi ở nhà."
+     }
+    },
+    {
+     "id": "n3v229",
+     "word": "{進|すす}める",
+     "hanViet": "Tiến",
+     "kana": "すすめる",
+     "meaningVi": "xúc tiến, tiến hành",
+     "example": {
+      "id": "n3e229",
+      "ja": "{計画|けいかく}を{進|すす}める。",
+      "vi": "Tiến hành kế hoạch."
+     }
+    },
+    {
+     "id": "n3v230",
+     "word": "{勧|すす}める",
+     "hanViet": "Khuyến",
+     "kana": "すすめる",
+     "meaningVi": "khuyên, gợi ý",
+     "example": {
+      "id": "n3e230",
+      "ja": "{医者|いしゃ}に{運動|うんどう}を{勧|すす}められた。",
+      "vi": "Tôi được bác sĩ khuyên tập thể dục."
+     }
+    },
+    {
+     "id": "n3v231",
+     "word": "{育|そだ}てる",
+     "hanViet": "Dục",
+     "kana": "そだてる",
+     "meaningVi": "nuôi dạy, trồng",
+     "example": {
+      "id": "n3e231",
+      "ja": "{野菜|やさい}を{育|そだ}てている。",
+      "vi": "Tôi đang trồng rau."
+     }
+    },
+    {
+     "id": "n3v232",
+     "word": "{揃|そろ}う",
+     "hanViet": "Tiễn",
+     "kana": "そろう",
+     "meaningVi": "đủ, tề tựu",
+     "example": {
+      "id": "n3e232",
+      "ja": "{全員|ぜんいん}{揃|そろ}いました。",
+      "vi": "Mọi người đã có mặt đủ."
+     }
+    },
+    {
+     "id": "n3v233",
+     "word": "{頼|たよ}る",
+     "hanViet": "Lại",
+     "kana": "たよる",
+     "meaningVi": "dựa vào",
+     "example": {
+      "id": "n3e233",
+      "ja": "{親|おや}に{頼|たよ}らずに{生活|せいかつ}する。",
+      "vi": "Sống không dựa vào bố mẹ."
+     }
+    },
+    {
+     "id": "n3v234",
+     "word": "{貯|た}める",
+     "hanViet": "Trữ",
+     "kana": "ためる",
+     "meaningVi": "tích, để dành",
+     "example": {
+      "id": "n3e234",
+      "ja": "お{金|かね}を{貯|た}めて{車|くるま}を{買|か}う。",
+      "vi": "Để dành tiền mua xe."
+     }
+    },
+    {
+     "id": "n3v235",
+     "word": "{伝|つた}える",
+     "hanViet": "Truyền",
+     "kana": "つたえる",
+     "meaningVi": "truyền đạt",
+     "example": {
+      "id": "n3e235",
+      "ja": "{部長|ぶちょう}に{伝|つた}えておきます。",
+      "vi": "Tôi sẽ chuyển lời cho trưởng phòng."
+     }
+    },
+    {
+     "id": "n3v236",
+     "word": "{続|つづ}ける",
+     "hanViet": "Tục",
+     "kana": "つづける",
+     "meaningVi": "tiếp tục",
+     "example": {
+      "id": "n3e236",
+      "ja": "{日本語|にほんご}の{勉強|べんきょう}を{続|つづ}ける。",
+      "vi": "Tiếp tục học tiếng Nhật."
+     }
+    },
+    {
+     "id": "n3v237",
+     "word": "{包|つつ}む",
+     "hanViet": "Bao",
+     "kana": "つつむ",
+     "meaningVi": "gói",
+     "example": {
+      "id": "n3e237",
+      "ja": "プレゼントを{紙|かみ}で{包|つつ}む。",
+      "vi": "Gói quà bằng giấy."
+     }
+    },
+    {
+     "id": "n3v238",
+     "word": "{届|とど}く",
+     "hanViet": "Giới",
+     "kana": "とどく",
+     "meaningVi": "được gửi đến; với tới",
+     "example": {
+      "id": "n3e238",
+      "ja": "{手紙|てがみ}が{届|とど}いた。",
+      "vi": "Lá thư đã đến."
+     }
+    },
+    {
+     "id": "n3v239",
+     "word": "{眺|なが}める",
+     "hanViet": "Thiếu",
+     "kana": "ながめる",
+     "meaningVi": "ngắm nhìn",
+     "example": {
+      "id": "n3e239",
+      "ja": "{窓|まど}から{海|うみ}を{眺|なが}める。",
+      "vi": "Ngắm biển từ cửa sổ."
+     }
+    },
+    {
+     "id": "n3v240",
+     "word": "{述|の}べる",
+     "hanViet": "Thuật",
+     "kana": "のべる",
+     "meaningVi": "trình bày, phát biểu",
+     "example": {
+      "id": "n3e240",
+      "ja": "{意見|いけん}を{述|の}べる。",
+      "vi": "Trình bày ý kiến."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t13",
+   "titleVi": "Tính từ thường gặp",
+   "words": [
+    {
+     "id": "n3v241",
+     "word": "{明|あき}らか",
+     "hanViet": "Minh",
+     "kana": "あきらか",
+     "meaningVi": "rõ ràng",
+     "example": {
+      "id": "n3e241",
+      "ja": "{原因|げんいん}は{明|あき}らかだ。",
+      "vi": "Nguyên nhân đã rõ ràng."
+     }
+    },
+    {
+     "id": "n3v242",
+     "word": "{当|あ}たり{前|まえ}",
+     "hanViet": "Đương Tiền",
+     "kana": "あたりまえ",
+     "meaningVi": "đương nhiên",
+     "example": {
+      "id": "n3e242",
+      "ja": "{約束|やくそく}を{守|まも}るのは{当|あ}たり{前|まえ}だ。",
+      "vi": "Giữ lời hứa là đương nhiên."
+     }
+    },
+    {
+     "id": "n3v243",
+     "word": "{意外|いがい}",
+     "hanViet": "Ý Ngoại",
+     "kana": "いがい",
+     "meaningVi": "bất ngờ, không ngờ",
+     "example": {
+      "id": "n3e243",
+      "ja": "{試験|しけん}は{意外|いがい}に{簡単|かんたん}だった。",
+      "vi": "Bài thi dễ không ngờ."
+     }
+    },
+    {
+     "id": "n3v244",
+     "word": "{確|たし}か",
+     "hanViet": "Xác",
+     "kana": "たしか",
+     "meaningVi": "chắc chắn; hình như",
+     "example": {
+      "id": "n3e244",
+      "ja": "{確|たし}か{彼|かれ}は{来|く}ると{言|い}った。",
+      "vi": "Hình như anh ấy nói là sẽ đến."
+     }
+    },
+    {
+     "id": "n3v245",
+     "word": "{適当|てきとう}",
+     "hanViet": "Thích Đương",
+     "kana": "てきとう",
+     "meaningVi": "thích hợp; qua loa",
+     "example": {
+      "id": "n3e245",
+      "ja": "{適当|てきとう}な{答|こた}えを{選|えら}んでください。",
+      "vi": "Hãy chọn câu trả lời thích hợp."
+     }
+    },
+    {
+     "id": "n3v246",
+     "word": "{必要|ひつよう}",
+     "hanViet": "Tất Yếu",
+     "kana": "ひつよう",
+     "meaningVi": "cần thiết",
+     "example": {
+      "id": "n3e246",
+      "ja": "パスポートが{必要|ひつよう}です。",
+      "vi": "Cần có hộ chiếu."
+     }
+    },
+    {
+     "id": "n3v247",
+     "word": "{複雑|ふくざつ}",
+     "hanViet": "Phức Tạp",
+     "kana": "ふくざつ",
+     "meaningVi": "phức tạp",
+     "example": {
+      "id": "n3e247",
+      "ja": "{手続|てつづ}きが{複雑|ふくざつ}だ。",
+      "vi": "Thủ tục phức tạp."
+     }
+    },
+    {
+     "id": "n3v248",
+     "word": "{単純|たんじゅん}",
+     "hanViet": "Đơn Thuần",
+     "kana": "たんじゅん",
+     "meaningVi": "đơn giản, đơn thuần",
+     "example": {
+      "id": "n3e248",
+      "ja": "{単純|たんじゅん}なミスをした。",
+      "vi": "Tôi đã mắc lỗi đơn giản."
+     }
+    },
+    {
+     "id": "n3v249",
+     "word": "{正確|せいかく}",
+     "hanViet": "Chính Xác",
+     "kana": "せいかく",
+     "meaningVi": "chính xác",
+     "example": {
+      "id": "n3e249",
+      "ja": "{正確|せいかく}な{時間|じかん}を{教|おし}えてください。",
+      "vi": "Cho tôi biết giờ chính xác."
+     }
+    },
+    {
+     "id": "n3v250",
+     "word": "{安全|あんぜん}",
+     "hanViet": "An Toàn",
+     "kana": "あんぜん",
+     "meaningVi": "an toàn",
+     "example": {
+      "id": "n3e250",
+      "ja": "この{町|まち}は{安全|あんぜん}だ。",
+      "vi": "Thị trấn này an toàn."
+     }
+    },
+    {
+     "id": "n3v251",
+     "word": "{危険|きけん}",
+     "hanViet": "Nguy Hiểm",
+     "kana": "きけん",
+     "meaningVi": "nguy hiểm",
+     "example": {
+      "id": "n3e251",
+      "ja": "ここで{泳|およ}ぐのは{危険|きけん}です。",
+      "vi": "Bơi ở đây nguy hiểm."
+     }
+    },
+    {
+     "id": "n3v252",
+     "word": "{素敵|すてき}",
+     "hanViet": "Tố Địch",
+     "kana": "すてき",
+     "meaningVi": "tuyệt vời, đẹp",
+     "example": {
+      "id": "n3e252",
+      "ja": "{素敵|すてき}な{服|ふく}ですね。",
+      "vi": "Bộ quần áo đẹp quá."
+     }
+    },
+    {
+     "id": "n3v253",
+     "word": "{立派|りっぱ}",
+     "hanViet": "Lập Phái",
+     "kana": "りっぱ",
+     "meaningVi": "xuất sắc, đáng nể",
+     "example": {
+      "id": "n3e253",
+      "ja": "{立派|りっぱ}な{建物|たてもの}だ。",
+      "vi": "Tòa nhà thật bề thế."
+     }
+    },
+    {
+     "id": "n3v254",
+     "word": "{細|こま}かい",
+     "hanViet": "Tế",
+     "kana": "こまかい",
+     "meaningVi": "nhỏ, tỉ mỉ; lẻ (tiền)",
+     "example": {
+      "id": "n3e254",
+      "ja": "{細|こま}かいお{金|かね}がない。",
+      "vi": "Tôi không có tiền lẻ."
+     }
+    },
+    {
+     "id": "n3v255",
+     "word": "{厳|きび}しい",
+     "hanViet": "Nghiêm",
+     "kana": "きびしい",
+     "meaningVi": "nghiêm khắc",
+     "example": {
+      "id": "n3e255",
+      "ja": "{父|ちち}は{厳|きび}しい。",
+      "vi": "Bố tôi nghiêm khắc."
+     }
+    },
+    {
+     "id": "n3v256",
+     "word": "{詳|くわ}しい",
+     "hanViet": "Tường",
+     "kana": "くわしい",
+     "meaningVi": "chi tiết; am hiểu",
+     "example": {
+      "id": "n3e256",
+      "ja": "{彼|かれ}は{車|くるま}に{詳|くわ}しい。",
+      "vi": "Anh ấy am hiểu về xe."
+     }
+    },
+    {
+     "id": "n3v257",
+     "word": "{激|はげ}しい",
+     "hanViet": "Kích",
+     "kana": "はげしい",
+     "meaningVi": "dữ dội",
+     "example": {
+      "id": "n3e257",
+      "ja": "{雨|あめ}が{激|はげ}しく{降|ふ}っている。",
+      "vi": "Mưa đang rơi dữ dội."
+     }
+    },
+    {
+     "id": "n3v258",
+     "word": "{等|ひと}しい",
+     "hanViet": "Đẳng",
+     "kana": "ひとしい",
+     "meaningVi": "bằng nhau",
+     "example": {
+      "id": "n3e258",
+      "ja": "AとBの{長|なが}さは{等|ひと}しい。",
+      "vi": "Độ dài A và B bằng nhau."
+     }
+    },
+    {
+     "id": "n3v259",
+     "word": "{緩|ゆる}い",
+     "hanViet": "Hoãn",
+     "kana": "ゆるい",
+     "meaningVi": "lỏng, thoai thoải",
+     "example": {
+      "id": "n3e259",
+      "ja": "このズボンは{少|すこ}し{緩|ゆる}い。",
+      "vi": "Cái quần này hơi rộng."
+     }
+    },
+    {
+     "id": "n3v260",
+     "word": "{鋭|するど}い",
+     "hanViet": "Nhuệ",
+     "kana": "するどい",
+     "meaningVi": "sắc bén",
+     "example": {
+      "id": "n3e260",
+      "ja": "{鋭|するど}い{質問|しつもん}をされた。",
+      "vi": "Tôi bị hỏi một câu sắc sảo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t14",
+   "titleVi": "Phó từ thường gặp",
+   "words": [
+    {
+     "id": "n3v261",
+     "word": "{必|かなら}ず",
+     "hanViet": "Tất",
+     "kana": "かならず",
+     "meaningVi": "nhất định, chắc chắn",
+     "example": {
+      "id": "n3e261",
+      "ja": "{明日|あした}は{必|かなら}ず{来|き}てください。",
+      "vi": "Mai nhất định hãy đến nhé."
+     }
+    },
+    {
+     "id": "n3v262",
+     "word": "{決|けっ}して",
+     "hanViet": "Quyết",
+     "kana": "けっして",
+     "meaningVi": "tuyệt đối (không)",
+     "example": {
+      "id": "n3e262",
+      "ja": "{決|けっ}して{諦|あきら}めない。",
+      "vi": "Tuyệt đối không bỏ cuộc."
+     }
+    },
+    {
+     "id": "n3v263",
+     "word": "{必|かなら}ずしも",
+     "hanViet": "Tất",
+     "kana": "かならずしも",
+     "meaningVi": "không hẳn, chưa chắc",
+     "example": {
+      "id": "n3e263",
+      "ja": "{高|たか}い{物|もの}が{必|かなら}ずしもいいとは{限|かぎ}らない。",
+      "vi": "Đồ đắt chưa chắc đã tốt."
+     }
+    },
+    {
+     "id": "n3v264",
+     "word": "{少|すく}なくとも",
+     "hanViet": "Thiểu",
+     "kana": "すくなくとも",
+     "meaningVi": "ít nhất",
+     "example": {
+      "id": "n3e264",
+      "ja": "{少|すく}なくとも1{時間|じかん}はかかる。",
+      "vi": "Ít nhất cũng mất 1 tiếng."
+     }
+    },
+    {
+     "id": "n3v265",
+     "word": "{思|おも}わず",
+     "hanViet": "Tư",
+     "kana": "おもわず",
+     "meaningVi": "bất giác, buột miệng",
+     "example": {
+      "id": "n3e265",
+      "ja": "{思|おも}わず{笑|わら}ってしまった。",
+      "vi": "Tôi bất giác bật cười."
+     }
+    },
+    {
+     "id": "n3v266",
+     "word": "{偶然|ぐうぜん}",
+     "hanViet": "Ngẫu Nhiên",
+     "kana": "ぐうぜん",
+     "meaningVi": "tình cờ",
+     "example": {
+      "id": "n3e266",
+      "ja": "{駅|えき}で{偶然|ぐうぜん}{先生|せんせい}に{会|あ}った。",
+      "vi": "Tôi tình cờ gặp thầy ở ga."
+     }
+    },
+    {
+     "id": "n3v267",
+     "word": "{特|とく}に",
+     "hanViet": "Đặc",
+     "kana": "とくに",
+     "meaningVi": "đặc biệt là",
+     "example": {
+      "id": "n3e267",
+      "ja": "{特|とく}に{問題|もんだい}はない。",
+      "vi": "Không có vấn đề gì đặc biệt."
+     }
+    },
+    {
+     "id": "n3v268",
+     "word": "{実|じつ}は",
+     "hanViet": "Thực",
+     "kana": "じつは",
+     "meaningVi": "thật ra là",
+     "example": {
+      "id": "n3e268",
+      "ja": "{実|じつ}は{会社|かいしゃ}を{辞|や}めました。",
+      "vi": "Thật ra tôi đã nghỉ việc."
+     }
+    },
+    {
+     "id": "n3v269",
+     "word": "やはり",
+     "hanViet": "",
+     "kana": "やはり",
+     "meaningVi": "quả nhiên, rốt cuộc vẫn",
+     "example": {
+      "id": "n3e269",
+      "ja": "やはり{家|いえ}が{一番|いちばん}だ。",
+      "vi": "Rốt cuộc vẫn là nhà tốt nhất."
+     }
+    },
+    {
+     "id": "n3v270",
+     "word": "せっかく",
+     "hanViet": "",
+     "kana": "せっかく",
+     "meaningVi": "đã cất công",
+     "example": {
+      "id": "n3e270",
+      "ja": "せっかく{来|き}たのに、{店|みせ}が{休|やす}みだった。",
+      "vi": "Đã cất công đến vậy mà quán lại nghỉ."
+     }
+    },
+    {
+     "id": "n3v271",
+     "word": "ようやく",
+     "hanViet": "",
+     "kana": "ようやく",
+     "meaningVi": "cuối cùng thì (sau bao vất vả)",
+     "example": {
+      "id": "n3e271",
+      "ja": "ようやく{仕事|しごと}が{終|お}わった。",
+      "vi": "Cuối cùng công việc cũng xong."
+     }
+    },
+    {
+     "id": "n3v272",
+     "word": "いきなり",
+     "hanViet": "",
+     "kana": "いきなり",
+     "meaningVi": "đột ngột",
+     "example": {
+      "id": "n3e272",
+      "ja": "いきなり{雨|あめ}が{降|ふ}ってきた。",
+      "vi": "Đột ngột trời đổ mưa."
+     }
+    },
+    {
+     "id": "n3v273",
+     "word": "{次第|しだい}に",
+     "hanViet": "Thứ Đệ",
+     "kana": "しだいに",
+     "meaningVi": "dần dần",
+     "example": {
+      "id": "n3e273",
+      "ja": "{次第|しだい}に{寒|さむ}くなってきた。",
+      "vi": "Trời dần trở lạnh."
+     }
+    },
+    {
+     "id": "n3v274",
+     "word": "{徐々|じょじょ}に",
+     "hanViet": "Từ Từ",
+     "kana": "じょじょに",
+     "meaningVi": "từ từ",
+     "example": {
+      "id": "n3e274",
+      "ja": "{徐々|じょじょ}に{慣|な}れてきた。",
+      "vi": "Tôi đang quen dần."
+     }
+    },
+    {
+     "id": "n3v275",
+     "word": "たまたま",
+     "hanViet": "",
+     "kana": "たまたま",
+     "meaningVi": "tình cờ, ngẫu nhiên",
+     "example": {
+      "id": "n3e275",
+      "ja": "たまたま{近|ちか}くにいたので{寄|よ}った。",
+      "vi": "Tình cờ ở gần nên tôi ghé qua."
+     }
+    },
+    {
+     "id": "n3v276",
+     "word": "とっくに",
+     "hanViet": "",
+     "kana": "とっくに",
+     "meaningVi": "từ lâu rồi",
+     "example": {
+      "id": "n3e276",
+      "ja": "{彼|かれ}はとっくに{帰|かえ}った。",
+      "vi": "Anh ấy về từ lâu rồi."
+     }
+    },
+    {
+     "id": "n3v277",
+     "word": "{相変|あいか}わらず",
+     "hanViet": "Tương Biến",
+     "kana": "あいかわらず",
+     "meaningVi": "vẫn như mọi khi",
+     "example": {
+      "id": "n3e277",
+      "ja": "{相変|あいか}わらず{忙|いそが}しい。",
+      "vi": "Vẫn bận như mọi khi."
+     }
+    },
+    {
+     "id": "n3v278",
+     "word": "いっそう",
+     "hanViet": "",
+     "kana": "いっそう",
+     "meaningVi": "càng thêm",
+     "example": {
+      "id": "n3e278",
+      "ja": "これからもいっそう{努力|どりょく}します。",
+      "vi": "Từ nay tôi sẽ càng nỗ lực hơn."
+     }
+    },
+    {
+     "id": "n3v279",
+     "word": "ぎりぎり",
+     "hanViet": "",
+     "kana": "ぎりぎり",
+     "meaningVi": "sát nút, vừa kịp",
+     "example": {
+      "id": "n3e279",
+      "ja": "{締|し}め{切|き}りにぎりぎり{間|ま}に{合|あ}った。",
+      "vi": "Tôi vừa kịp hạn chót."
+     }
+    },
+    {
+     "id": "n3v280",
+     "word": "うっかり",
+     "hanViet": "",
+     "kana": "うっかり",
+     "meaningVi": "lơ đễnh, sơ ý",
+     "example": {
+      "id": "n3e280",
+      "ja": "うっかり{財布|さいふ}を{忘|わす}れた。",
+      "vi": "Tôi sơ ý quên ví."
+     }
+    }
+   ]
+  },
+  {
+   "id": "n3t15",
+   "titleVi": "Từ katakana thường gặp",
+   "words": [
+    {
+     "id": "n3v281",
+     "word": "アイデア",
+     "hanViet": "",
+     "kana": "あいであ",
+     "meaningVi": "ý tưởng",
+     "example": {
+      "id": "n3e281",
+      "ja": "いいアイデアが{浮|う}かんだ。",
+      "vi": "Một ý tưởng hay đã nảy ra."
+     }
+    },
+    {
+     "id": "n3v282",
+     "word": "アドバイス",
+     "hanViet": "",
+     "kana": "あどばいす",
+     "meaningVi": "lời khuyên",
+     "example": {
+      "id": "n3e282",
+      "ja": "{先輩|せんぱい}にアドバイスをもらった。",
+      "vi": "Tôi nhận lời khuyên từ đàn anh."
+     }
+    },
+    {
+     "id": "n3v283",
+     "word": "イメージ",
+     "hanViet": "",
+     "kana": "いめーじ",
+     "meaningVi": "hình ảnh, ấn tượng",
+     "example": {
+      "id": "n3e283",
+      "ja": "{日本|にほん}のイメージが{変|か}わった。",
+      "vi": "Hình ảnh về Nhật đã thay đổi."
+     }
+    },
+    {
+     "id": "n3v284",
+     "word": "キャンセル",
+     "hanViet": "",
+     "kana": "きゃんせる",
+     "meaningVi": "hủy",
+     "example": {
+      "id": "n3e284",
+      "ja": "{予約|よやく}をキャンセルした。",
+      "vi": "Tôi đã hủy đặt chỗ."
+     }
+    },
+    {
+     "id": "n3v285",
+     "word": "サイン",
+     "hanViet": "",
+     "kana": "さいん",
+     "meaningVi": "chữ ký",
+     "example": {
+      "id": "n3e285",
+      "ja": "ここにサインしてください。",
+      "vi": "Xin ký vào đây."
+     }
+    },
+    {
+     "id": "n3v286",
+     "word": "スケジュール",
+     "hanViet": "",
+     "kana": "すけじゅーる",
+     "meaningVi": "lịch trình",
+     "example": {
+      "id": "n3e286",
+      "ja": "スケジュールを{確認|かくにん}する。",
+      "vi": "Kiểm tra lịch trình."
+     }
+    },
+    {
+     "id": "n3v287",
+     "word": "ストレス",
+     "hanViet": "",
+     "kana": "すとれす",
+     "meaningVi": "căng thẳng, stress",
+     "example": {
+      "id": "n3e287",
+      "ja": "{仕事|しごと}でストレスがたまる。",
+      "vi": "Công việc khiến stress tích tụ."
+     }
+    },
+    {
+     "id": "n3v288",
+     "word": "チャンス",
+     "hanViet": "",
+     "kana": "ちゃんす",
+     "meaningVi": "cơ hội",
+     "example": {
+      "id": "n3e288",
+      "ja": "これは{大|おお}きなチャンスだ。",
+      "vi": "Đây là cơ hội lớn."
+     }
+    },
+    {
+     "id": "n3v289",
+     "word": "トラブル",
+     "hanViet": "",
+     "kana": "とらぶる",
+     "meaningVi": "rắc rối, sự cố",
+     "example": {
+      "id": "n3e289",
+      "ja": "{機械|きかい}のトラブルで{遅|おく}れた。",
+      "vi": "Trễ vì sự cố máy móc."
+     }
+    },
+    {
+     "id": "n3v290",
+     "word": "ルール",
+     "hanViet": "",
+     "kana": "るーる",
+     "meaningVi": "quy tắc",
+     "example": {
+      "id": "n3e290",
+      "ja": "ルールを{守|まも}ってください。",
+      "vi": "Hãy tuân thủ quy tắc."
+     }
+    },
+    {
+     "id": "n3v291",
+     "word": "マナー",
+     "hanViet": "",
+     "kana": "まなー",
+     "meaningVi": "phép lịch sự",
+     "example": {
+      "id": "n3e291",
+      "ja": "{電車|でんしゃ}の{中|なか}のマナーを{守|まも}る。",
+      "vi": "Giữ phép lịch sự trên tàu."
+     }
+    },
+    {
+     "id": "n3v292",
+     "word": "メッセージ",
+     "hanViet": "",
+     "kana": "めっせーじ",
+     "meaningVi": "tin nhắn",
+     "example": {
+      "id": "n3e292",
+      "ja": "{友達|ともだち}にメッセージを{送|おく}った。",
+      "vi": "Tôi đã gửi tin nhắn cho bạn."
+     }
+    },
+    {
+     "id": "n3v293",
+     "word": "サービス",
+     "hanViet": "",
+     "kana": "さーびす",
+     "meaningVi": "dịch vụ; khuyến mãi",
+     "example": {
+      "id": "n3e293",
+      "ja": "この{店|みせ}はサービスがいい。",
+      "vi": "Quán này phục vụ tốt."
+     }
+    },
+    {
+     "id": "n3v294",
+     "word": "ポイント",
+     "hanViet": "",
+     "kana": "ぽいんと",
+     "meaningVi": "điểm (tích lũy); ý chính",
+     "example": {
+      "id": "n3e294",
+      "ja": "ポイントをためて{使|つか}う。",
+      "vi": "Tích điểm rồi dùng."
+     }
+    },
+    {
+     "id": "n3v295",
+     "word": "レベル",
+     "hanViet": "",
+     "kana": "れべる",
+     "meaningVi": "trình độ, cấp độ",
+     "example": {
+      "id": "n3e295",
+      "ja": "{自分|じぶん}のレベルに{合|あ}った{本|ほん}を{読|よ}む。",
+      "vi": "Đọc sách hợp trình độ của mình."
+     }
+    },
+    {
+     "id": "n3v296",
+     "word": "ミス",
+     "hanViet": "",
+     "kana": "みす",
+     "meaningVi": "lỗi, sai sót",
+     "example": {
+      "id": "n3e296",
+      "ja": "{同|おな}じミスをしないように。",
+      "vi": "Đừng mắc lại cùng một lỗi."
+     }
+    },
+    {
+     "id": "n3v297",
+     "word": "チェック",
+     "hanViet": "",
+     "kana": "ちぇっく",
+     "meaningVi": "kiểm tra",
+     "example": {
+      "id": "n3e297",
+      "ja": "{書類|しょるい}をチェックする。",
+      "vi": "Kiểm tra giấy tờ."
+     }
+    },
+    {
+     "id": "n3v298",
+     "word": "プラン",
+     "hanViet": "",
+     "kana": "ぷらん",
+     "meaningVi": "kế hoạch, gói",
+     "example": {
+      "id": "n3e298",
+      "ja": "{旅行|りょこう}のプランを{立|た}てる。",
+      "vi": "Lập kế hoạch du lịch."
+     }
+    },
+    {
+     "id": "n3v299",
+     "word": "テーマ",
+     "hanViet": "",
+     "kana": "てーま",
+     "meaningVi": "chủ đề",
+     "example": {
+      "id": "n3e299",
+      "ja": "レポートのテーマを{決|き}める。",
+      "vi": "Quyết định chủ đề báo cáo."
+     }
+    },
+    {
+     "id": "n3v300",
+     "word": "ボランティア",
+     "hanViet": "",
+     "kana": "ぼらんてぃあ",
+     "meaningVi": "tình nguyện",
+     "example": {
+      "id": "n3e300",
+      "ja": "{週末|しゅうまつ}はボランティアをしている。",
+      "vi": "Cuối tuần tôi làm tình nguyện."
+     }
+    }
+   ]
+  }
+ ]
+}

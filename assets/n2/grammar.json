@@ -1,0 +1,2679 @@
+{
+ "lessons": [
+  {
+   "lesson": 1,
+   "titleVi": "Thời điểm, cơ hội",
+   "points": [
+    {
+     "id": "n2g1-1",
+     "pattern": "Vる／Vた／Nの　{際|さい}（に）",
+     "meaningVi": "khi, lúc (trang trọng)",
+     "explanationVi": "Cách nói trang trọng của {時|とき}, hay dùng trong thông báo, hướng dẫn.",
+     "examples": [
+      {
+       "id": "n2g1-1-1",
+       "ja": "お{降|お}りの{際|さい}は、{足元|あしもと}にご{注意|ちゅうい}ください。",
+       "vi": "Khi xuống xe, xin quý khách chú ý dưới chân.",
+       "analysis": {
+        "parts": [
+         [
+          "お{降|お}りの{際|さい}は",
+          "khi xuống xe. お ＋ Vます ＋ の ＋ {際|さい}"
+         ],
+         [
+          "{足元|あしもと}に",
+          "dưới chân"
+         ],
+         [
+          "ご{注意|ちゅうい}ください",
+          "xin hãy chú ý. ご ＋ N ＋ ください (tôn kính)"
+         ]
+        ],
+        "note": "{際|さい} trang trọng hơn {時|とき}, không dùng trong hội thoại thân mật."
+       }
+      },
+      {
+       "id": "n2g1-1-2",
+       "ja": "{本|ほん}を{借|か}りる{際|さい}には、{学生証|がくせいしょう}が{必要|ひつよう}です。",
+       "vi": "Khi mượn sách cần có thẻ sinh viên."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-2",
+     "pattern": "Vる／N　に{際|さい}して",
+     "meaningVi": "nhân dịp, khi (bắt đầu việc trọng đại)",
+     "explanationVi": "Dùng cho dịp đặc biệt, quan trọng: {入学|にゅうがく}, {卒業|そつぎょう}, {出発|しゅっぱつ}, {開店|かいてん}…",
+     "examples": [
+      {
+       "id": "n2g1-2-1",
+       "ja": "{留学|りゅうがく}に{際|さい}して、{両親|りょうしん}が{色々|いろいろ}と{準備|じゅんび}してくれた。",
+       "vi": "Nhân dịp đi du học, bố mẹ đã chuẩn bị cho tôi đủ thứ.",
+       "analysis": {
+        "parts": [
+         [
+          "{留学|りゅうがく}に{際|さい}して",
+          "nhân dịp đi du học. N ＋ に{際|さい}して"
+         ],
+         [
+          "{両親|りょうしん}が",
+          "bố mẹ"
+         ],
+         [
+          "{色々|いろいろ}と{準備|じゅんび}してくれた",
+          "đã chuẩn bị đủ thứ cho tôi. Vて ＋ くれる"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g1-2-2",
+       "ja": "{開店|かいてん}に{際|さい}して、{記念品|きねんひん}を{配|くば}ります。",
+       "vi": "Nhân dịp khai trương, chúng tôi phát quà kỷ niệm."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-3",
+     "pattern": "Vる／N　にあたって",
+     "meaningVi": "khi, trước khi (bắt tay vào việc lớn)",
+     "explanationVi": "Gần nghĩa に{際|さい}して, nhấn mạnh sự chuẩn bị, quyết tâm khi bắt đầu việc quan trọng.",
+     "examples": [
+      {
+       "id": "n2g1-3-1",
+       "ja": "{新|あたら}しい{事業|じぎょう}を{始|はじ}めるにあたって、{市場|しじょう}を{調査|ちょうさ}した。",
+       "vi": "Trước khi bắt đầu dự án kinh doanh mới, chúng tôi đã khảo sát thị trường.",
+       "analysis": {
+        "parts": [
+         [
+          "{新|あたら}しい{事業|じぎょう}を",
+          "dự án kinh doanh mới"
+         ],
+         [
+          "{始|はじ}めるにあたって",
+          "khi bắt đầu. Vる ＋ にあたって"
+         ],
+         [
+          "{市場|しじょう}を{調査|ちょうさ}した",
+          "đã khảo sát thị trường"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g1-3-2",
+       "ja": "{卒業|そつぎょう}にあたって、{先生|せんせい}にお{礼|れい}の{手紙|てがみ}を{書|か}いた。",
+       "vi": "Nhân lúc tốt nghiệp, tôi đã viết thư cảm ơn thầy."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-4",
+     "pattern": "Vます　{次第|しだい}",
+     "meaningVi": "ngay sau khi… (sẽ)",
+     "explanationVi": "Ngay khi A xong thì làm B. Vế sau là ý chí, yêu cầu; không dùng cho quá khứ.",
+     "examples": [
+      {
+       "id": "n2g1-4-1",
+       "ja": "{結果|けっか}が{分|わ}かり{次第|しだい}、ご{連絡|れんらく}いたします。",
+       "vi": "Ngay khi có kết quả, tôi sẽ liên lạc ạ.",
+       "analysis": {
+        "parts": [
+         [
+          "{結果|けっか}が{分|わ}かり",
+          "kết quả được biết. Vます bỏ ます"
+         ],
+         [
+          "{次第|しだい}",
+          "ngay sau khi"
+         ],
+         [
+          "ご{連絡|れんらく}いたします",
+          "tôi xin liên lạc. Khiêm nhường ngữ"
+         ]
+        ],
+        "steps": [
+         "{分|わ}かります → {分|わ}かり ＋ {次第|しだい}"
+        ],
+        "note": "Không nói {雨|あめ}が{止|や}み{次第|しだい}、{出|で}かけた (quá khứ)."
+       }
+      },
+      {
+       "id": "n2g1-4-2",
+       "ja": "{準備|じゅんび}ができ{次第|しだい}、{出発|しゅっぱつ}しましょう。",
+       "vi": "Chuẩn bị xong là chúng ta xuất phát ngay."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-5",
+     "pattern": "Vて　{以来|いらい}",
+     "meaningVi": "kể từ khi…",
+     "explanationVi": "Từ một mốc trong quá khứ, trạng thái kéo dài đến nay.",
+     "examples": [
+      {
+       "id": "n2g1-5-1",
+       "ja": "{日本|にほん}に{来|き}て{以来|いらい}、{一度|いちど}も{国|くに}に{帰|かえ}っていない。",
+       "vi": "Kể từ khi đến Nhật, tôi chưa về nước lần nào.",
+       "analysis": {
+        "parts": [
+         [
+          "{日本|にほん}に{来|き}て{以来|いらい}",
+          "kể từ khi đến Nhật. Vて ＋ {以来|いらい}"
+         ],
+         [
+          "{一度|いちど}も",
+          "dù một lần"
+         ],
+         [
+          "{国|くに}に{帰|かえ}っていない",
+          "chưa về nước. Vている (phủ định): trạng thái"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g1-5-2",
+       "ja": "{入社|にゅうしゃ}{以来|いらい}、ずっと{営業|えいぎょう}を{担当|たんとう}している。",
+       "vi": "Từ khi vào công ty, tôi phụ trách kinh doanh suốt."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-6",
+     "pattern": "Vて　{初|はじ}めて",
+     "meaningVi": "phải đến khi… mới (nhận ra)",
+     "explanationVi": "Chỉ sau khi trải qua A thì mới nhận ra, hiểu được B.",
+     "examples": [
+      {
+       "id": "n2g1-6-1",
+       "ja": "{病気|びょうき}になって{初|はじ}めて、{健康|けんこう}のありがたさが{分|わ}かった。",
+       "vi": "Phải đến khi bị bệnh tôi mới hiểu sức khỏe quý giá thế nào.",
+       "analysis": {
+        "parts": [
+         [
+          "{病気|びょうき}になって",
+          "bị bệnh"
+         ],
+         [
+          "{初|はじ}めて",
+          "rồi mới (lần đầu)"
+         ],
+         [
+          "{健康|けんこう}のありがたさが",
+          "sự quý giá của sức khỏe"
+         ],
+         [
+          "{分|わ}かった",
+          "đã hiểu"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g1-6-2",
+       "ja": "{親|おや}になって{初|はじ}めて、{親|おや}の{気持|きも}ちが{分|わ}かる。",
+       "vi": "Phải làm cha mẹ rồi mới hiểu lòng cha mẹ."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-7",
+     "pattern": "N　をきっかけに（して）／を{機|き}に",
+     "meaningVi": "nhân cơ hội, từ việc… (bắt đầu thay đổi)",
+     "explanationVi": "Một sự kiện trở thành cơ hội, khởi đầu cho thay đổi. を{機|き}に trang trọng hơn.",
+     "examples": [
+      {
+       "id": "n2g1-7-1",
+       "ja": "{留学|りゅうがく}をきっかけに、{日本|にほん}の{文化|ぶんか}に{興味|きょうみ}を{持|も}つようになった。",
+       "vi": "Từ dịp du học, tôi bắt đầu quan tâm đến văn hóa Nhật.",
+       "analysis": {
+        "parts": [
+         [
+          "{留学|りゅうがく}をきっかけに",
+          "nhân dịp du học"
+         ],
+         [
+          "{日本|にほん}の{文化|ぶんか}に",
+          "đến văn hóa Nhật"
+         ],
+         [
+          "{興味|きょうみ}を{持|も}つようになった",
+          "đã bắt đầu có hứng thú. Vる ＋ ようになる"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g1-7-2",
+       "ja": "{結婚|けっこん}を{機|き}に、{会社|かいしゃ}を{辞|や}めた。",
+       "vi": "Nhân dịp kết hôn, tôi đã nghỉ việc."
+      }
+     ]
+    },
+    {
+     "id": "n2g1-8",
+     "pattern": "Vた　ところ",
+     "meaningVi": "khi (thử) làm… thì (phát hiện)",
+     "explanationVi": "Làm A thì phát hiện kết quả B (thường bất ngờ). Vế sau ở quá khứ.",
+     "examples": [
+      {
+       "id": "n2g1-8-1",
+       "ja": "{店|みせ}に{問|と}い{合|あ}わせたところ、もう{売|う}り{切|き}れだった。",
+       "vi": "Khi tôi hỏi cửa hàng thì đã bán hết rồi.",
+       "analysis": {
+        "parts": [
+         [
+          "{店|みせ}に",
+          "cửa hàng"
+         ],
+         [
+          "{問|と}い{合|あ}わせた",
+          "đã hỏi. {問|と}い{合|あ}わせる ＋ た"
+         ],
+         [
+          "ところ",
+          "thì (kết quả)"
+         ],
+         [
+          "もう{売|う}り{切|き}れだった",
+          "đã bán hết rồi"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g1-8-2",
+       "ja": "{先生|せんせい}に{相談|そうだん}したところ、{快|こころよ}く{引|ひ}き{受|う}けてくれた。",
+       "vi": "Khi tôi bàn với thầy thì thầy vui vẻ nhận lời."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 2,
+   "titleVi": "Nguyên nhân, lý do",
+   "points": [
+    {
+     "id": "n2g2-1",
+     "pattern": "Vる／Vた／Aい／Aな／Nの　あまり",
+     "meaningVi": "vì quá…",
+     "explanationVi": "Mức độ quá cao dẫn đến kết quả không bình thường, thường là xấu.",
+     "examples": [
+      {
+       "id": "n2g2-1-1",
+       "ja": "{緊張|きんちょう}のあまり、{声|こえ}が{出|で}なくなった。",
+       "vi": "Vì quá căng thẳng, tôi không nói nên lời.",
+       "analysis": {
+        "parts": [
+         [
+          "{緊張|きんちょう}のあまり",
+          "vì quá căng thẳng. Nの ＋ あまり"
+         ],
+         [
+          "{声|こえ}が{出|で}なくなった",
+          "không phát ra tiếng nữa. Vない → なく ＋ なる"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g2-1-2",
+       "ja": "{子|こ}どもを{心配|しんぱい}するあまり、{眠|ねむ}れなかった。",
+       "vi": "Vì quá lo cho con, tôi không ngủ được."
+      }
+     ]
+    },
+    {
+     "id": "n2g2-2",
+     "pattern": "Thể thông thường　だけに",
+     "meaningVi": "chính vì… nên (càng)…",
+     "explanationVi": "Chính vì có lý do A nên kết quả B càng đặc biệt, tương xứng hoặc trái ngược đáng tiếc.",
+     "examples": [
+      {
+       "id": "n2g2-2-1",
+       "ja": "{一生懸命|いっしょうけんめい}{練習|れんしゅう}しただけに、{負|ま}けて{本当|ほんとう}に{悔|くや}しい。",
+       "vi": "Chính vì đã luyện tập hết sức nên thua thật sự rất cay cú.",
+       "analysis": {
+        "parts": [
+         [
+          "{一生懸命|いっしょうけんめい}{練習|れんしゅう}した",
+          "đã luyện tập hết sức"
+         ],
+         [
+          "だけに",
+          "chính vì vậy nên càng"
+         ],
+         [
+          "{負|ま}けて{本当|ほんとう}に{悔|くや}しい",
+          "thua nên thật sự tức"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g2-2-2",
+       "ja": "{有名|ゆうめい}なレストランだけに、{料理|りょうり}はさすがにおいしい。",
+       "vi": "Đúng là nhà hàng nổi tiếng nên món ăn quả nhiên ngon."
+      }
+     ]
+    },
+    {
+     "id": "n2g2-3",
+     "pattern": "Thể thông thường　ばかりに",
+     "meaningVi": "chỉ vì… mà (kết quả xấu)",
+     "explanationVi": "Chỉ vì một nguyên nhân nhỏ mà dẫn đến kết quả xấu, kèm hối tiếc.",
+     "examples": [
+      {
+       "id": "n2g2-3-1",
+       "ja": "{一言|ひとこと}{余計|よけい}なことを{言|い}ったばかりに、{彼女|かのじょ}を{怒|おこ}らせてしまった。",
+       "vi": "Chỉ vì nói thừa một câu mà tôi đã làm cô ấy giận.",
+       "analysis": {
+        "parts": [
+         [
+          "{一言|ひとこと}{余計|よけい}なことを{言|い}った",
+          "đã nói thừa một câu"
+         ],
+         [
+          "ばかりに",
+          "chỉ vì"
+         ],
+         [
+          "{彼女|かのじょ}を{怒|おこ}らせてしまった",
+          "lỡ làm cô ấy giận. {怒|おこ}る → {怒|おこ}らせる (sai khiến)"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g2-3-2",
+       "ja": "パスポートを{忘|わす}れたばかりに、{飛行機|ひこうき}に{乗|の}れなかった。",
+       "vi": "Chỉ vì quên hộ chiếu mà tôi không lên được máy bay."
+      }
+     ]
+    },
+    {
+     "id": "n2g2-4",
+     "pattern": "Thể thông thường　からこそ",
+     "meaningVi": "chính vì…",
+     "explanationVi": "Nhấn mạnh lý do: chính vì A (chứ không phải gì khác).",
+     "examples": [
+      {
+       "id": "n2g2-4-1",
+       "ja": "{家族|かぞく}が{大切|たいせつ}だからこそ、{厳|きび}しいことも{言|い}うのだ。",
+       "vi": "Chính vì gia đình quan trọng nên tôi mới nói cả những điều nghiêm khắc.",
+       "analysis": {
+        "parts": [
+         [
+          "{家族|かぞく}が{大切|たいせつ}だ",
+          "gia đình quan trọng"
+         ],
+         [
+          "からこそ",
+          "chính vì"
+         ],
+         [
+          "{厳|きび}しいことも{言|い}うのだ",
+          "mới nói cả điều nghiêm khắc. のだ: giải thích"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g2-4-2",
+       "ja": "{失敗|しっぱい}したからこそ、{学|まな}べたことがある。",
+       "vi": "Chính vì thất bại nên mới học được điều quý."
+      }
+     ]
+    },
+    {
+     "id": "n2g2-5",
+     "pattern": "Thể thông thường　{以上|いじょう}（は）／からには",
+     "meaningVi": "một khi đã… thì (phải)…",
+     "explanationVi": "Đã ở tình huống A thì đương nhiên phải B. Vế sau: quyết tâm, nghĩa vụ, phán đoán.",
+     "examples": [
+      {
+       "id": "n2g2-5-1",
+       "ja": "{約束|やくそく}した{以上|いじょう}、{守|まも}らなければならない。",
+       "vi": "Một khi đã hứa thì phải giữ lời.",
+       "analysis": {
+        "parts": [
+         [
+          "{約束|やくそく}した",
+          "đã hứa"
+         ],
+         [
+          "{以上|いじょう}",
+          "một khi đã"
+         ],
+         [
+          "{守|まも}らなければならない",
+          "phải giữ"
+         ]
+        ],
+        "note": "からには gần nghĩa: やるからには、{最後|さいご}までやる."
+       }
+      },
+      {
+       "id": "n2g2-5-2",
+       "ja": "{試合|しあい}に{出|で}るからには、{優勝|ゆうしょう}を{目指|めざ}したい。",
+       "vi": "Đã tham gia trận đấu thì tôi muốn nhắm đến chức vô địch."
+      }
+     ]
+    },
+    {
+     "id": "n2g2-6",
+     "pattern": "Thể thông thường　ことだし",
+     "meaningVi": "vì… nữa (nên thôi thì)",
+     "explanationVi": "Nêu một lý do nhẹ nhàng (trong nhiều lý do) để đưa ra quyết định, rủ rê.",
+     "examples": [
+      {
+       "id": "n2g2-6-1",
+       "ja": "{雨|あめ}も{止|や}んだことだし、{散歩|さんぽ}に{行|い}こうか。",
+       "vi": "Mưa cũng tạnh rồi, đi dạo chút nhé.",
+       "analysis": {
+        "parts": [
+         [
+          "{雨|あめ}も{止|や}んだ",
+          "mưa cũng đã tạnh"
+         ],
+         [
+          "ことだし",
+          "vì… nữa"
+         ],
+         [
+          "{散歩|さんぽ}に{行|い}こうか",
+          "đi dạo nhé. Vよう: rủ rê"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g2-6-2",
+       "ja": "みんな{揃|そろ}ったことだし、そろそろ{始|はじ}めましょう。",
+       "vi": "Mọi người đã đủ rồi, ta bắt đầu thôi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 3,
+   "titleVi": "Điều kiện, giả định",
+   "points": [
+    {
+     "id": "n2g3-1",
+     "pattern": "Vない　ことには",
+     "meaningVi": "nếu không… thì không (thể)…",
+     "explanationVi": "Phải làm A thì mới có B. Vế sau mang nghĩa phủ định.",
+     "examples": [
+      {
+       "id": "n2g3-1-1",
+       "ja": "{実際|じっさい}に{使|つか}ってみないことには、{良|よ}いかどうか{分|わ}からない。",
+       "vi": "Nếu không thử dùng thực tế thì không biết có tốt hay không.",
+       "analysis": {
+        "parts": [
+         [
+          "{実際|じっさい}に{使|つか}ってみない",
+          "không thử dùng thực tế. Vて ＋ みる → phủ định"
+         ],
+         [
+          "ことには",
+          "nếu không thì"
+         ],
+         [
+          "{良|よ}いかどうか{分|わ}からない",
+          "không biết có tốt hay không"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g3-1-2",
+       "ja": "{社長|しゃちょう}の{許可|きょか}がないことには、{何|なに}も{決|き}められない。",
+       "vi": "Không có phép của giám đốc thì không quyết được gì."
+      }
+     ]
+    },
+    {
+     "id": "n2g3-2",
+     "pattern": "Vる（{可能形|かのうけい}）　ものなら",
+     "meaningVi": "nếu có thể… thì (muốn) lắm",
+     "explanationVi": "Giả định điều khó thực hiện. Vよう ＋ ものなら: nếu lỡ làm… thì (hậu quả xấu).",
+     "examples": [
+      {
+       "id": "n2g3-2-1",
+       "ja": "{戻|もど}れるものなら、{学生時代|がくせいじだい}に{戻|もど}りたい。",
+       "vi": "Nếu có thể quay lại thì tôi muốn trở về thời sinh viên.",
+       "analysis": {
+        "parts": [
+         [
+          "{戻|もど}れる",
+          "có thể quay lại. {戻|もど}る → {戻|もど}れる (khả năng)"
+         ],
+         [
+          "ものなら",
+          "nếu có thể"
+         ],
+         [
+          "{学生時代|がくせいじだい}に{戻|もど}りたい",
+          "muốn trở về thời sinh viên"
+         ]
+        ],
+        "note": "{遅刻|ちこく}しようものなら、すごく{叱|しか}られる: nếu lỡ đi muộn thì bị mắng to."
+       }
+      },
+      {
+       "id": "n2g3-2-2",
+       "ja": "{彼|かれ}に{逆|さか}らおうものなら、{大変|たいへん}なことになる。",
+       "vi": "Nếu lỡ cãi lại anh ta thì sẽ rắc rối to."
+      }
+     ]
+    },
+    {
+     "id": "n2g3-3",
+     "pattern": "Thể thông thường　としても",
+     "meaningVi": "cho dù (giả sử)… thì cũng…",
+     "explanationVi": "Giả định A xảy ra thì kết quả vẫn không như mong đợi.",
+     "examples": [
+      {
+       "id": "n2g3-3-1",
+       "ja": "{今|いま}から{急|いそ}いだとしても、{間|ま}に{合|あ}わないだろう。",
+       "vi": "Cho dù bây giờ có vội thì chắc cũng không kịp.",
+       "analysis": {
+        "parts": [
+         [
+          "{今|いま}から{急|いそ}いだ",
+          "bây giờ vội. Vた"
+         ],
+         [
+          "としても",
+          "cho dù"
+         ],
+         [
+          "{間|ま}に{合|あ}わないだろう",
+          "chắc không kịp"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g3-3-2",
+       "ja": "{高|たか}いとしても、{必要|ひつよう}なものは{買|か}う。",
+       "vi": "Dù có đắt, thứ cần thì vẫn mua."
+      }
+     ]
+    },
+    {
+     "id": "n2g3-4",
+     "pattern": "Vた　ところで",
+     "meaningVi": "dù có… thì cũng (vô ích)",
+     "explanationVi": "Dù làm A thì cũng không mang lại kết quả, vô ích. Vế sau là đánh giá tiêu cực.",
+     "examples": [
+      {
+       "id": "n2g3-4-1",
+       "ja": "{今|いま}さら{謝|あやま}ったところで、{許|ゆる}してもらえないだろう。",
+       "vi": "Giờ có xin lỗi thì cũng chẳng được tha thứ đâu.",
+       "analysis": {
+        "parts": [
+         [
+          "{今|いま}さら",
+          "đến giờ này"
+         ],
+         [
+          "{謝|あやま}ったところで",
+          "dù có xin lỗi"
+         ],
+         [
+          "{許|ゆる}してもらえないだろう",
+          "chắc không được tha thứ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g3-4-2",
+       "ja": "いくら{考|かんが}えたところで、{答|こた}えは{出|で}ない。",
+       "vi": "Nghĩ bao nhiêu cũng không ra câu trả lời."
+      }
+     ]
+    },
+    {
+     "id": "n2g3-5",
+     "pattern": "Vる／Vている／Nの　{限|かぎ}り",
+     "meaningVi": "chừng nào còn…; trong phạm vi…",
+     "explanationVi": "Trong suốt khi điều kiện A còn duy trì thì B. Vない{限|かぎ}り: chừng nào chưa… thì (không).",
+     "examples": [
+      {
+       "id": "n2g3-5-1",
+       "ja": "{体|からだ}が{元気|げんき}な{限|かぎ}り、{働|はたら}き{続|つづ}けたい。",
+       "vi": "Chừng nào cơ thể còn khỏe, tôi muốn tiếp tục làm việc.",
+       "analysis": {
+        "parts": [
+         [
+          "{体|からだ}が{元気|げんき}な",
+          "cơ thể khỏe. Aな ＋ な"
+         ],
+         [
+          "{限|かぎ}り",
+          "chừng nào còn"
+         ],
+         [
+          "{働|はたら}き{続|つづ}けたい",
+          "muốn tiếp tục làm việc. Vます ＋ {続|つづ}ける"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g3-5-2",
+       "ja": "{練習|れんしゅう}しない{限|かぎ}り、{上手|じょうず}にはならない。",
+       "vi": "Chừng nào không luyện tập thì không giỏi lên được."
+      }
+     ]
+    },
+    {
+     "id": "n2g3-6",
+     "pattern": "N　{次第|しだい}で／{次第|しだい}だ",
+     "meaningVi": "tùy vào…",
+     "explanationVi": "Kết quả được quyết định bởi N.",
+     "examples": [
+      {
+       "id": "n2g3-6-1",
+       "ja": "{合格|ごうかく}できるかどうかは、{努力|どりょく}{次第|しだい}だ。",
+       "vi": "Có đỗ hay không là tùy vào nỗ lực.",
+       "analysis": {
+        "parts": [
+         [
+          "{合格|ごうかく}できるかどうかは",
+          "có đỗ được hay không thì"
+         ],
+         [
+          "{努力|どりょく}{次第|しだい}だ",
+          "tùy vào nỗ lực. N ＋ {次第|しだい}だ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g3-6-2",
+       "ja": "{天気|てんき}{次第|しだい}で、{予定|よてい}を{変|か}えるかもしれない。",
+       "vi": "Tùy thời tiết, có thể chúng tôi sẽ đổi lịch."
+      }
+     ]
+    },
+    {
+     "id": "n2g3-7",
+     "pattern": "N　を{抜|ぬ}きにしては",
+     "meaningVi": "nếu bỏ qua… thì không thể",
+     "explanationVi": "Không thể nói đến B nếu không có A. Nを{抜|ぬ}きにして: bỏ qua N.",
+     "examples": [
+      {
+       "id": "n2g3-7-1",
+       "ja": "{彼|かれ}の{協力|きょうりょく}を{抜|ぬ}きにしては、この{成功|せいこう}はなかった。",
+       "vi": "Nếu không có sự hợp tác của anh ấy thì đã không có thành công này.",
+       "analysis": {
+        "parts": [
+         [
+          "{彼|かれ}の{協力|きょうりょく}を",
+          "sự hợp tác của anh ấy"
+         ],
+         [
+          "{抜|ぬ}きにしては",
+          "nếu bỏ qua thì"
+         ],
+         [
+          "この{成功|せいこう}はなかった",
+          "đã không có thành công này"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g3-7-2",
+       "ja": "{冗談|じょうだん}は{抜|ぬ}きにして、{真剣|しんけん}に{話|はな}そう。",
+       "vi": "Bỏ đùa sang một bên, nói chuyện nghiêm túc nào."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 4,
+   "titleVi": "Đối lập, nhượng bộ",
+   "points": [
+    {
+     "id": "n2g4-1",
+     "pattern": "Thể thông thường　ものの",
+     "meaningVi": "tuy… nhưng",
+     "explanationVi": "Thừa nhận A nhưng kết quả B không như mong đợi. Văn viết.",
+     "examples": [
+      {
+       "id": "n2g4-1-1",
+       "ja": "{免許|めんきょ}は{取|と}ったものの、{一度|いちど}も{運転|うんてん}していない。",
+       "vi": "Tuy đã lấy bằng lái nhưng tôi chưa lái lần nào.",
+       "analysis": {
+        "parts": [
+         [
+          "{免許|めんきょ}は{取|と}った",
+          "đã lấy bằng"
+         ],
+         [
+          "ものの",
+          "tuy… nhưng"
+         ],
+         [
+          "{一度|いちど}も{運転|うんてん}していない",
+          "chưa lái lần nào"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g4-1-2",
+       "ja": "{留学|りゅうがく}したいものの、お{金|かね}がない。",
+       "vi": "Tuy muốn du học nhưng không có tiền."
+      }
+     ]
+    },
+    {
+     "id": "n2g4-2",
+     "pattern": "Thể thông thường／N　にもかかわらず",
+     "meaningVi": "mặc dù, bất chấp",
+     "explanationVi": "Văn viết. Dù có A nhưng vẫn B, mang sắc thái ngạc nhiên hoặc khen chê.",
+     "examples": [
+      {
+       "id": "n2g4-2-1",
+       "ja": "{雨|あめ}にもかかわらず、{大勢|おおぜい}の{人|ひと}が{集|あつ}まった。",
+       "vi": "Mặc dù trời mưa nhưng rất đông người đã tụ tập.",
+       "analysis": {
+        "parts": [
+         [
+          "{雨|あめ}にもかかわらず",
+          "mặc dù mưa"
+         ],
+         [
+          "{大勢|おおぜい}の{人|ひと}が",
+          "rất đông người"
+         ],
+         [
+          "{集|あつ}まった",
+          "đã tụ tập"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g4-2-2",
+       "ja": "{注意|ちゅうい}したにもかかわらず、{同|おな}じミスを{繰|く}り{返|かえ}した。",
+       "vi": "Mặc dù đã nhắc nhưng lại lặp lại cùng một lỗi."
+      }
+     ]
+    },
+    {
+     "id": "n2g4-3",
+     "pattern": "Thể thông thường　からといって",
+     "meaningVi": "không phải cứ vì… mà…",
+     "explanationVi": "Chỉ vì lý do A thì chưa chắc B. Vế sau thường là phủ định một phần (とは{限|かぎ}らない, わけではない).",
+     "examples": [
+      {
+       "id": "n2g4-3-1",
+       "ja": "{高|たか}いからといって、{品質|ひんしつ}がいいとは{限|かぎ}らない。",
+       "vi": "Không phải cứ đắt là chất lượng tốt.",
+       "analysis": {
+        "parts": [
+         [
+          "{高|たか}いからといって",
+          "dù là vì đắt"
+         ],
+         [
+          "{品質|ひんしつ}がいい",
+          "chất lượng tốt"
+         ],
+         [
+          "とは{限|かぎ}らない",
+          "chưa chắc là"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g4-3-2",
+       "ja": "{忙|いそが}しいからといって、{食事|しょくじ}を{抜|ぬ}くのはよくない。",
+       "vi": "Dù bận cũng không nên bỏ bữa."
+      }
+     ]
+    },
+    {
+     "id": "n2g4-4",
+     "pattern": "Thể thông thường　といっても",
+     "meaningVi": "nói là… nhưng thật ra",
+     "explanationVi": "Điều chỉnh lại kỳ vọng: thực tế không nhiều, không lớn như lời nói.",
+     "examples": [
+      {
+       "id": "n2g4-4-1",
+       "ja": "{料理|りょうり}ができるといっても、{簡単|かんたん}なものしか{作|つく}れません。",
+       "vi": "Nói là biết nấu ăn nhưng tôi chỉ nấu được món đơn giản.",
+       "analysis": {
+        "parts": [
+         [
+          "{料理|りょうり}ができる",
+          "biết nấu ăn"
+         ],
+         [
+          "といっても",
+          "nói vậy nhưng"
+         ],
+         [
+          "{簡単|かんたん}なものしか{作|つく}れません",
+          "chỉ nấu được món đơn giản"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g4-4-2",
+       "ja": "{休|やす}みといっても、{二日|ふつか}だけです。",
+       "vi": "Nói là nghỉ, nhưng chỉ có hai ngày."
+      }
+     ]
+    },
+    {
+     "id": "n2g4-5",
+     "pattern": "Vます　つつ（も）",
+     "meaningVi": "tuy (biết)… nhưng; vừa… vừa",
+     "explanationVi": "つつも: tuy… nhưng (≈ ながらも), văn viết. つつ: vừa làm A vừa B. つつある: đang dần.",
+     "examples": [
+      {
+       "id": "n2g4-5-1",
+       "ja": "{体|からだ}に{悪|わる}いと{知|し}りつつも、たばこがやめられない。",
+       "vi": "Dù biết có hại cho sức khỏe nhưng tôi vẫn không bỏ được thuốc lá.",
+       "analysis": {
+        "parts": [
+         [
+          "{体|からだ}に{悪|わる}いと",
+          "rằng có hại cho cơ thể"
+         ],
+         [
+          "{知|し}りつつも",
+          "dù biết. Vます ＋ つつも"
+         ],
+         [
+          "たばこがやめられない",
+          "không bỏ được thuốc lá"
+         ]
+        ],
+        "steps": [
+         "{知|し}ります → {知|し}り ＋ つつも"
+        ]
+       }
+      },
+      {
+       "id": "n2g4-5-2",
+       "ja": "{景気|けいき}は{回復|かいふく}しつつある。",
+       "vi": "Nền kinh tế đang dần phục hồi."
+      }
+     ]
+    },
+    {
+     "id": "n2g4-6",
+     "pattern": "Thể thông thường／N　にしても／にせよ／にしろ",
+     "meaningVi": "cho dù… (đi nữa) thì",
+     "explanationVi": "Dù là trường hợp A thì cũng… Hai vế đối nhau: AにしろBにしろ (dù A hay B).",
+     "examples": [
+      {
+       "id": "n2g4-6-1",
+       "ja": "{冗談|じょうだん}にしても、そんなことを{言|い}ってはいけない。",
+       "vi": "Dù là đùa thì cũng không được nói những điều như vậy.",
+       "analysis": {
+        "parts": [
+         [
+          "{冗談|じょうだん}にしても",
+          "dù là đùa"
+         ],
+         [
+          "そんなことを",
+          "điều như thế"
+         ],
+         [
+          "{言|い}ってはいけない",
+          "không được nói"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g4-6-2",
+       "ja": "{行|い}くにせよ{行|い}かないにせよ、{早|はや}く{連絡|れんらく}してください。",
+       "vi": "Dù đi hay không đi thì cũng hãy liên lạc sớm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 5,
+   "titleVi": "Khả năng, suy đoán",
+   "points": [
+    {
+     "id": "n2g5-1",
+     "pattern": "Vます　かねない",
+     "meaningVi": "có thể sẽ (gây hậu quả xấu)",
+     "explanationVi": "Có khả năng dẫn đến điều xấu. Dù có dạng phủ định nhưng nghĩa là khẳng định.",
+     "examples": [
+      {
+       "id": "n2g5-1-1",
+       "ja": "そんなに{無理|むり}をしたら、{体|からだ}を{壊|こわ}しかねない。",
+       "vi": "Cố quá sức như vậy thì có thể hỏng sức khỏe đấy.",
+       "analysis": {
+        "parts": [
+         [
+          "そんなに{無理|むり}をしたら",
+          "nếu cố quá sức như vậy"
+         ],
+         [
+          "{体|からだ}を{壊|こわ}し",
+          "làm hỏng cơ thể. Vます bỏ ます"
+         ],
+         [
+          "かねない",
+          "có thể sẽ (xấu)"
+         ]
+        ],
+        "steps": [
+         "{壊|こわ}します → {壊|こわ}し ＋ かねない"
+        ]
+       }
+      },
+      {
+       "id": "n2g5-1-2",
+       "ja": "{一言|ひとこと}の{失言|しつげん}が{大|おお}きな{問題|もんだい}になりかねない。",
+       "vi": "Một câu lỡ lời có thể trở thành vấn đề lớn."
+      }
+     ]
+    },
+    {
+     "id": "n2g5-2",
+     "pattern": "Vます　かねる",
+     "meaningVi": "khó mà, không thể (lịch sự)",
+     "explanationVi": "Từ chối khéo: về lý do nào đó nên không thể làm. Hay dùng trong kinh doanh.",
+     "examples": [
+      {
+       "id": "n2g5-2-1",
+       "ja": "その{件|けん}については、お{答|こた}えしかねます。",
+       "vi": "Về việc đó, chúng tôi khó có thể trả lời.",
+       "analysis": {
+        "parts": [
+         [
+          "その{件|けん}については",
+          "về việc đó"
+         ],
+         [
+          "お{答|こた}えし",
+          "trả lời. お ＋ Vます ＋ する (khiêm nhường)"
+         ],
+         [
+          "かねます",
+          "khó mà (từ chối lịch sự)"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g5-2-2",
+       "ja": "{申|もう}し{訳|わけ}ございませんが、ご{希望|きぼう}には{応|おう}じかねます。",
+       "vi": "Rất xin lỗi nhưng chúng tôi khó đáp ứng yêu cầu của quý khách."
+      }
+     ]
+    },
+    {
+     "id": "n2g5-3",
+     "pattern": "Vます　{得|う}る／{得|え}ない",
+     "meaningVi": "có thể…／không thể…",
+     "explanationVi": "Khả năng xảy ra (không phải năng lực). {得|う}る đọc うる hoặc える; phủ định chỉ đọc えない.",
+     "examples": [
+      {
+       "id": "n2g5-3-1",
+       "ja": "{地震|じしん}はいつでも{起|お}こり{得|う}る。",
+       "vi": "Động đất có thể xảy ra bất cứ lúc nào.",
+       "analysis": {
+        "parts": [
+         [
+          "{地震|じしん}は",
+          "động đất"
+         ],
+         [
+          "いつでも",
+          "bất cứ lúc nào"
+         ],
+         [
+          "{起|お}こり{得|う}る",
+          "có thể xảy ra. Vます ＋ {得|う}る"
+         ]
+        ],
+        "note": "Phủ định: あり{得|う}ない (không thể có)."
+       }
+      },
+      {
+       "id": "n2g5-3-2",
+       "ja": "そんなことはあり{得|え}ない。",
+       "vi": "Chuyện như thế là không thể có."
+      }
+     ]
+    },
+    {
+     "id": "n2g5-4",
+     "pattern": "Vる　っこない",
+     "meaningVi": "không đời nào…",
+     "explanationVi": "Phủ định mạnh khả năng, văn nói thân mật. ≈ わけがない.",
+     "examples": [
+      {
+       "id": "n2g5-4-1",
+       "ja": "こんな{難|むずか}しい{問題|もんだい}、{子|こ}どもに{分|わ}かりっこない。",
+       "vi": "Bài khó thế này trẻ con không đời nào hiểu được.",
+       "analysis": {
+        "parts": [
+         [
+          "こんな{難|むずか}しい{問題|もんだい}",
+          "bài khó thế này"
+         ],
+         [
+          "{子|こ}どもに",
+          "với trẻ con"
+         ],
+         [
+          "{分|わ}かりっこない",
+          "không đời nào hiểu. Vます ＋ っこない"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g5-4-2",
+       "ja": "{一日|いちにち}で{終|お}わりっこないよ。",
+       "vi": "Không đời nào xong trong một ngày đâu."
+      }
+     ]
+    },
+    {
+     "id": "n2g5-5",
+     "pattern": "Vる　ようがない",
+     "meaningVi": "không có cách nào để…",
+     "explanationVi": "Muốn làm nhưng không có phương pháp, cách thức.",
+     "examples": [
+      {
+       "id": "n2g5-5-1",
+       "ja": "{連絡先|れんらくさき}が{分|わ}からないので、{連絡|れんらく}のしようがない。",
+       "vi": "Vì không biết thông tin liên lạc nên không có cách nào liên lạc.",
+       "analysis": {
+        "parts": [
+         [
+          "{連絡先|れんらくさき}が{分|わ}からないので",
+          "vì không biết thông tin liên lạc"
+         ],
+         [
+          "{連絡|れんらく}のしようがない",
+          "không có cách liên lạc. N ＋ の ＋ しようがない"
+         ]
+        ],
+        "steps": [
+         "する → しよう (Vます bỏ ます: し ＋ よう)"
+        ]
+       }
+      },
+      {
+       "id": "n2g5-5-2",
+       "ja": "ここまで{壊|こわ}れたら、{直|なお}しようがない。",
+       "vi": "Hỏng đến mức này thì không có cách nào sửa."
+      }
+     ]
+    },
+    {
+     "id": "n2g5-6",
+     "pattern": "Thể thông thường　に{相違|そうい}ない",
+     "meaningVi": "chắc chắn là (văn viết)",
+     "explanationVi": "Văn viết của に{違|ちが}いない.",
+     "examples": [
+      {
+       "id": "n2g5-6-1",
+       "ja": "これは{彼|かれ}の{仕業|しわざ}に{相違|そうい}ない。",
+       "vi": "Đây chắc chắn là việc làm của hắn.",
+       "analysis": {
+        "parts": [
+         [
+          "これは",
+          "cái này"
+         ],
+         [
+          "{彼|かれ}の{仕業|しわざ}",
+          "việc làm của hắn"
+         ],
+         [
+          "に{相違|そうい}ない",
+          "chắc chắn là"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g5-6-2",
+       "ja": "{犯人|はんにん}は{内部|ないぶ}の{人間|にんげん}に{相違|そうい}ない。",
+       "vi": "Thủ phạm chắc chắn là người nội bộ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 6,
+   "titleVi": "Phạm vi, bổ sung",
+   "points": [
+    {
+     "id": "n2g6-1",
+     "pattern": "N　に{限|かぎ}らず",
+     "meaningVi": "không chỉ… (mà cả)",
+     "explanationVi": "Không giới hạn ở N, mà phạm vi rộng hơn.",
+     "examples": [
+      {
+       "id": "n2g6-1-1",
+       "ja": "この{歌|うた}は{若者|わかもの}に{限|かぎ}らず、{大人|おとな}にも{人気|にんき}がある。",
+       "vi": "Bài hát này không chỉ giới trẻ mà cả người lớn cũng thích.",
+       "analysis": {
+        "parts": [
+         [
+          "この{歌|うた}は",
+          "bài hát này"
+         ],
+         [
+          "{若者|わかもの}に{限|かぎ}らず",
+          "không chỉ giới trẻ"
+         ],
+         [
+          "{大人|おとな}にも{人気|にんき}がある",
+          "cả người lớn cũng yêu thích"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g6-1-2",
+       "ja": "{日本|にほん}に{限|かぎ}らず、{多|おお}くの{国|くに}で{高齢化|こうれいか}が{進|すす}んでいる。",
+       "vi": "Không chỉ Nhật mà ở nhiều nước, già hóa dân số đang tiến triển."
+      }
+     ]
+    },
+    {
+     "id": "n2g6-2",
+     "pattern": "N　に{限|かぎ}って",
+     "meaningVi": "riêng…, đúng lúc… thì lại",
+     "explanationVi": "Riêng trường hợp N thì đặc biệt (thường là điều xấu bất ngờ, hoặc tin tưởng: うちの{子|こ}に{限|かぎ}って).",
+     "examples": [
+      {
+       "id": "n2g6-2-1",
+       "ja": "{急|いそ}いでいる{時|とき}に{限|かぎ}って、{電車|でんしゃ}が{遅|おく}れる。",
+       "vi": "Đúng lúc đang vội thì tàu lại trễ.",
+       "analysis": {
+        "parts": [
+         [
+          "{急|いそ}いでいる{時|とき}に",
+          "lúc đang vội"
+         ],
+         [
+          "{限|かぎ}って",
+          "đúng lúc đó thì lại"
+         ],
+         [
+          "{電車|でんしゃ}が{遅|おく}れる",
+          "tàu trễ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g6-2-2",
+       "ja": "うちの{子|こ}に{限|かぎ}って、そんなことはしない。",
+       "vi": "Riêng con tôi thì không làm chuyện như thế đâu."
+      }
+     ]
+    },
+    {
+     "id": "n2g6-3",
+     "pattern": "N　はもとより／はもちろん",
+     "meaningVi": "… thì đương nhiên rồi, (cả)… cũng",
+     "explanationVi": "N là đương nhiên, ngoài ra còn mở rộng. はもとより trang trọng hơn.",
+     "examples": [
+      {
+       "id": "n2g6-3-1",
+       "ja": "この{店|みせ}は{味|あじ}はもとより、{雰囲気|ふんいき}も{素晴|すば}らしい。",
+       "vi": "Quán này vị ngon thì khỏi nói, không khí cũng tuyệt vời.",
+       "analysis": {
+        "parts": [
+         [
+          "この{店|みせ}は",
+          "quán này"
+         ],
+         [
+          "{味|あじ}はもとより",
+          "vị thì đương nhiên rồi"
+         ],
+         [
+          "{雰囲気|ふんいき}も{素晴|すば}らしい",
+          "không khí cũng tuyệt vời"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g6-3-2",
+       "ja": "{英語|えいご}はもちろん、{中国語|ちゅうごくご}も{話|はな}せる。",
+       "vi": "Tiếng Anh thì đương nhiên rồi, tôi còn nói được cả tiếng Trung."
+      }
+     ]
+    },
+    {
+     "id": "n2g6-4",
+     "pattern": "Thể thông thường　ばかりか／ばかりでなく",
+     "meaningVi": "không những… mà còn",
+     "explanationVi": "Bổ sung thêm điều mức độ cao hơn, thường bất ngờ.",
+     "examples": [
+      {
+       "id": "n2g6-4-1",
+       "ja": "{彼|かれ}は{遅刻|ちこく}したばかりか、{宿題|しゅくだい}も{忘|わす}れた。",
+       "vi": "Cậu ta không những đến muộn mà còn quên bài tập.",
+       "analysis": {
+        "parts": [
+         [
+          "{彼|かれ}は",
+          "cậu ta"
+         ],
+         [
+          "{遅刻|ちこく}したばかりか",
+          "không những đến muộn"
+         ],
+         [
+          "{宿題|しゅくだい}も{忘|わす}れた",
+          "còn quên bài tập"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g6-4-2",
+       "ja": "この{薬|くすり}は{効|き}かないばかりか、{副作用|ふくさよう}もある。",
+       "vi": "Thuốc này không những không hiệu quả mà còn có tác dụng phụ."
+      }
+     ]
+    },
+    {
+     "id": "n2g6-5",
+     "pattern": "Thể thông thường　{上|うえ}（に）",
+     "meaningVi": "hơn nữa, thêm vào đó",
+     "explanationVi": "Bổ sung cùng chiều (tốt + tốt, xấu + xấu).",
+     "examples": [
+      {
+       "id": "n2g6-5-1",
+       "ja": "この{部屋|へや}は{広|ひろ}い{上|うえ}に、{家賃|やちん}も{安|やす}い。",
+       "vi": "Căn phòng này đã rộng lại còn rẻ.",
+       "analysis": {
+        "parts": [
+         [
+          "この{部屋|へや}は",
+          "căn phòng này"
+         ],
+         [
+          "{広|ひろ}い{上|うえ}に",
+          "đã rộng hơn nữa"
+         ],
+         [
+          "{家賃|やちん}も{安|やす}い",
+          "tiền thuê cũng rẻ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g6-5-2",
+       "ja": "{道|みち}に{迷|まよ}った{上|うえ}に、{雨|あめ}まで{降|ふ}ってきた。",
+       "vi": "Đã lạc đường lại còn mưa nữa."
+      }
+     ]
+    },
+    {
+     "id": "n2g6-6",
+     "pattern": "N　に{至|いた}るまで",
+     "meaningVi": "cho đến tận…",
+     "explanationVi": "Phạm vi rộng, bao gồm cả đến chi tiết nhỏ nhất.",
+     "examples": [
+      {
+       "id": "n2g6-6-1",
+       "ja": "{彼|かれ}は{服装|ふくそう}から{話|はな}し{方|かた}に{至|いた}るまで、{父親|ちちおや}にそっくりだ。",
+       "vi": "Từ cách ăn mặc cho đến cách nói chuyện, anh ấy giống hệt bố.",
+       "analysis": {
+        "parts": [
+         [
+          "{服装|ふくそう}から",
+          "từ trang phục"
+         ],
+         [
+          "{話|はな}し{方|かた}に{至|いた}るまで",
+          "cho đến tận cách nói"
+         ],
+         [
+          "{父親|ちちおや}にそっくりだ",
+          "giống hệt bố"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g6-6-2",
+       "ja": "{子|こ}どもから{老人|ろうじん}に{至|いた}るまで、{誰|だれ}でも{参加|さんか}できる。",
+       "vi": "Từ trẻ em đến người già, ai cũng có thể tham gia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 7,
+   "titleVi": "Căn cứ, quan hệ",
+   "points": [
+    {
+     "id": "n2g7-1",
+     "pattern": "N　をめぐって／をめぐる",
+     "meaningVi": "xoay quanh (vấn đề tranh luận)",
+     "explanationVi": "Đối tượng của tranh luận, tranh chấp.",
+     "examples": [
+      {
+       "id": "n2g7-1-1",
+       "ja": "{新|あたら}しい{空港|くうこう}の{建設|けんせつ}をめぐって、{住民|じゅうみん}が{反対|はんたい}している。",
+       "vi": "Xoay quanh việc xây sân bay mới, người dân đang phản đối.",
+       "analysis": {
+        "parts": [
+         [
+          "{新|あたら}しい{空港|くうこう}の{建設|けんせつ}",
+          "việc xây sân bay mới"
+         ],
+         [
+          "をめぐって",
+          "xoay quanh"
+         ],
+         [
+          "{住民|じゅうみん}が{反対|はんたい}している",
+          "người dân đang phản đối"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-1-2",
+       "ja": "{遺産|いさん}をめぐる{争|あらそ}いが{続|つづ}いている。",
+       "vi": "Tranh chấp xoay quanh tài sản thừa kế vẫn tiếp diễn."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-2",
+     "pattern": "N　に{応|おう}じて",
+     "meaningVi": "tùy theo, đáp ứng…",
+     "explanationVi": "Thay đổi tương ứng theo N.",
+     "examples": [
+      {
+       "id": "n2g7-2-1",
+       "ja": "{能力|のうりょく}に{応|おう}じて{給料|きゅうりょう}が{決|き}まる。",
+       "vi": "Lương được quyết định tùy theo năng lực.",
+       "analysis": {
+        "parts": [
+         [
+          "{能力|のうりょく}に{応|おう}じて",
+          "tùy theo năng lực"
+         ],
+         [
+          "{給料|きゅうりょう}が{決|き}まる",
+          "lương được quyết định"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-2-2",
+       "ja": "お{客様|きゃくさま}の{予算|よさん}に{応|おう}じて、プランを{提案|ていあん}します。",
+       "vi": "Chúng tôi đề xuất gói phù hợp với ngân sách của quý khách."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-3",
+     "pattern": "N　に{基|もと}づいて／に{基|もと}づく",
+     "meaningVi": "dựa trên, căn cứ vào…",
+     "explanationVi": "Lấy N (dữ liệu, luật, kinh nghiệm) làm cơ sở.",
+     "examples": [
+      {
+       "id": "n2g7-3-1",
+       "ja": "この{映画|えいが}は{事実|じじつ}に{基|もと}づいて{作|つく}られた。",
+       "vi": "Bộ phim này được làm dựa trên sự thật.",
+       "analysis": {
+        "parts": [
+         [
+          "この{映画|えいが}は",
+          "bộ phim này"
+         ],
+         [
+          "{事実|じじつ}に{基|もと}づいて",
+          "dựa trên sự thật"
+         ],
+         [
+          "{作|つく}られた",
+          "đã được làm. {作|つく}る → {作|つく}られる (bị động)"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-3-2",
+       "ja": "{調査|ちょうさ}の{結果|けっか}に{基|もと}づいて、{計画|けいかく}を{立|た}てる。",
+       "vi": "Lập kế hoạch dựa trên kết quả khảo sát."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-4",
+     "pattern": "N　をもとに（して）",
+     "meaningVi": "lấy… làm cơ sở, dựa vào…",
+     "explanationVi": "Dùng N làm chất liệu, gợi ý để tạo ra cái mới.",
+     "examples": [
+      {
+       "id": "n2g7-4-1",
+       "ja": "この{小説|しょうせつ}は{作者|さくしゃ}の{体験|たいけん}をもとに{書|か}かれた。",
+       "vi": "Cuốn tiểu thuyết này được viết dựa trên trải nghiệm của tác giả.",
+       "analysis": {
+        "parts": [
+         [
+          "この{小説|しょうせつ}は",
+          "cuốn tiểu thuyết này"
+         ],
+         [
+          "{作者|さくしゃ}の{体験|たいけん}をもとに",
+          "dựa trên trải nghiệm của tác giả"
+         ],
+         [
+          "{書|か}かれた",
+          "đã được viết"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-4-2",
+       "ja": "アンケートをもとに、{新商品|しんしょうひん}を{開発|かいはつ}した。",
+       "vi": "Dựa trên phiếu khảo sát, chúng tôi đã phát triển sản phẩm mới."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-5",
+     "pattern": "N　を{中心|ちゅうしん}に（して）",
+     "meaningVi": "lấy… làm trung tâm",
+     "explanationVi": "N là trung tâm, trọng tâm.",
+     "examples": [
+      {
+       "id": "n2g7-5-1",
+       "ja": "{駅|えき}を{中心|ちゅうしん}に{町|まち}が{発展|はってん}した。",
+       "vi": "Thị trấn phát triển lấy nhà ga làm trung tâm.",
+       "analysis": {
+        "parts": [
+         [
+          "{駅|えき}を{中心|ちゅうしん}に",
+          "lấy nhà ga làm trung tâm"
+         ],
+         [
+          "{町|まち}が{発展|はってん}した",
+          "thị trấn đã phát triển"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-5-2",
+       "ja": "{今回|こんかい}の{会議|かいぎ}は{予算|よさん}の{問題|もんだい}を{中心|ちゅうしん}に{話|はな}し{合|あ}われた。",
+       "vi": "Cuộc họp lần này thảo luận chủ yếu về vấn đề ngân sách."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-6",
+     "pattern": "N　を{通|つう}じて／を{通|とお}して",
+     "meaningVi": "thông qua…; suốt (thời gian)",
+     "explanationVi": "Phương tiện, trung gian. Với thời gian: suốt cả ({一年|いちねん}を{通|つう}じて).",
+     "examples": [
+      {
+       "id": "n2g7-6-1",
+       "ja": "{友人|ゆうじん}を{通|つう}じて、{彼女|かのじょ}と{知|し}り{合|あ}った。",
+       "vi": "Tôi quen cô ấy thông qua một người bạn.",
+       "analysis": {
+        "parts": [
+         [
+          "{友人|ゆうじん}を{通|つう}じて",
+          "thông qua bạn"
+         ],
+         [
+          "{彼女|かのじょ}と",
+          "với cô ấy"
+         ],
+         [
+          "{知|し}り{合|あ}った",
+          "đã quen biết"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-6-2",
+       "ja": "この{地方|ちほう}は{一年|いちねん}を{通|つう}じて{暖|あたた}かい。",
+       "vi": "Vùng này ấm áp suốt cả năm."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-7",
+     "pattern": "N　をこめて",
+     "meaningVi": "gửi gắm, với cả (tấm lòng)",
+     "explanationVi": "Đặt cảm xúc, tấm lòng vào hành động.",
+     "examples": [
+      {
+       "id": "n2g7-7-1",
+       "ja": "{感謝|かんしゃ}の{気持|きも}ちをこめて、{手紙|てがみ}を{書|か}いた。",
+       "vi": "Tôi đã viết thư với tất cả lòng biết ơn.",
+       "analysis": {
+        "parts": [
+         [
+          "{感謝|かんしゃ}の{気持|きも}ちを",
+          "tấm lòng biết ơn"
+         ],
+         [
+          "こめて",
+          "gửi gắm"
+         ],
+         [
+          "{手紙|てがみ}を{書|か}いた",
+          "đã viết thư"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-7-2",
+       "ja": "{母|はは}が{心|こころ}をこめて{作|つく}ったお{弁当|べんとう}だ。",
+       "vi": "Đây là hộp cơm mẹ làm bằng cả tấm lòng."
+      }
+     ]
+    },
+    {
+     "id": "n2g7-8",
+     "pattern": "N　にかけては",
+     "meaningVi": "về mặt…, riêng về…(thì giỏi nhất)",
+     "explanationVi": "Về lĩnh vực N thì có năng lực vượt trội.",
+     "examples": [
+      {
+       "id": "n2g7-8-1",
+       "ja": "{料理|りょうり}の{腕|うで}にかけては、{彼|かれ}の{右|みぎ}に{出|で}る{者|もの}はいない。",
+       "vi": "Về tay nghề nấu ăn thì không ai vượt được anh ấy.",
+       "analysis": {
+        "parts": [
+         [
+          "{料理|りょうり}の{腕|うで}にかけては",
+          "về tay nghề nấu ăn"
+         ],
+         [
+          "{彼|かれ}の{右|みぎ}に{出|で}る{者|もの}はいない",
+          "không ai vượt qua anh ấy. Thành ngữ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g7-8-2",
+       "ja": "{足|あし}の{速|はや}さにかけては、{誰|だれ}にも{負|ま}けない。",
+       "vi": "Về tốc độ chạy thì tôi không thua ai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 8,
+   "titleVi": "Xu hướng, trạng thái",
+   "points": [
+    {
+     "id": "n2g8-1",
+     "pattern": "Vます／N　がちだ",
+     "meaningVi": "hay…, có xu hướng…",
+     "explanationVi": "Dễ xảy ra điều không tốt, thường xuyên như vậy.",
+     "examples": [
+      {
+       "id": "n2g8-1-1",
+       "ja": "{冬|ふゆ}は{風邪|かぜ}をひきがちだ。",
+       "vi": "Mùa đông hay bị cảm.",
+       "analysis": {
+        "parts": [
+         [
+          "{冬|ふゆ}は",
+          "mùa đông"
+         ],
+         [
+          "{風邪|かぜ}をひき",
+          "bị cảm. Vます bỏ ます"
+         ],
+         [
+          "がちだ",
+          "hay, dễ"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-1-2",
+       "ja": "{最近|さいきん}、{彼|かれ}は{学校|がっこう}を{休|やす}みがちだ。",
+       "vi": "Gần đây cậu ấy hay nghỉ học."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-2",
+     "pattern": "Vます／N　{気味|ぎみ}",
+     "meaningVi": "hơi có vẻ…",
+     "explanationVi": "Có chút dấu hiệu (thường xấu): {風邪|かぜ}{気味|ぎみ}, {疲|つか}れ{気味|ぎみ}, {太|ふと}り{気味|ぎみ}.",
+     "examples": [
+      {
+       "id": "n2g8-2-1",
+       "ja": "{最近|さいきん}、{少|すこ}し{疲|つか}れ{気味|ぎみ}だ。",
+       "vi": "Gần đây tôi hơi mệt.",
+       "analysis": {
+        "parts": [
+         [
+          "{最近|さいきん}",
+          "gần đây"
+         ],
+         [
+          "{少|すこ}し",
+          "hơi"
+         ],
+         [
+          "{疲|つか}れ{気味|ぎみ}だ",
+          "có vẻ mệt. Vます ＋ {気味|ぎみ}"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-2-2",
+       "ja": "{風邪|かぜ}{気味|ぎみ}なので、{今日|きょう}は{早|はや}く{寝|ね}ます。",
+       "vi": "Tôi hơi cảm nên hôm nay ngủ sớm."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-3",
+     "pattern": "Vます　つつある",
+     "meaningVi": "đang dần…",
+     "explanationVi": "Sự thay đổi đang diễn ra theo một hướng. Văn viết.",
+     "examples": [
+      {
+       "id": "n2g8-3-1",
+       "ja": "{地球|ちきゅう}の{気温|きおん}は{上昇|じょうしょう}しつつある。",
+       "vi": "Nhiệt độ trái đất đang dần tăng.",
+       "analysis": {
+        "parts": [
+         [
+          "{地球|ちきゅう}の{気温|きおん}は",
+          "nhiệt độ trái đất"
+         ],
+         [
+          "{上昇|じょうしょう}し",
+          "tăng. {上昇|じょうしょう}する → し"
+         ],
+         [
+          "つつある",
+          "đang dần"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-3-2",
+       "ja": "{町|まち}の{様子|ようす}は{少|すこ}しずつ{変|か}わりつつある。",
+       "vi": "Diện mạo thị trấn đang dần thay đổi."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-4",
+     "pattern": "Vます　きる／きれない",
+     "meaningVi": "làm hết, làm trọn／không thể làm hết",
+     "explanationVi": "Hoàn thành trọn vẹn đến cuối. きれない: không thể làm hết vì quá nhiều.",
+     "examples": [
+      {
+       "id": "n2g8-4-1",
+       "ja": "{一晩|ひとばん}でこの{本|ほん}を{読|よ}み{切|き}った。",
+       "vi": "Tôi đã đọc hết cuốn sách này trong một đêm.",
+       "analysis": {
+        "parts": [
+         [
+          "{一晩|ひとばん}で",
+          "trong một đêm"
+         ],
+         [
+          "この{本|ほん}を",
+          "cuốn sách này"
+         ],
+         [
+          "{読|よ}み{切|き}った",
+          "đã đọc hết. Vます ＋ {切|き}る"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-4-2",
+       "ja": "こんなにたくさん、{一人|ひとり}では{食|た}べきれない。",
+       "vi": "Nhiều thế này một mình không ăn hết được."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-5",
+     "pattern": "Vます　{抜|ぬ}く",
+     "meaningVi": "làm đến cùng",
+     "explanationVi": "Vượt qua khó khăn để làm đến cùng.",
+     "examples": [
+      {
+       "id": "n2g8-5-1",
+       "ja": "{最後|さいご}まで{走|はし}り{抜|ぬ}いた。",
+       "vi": "Tôi đã chạy đến tận đích.",
+       "analysis": {
+        "parts": [
+         [
+          "{最後|さいご}まで",
+          "đến cuối cùng"
+         ],
+         [
+          "{走|はし}り{抜|ぬ}いた",
+          "đã chạy đến cùng. Vます ＋ {抜|ぬ}く"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-5-2",
+       "ja": "{考|かんが}え{抜|ぬ}いた{結果|けっか}、{転職|てんしょく}することにした。",
+       "vi": "Sau khi suy nghĩ thấu đáo, tôi quyết định chuyển việc."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-6",
+     "pattern": "Vます／N　かけ",
+     "meaningVi": "đang dở, làm dở",
+     "explanationVi": "Hành động bắt đầu nhưng chưa xong. Vます ＋ かけの ＋ N.",
+     "examples": [
+      {
+       "id": "n2g8-6-1",
+       "ja": "{机|つくえ}の{上|うえ}に{飲|の}みかけのコーヒーがある。",
+       "vi": "Trên bàn có cốc cà phê đang uống dở.",
+       "analysis": {
+        "parts": [
+         [
+          "{机|つくえ}の{上|うえ}に",
+          "trên bàn"
+         ],
+         [
+          "{飲|の}みかけの",
+          "đang uống dở. Vます ＋ かけ ＋ の"
+         ],
+         [
+          "コーヒーがある",
+          "có cà phê"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-6-2",
+       "ja": "{読|よ}みかけの{本|ほん}を{電車|でんしゃ}に{忘|わす}れた。",
+       "vi": "Tôi để quên cuốn sách đang đọc dở trên tàu."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-7",
+     "pattern": "N　だらけ",
+     "meaningVi": "toàn là, đầy (thứ không tốt)",
+     "explanationVi": "Đầy những thứ không mong muốn: ミスだらけ, {泥|どろ}だらけ, {傷|きず}だらけ.",
+     "examples": [
+      {
+       "id": "n2g8-7-1",
+       "ja": "{子|こ}どもが{泥|どろ}だらけになって{帰|かえ}ってきた。",
+       "vi": "Con tôi về nhà người dính đầy bùn.",
+       "analysis": {
+        "parts": [
+         [
+          "{子|こ}どもが",
+          "đứa trẻ"
+         ],
+         [
+          "{泥|どろ}だらけになって",
+          "lấm lem bùn đất"
+         ],
+         [
+          "{帰|かえ}ってきた",
+          "đã về"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-7-2",
+       "ja": "この{作文|さくぶん}は{間違|まちが}いだらけだ。",
+       "vi": "Bài văn này toàn lỗi sai."
+      }
+     ]
+    },
+    {
+     "id": "n2g8-8",
+     "pattern": "Vた　きり",
+     "meaningVi": "từ khi… rồi không (thêm) nữa",
+     "explanationVi": "Vた きり: sau hành động đó thì tình trạng không thay đổi (không gặp lại, không quay về).",
+     "examples": [
+      {
+       "id": "n2g8-8-1",
+       "ja": "{彼|かれ}とは{去年|きょねん}{会|あ}ったきり、{連絡|れんらく}していない。",
+       "vi": "Từ lần gặp anh ấy năm ngoái, tôi không liên lạc nữa.",
+       "analysis": {
+        "parts": [
+         [
+          "{彼|かれ}とは",
+          "với anh ấy"
+         ],
+         [
+          "{去年|きょねん}{会|あ}ったきり",
+          "gặp năm ngoái rồi thôi. Vた ＋ きり"
+         ],
+         [
+          "{連絡|れんらく}していない",
+          "không liên lạc"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g8-8-2",
+       "ja": "{息子|むすこ}は{朝|あさ}{出|で}かけたきり、まだ{帰|かえ}ってこない。",
+       "vi": "Con trai tôi ra ngoài từ sáng đến giờ vẫn chưa về."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 9,
+   "titleVi": "Cảm xúc, nhấn mạnh",
+   "points": [
+    {
+     "id": "n2g9-1",
+     "pattern": "Vない　ざるを{得|え}ない",
+     "meaningVi": "buộc phải…, đành phải…",
+     "explanationVi": "Không muốn nhưng do hoàn cảnh nên bắt buộc. する → せざるを{得|え}ない.",
+     "examples": [
+      {
+       "id": "n2g9-1-1",
+       "ja": "{台風|たいふう}のため、{旅行|りょこう}を{中止|ちゅうし}せざるを{得|え}なかった。",
+       "vi": "Vì bão nên đành phải hủy chuyến du lịch.",
+       "analysis": {
+        "parts": [
+         [
+          "{台風|たいふう}のため",
+          "vì bão"
+         ],
+         [
+          "{旅行|りょこう}を{中止|ちゅうし}せざるを{得|え}なかった",
+          "đành phải hủy chuyến du lịch"
+         ]
+        ],
+        "steps": [
+         "する → せざるを{得|え}ない (ngoại lệ)"
+        ]
+       }
+      },
+      {
+       "id": "n2g9-1-2",
+       "ja": "{上司|じょうし}の{命令|めいれい}なら、{従|したが}わざるを{得|え}ない。",
+       "vi": "Nếu là lệnh của cấp trên thì đành phải theo."
+      }
+     ]
+    },
+    {
+     "id": "n2g9-2",
+     "pattern": "Vない　ずにはいられない／ないではいられない",
+     "meaningVi": "không thể không…, không kìm được",
+     "explanationVi": "Cảm xúc dâng lên không kìm được.",
+     "examples": [
+      {
+       "id": "n2g9-2-1",
+       "ja": "その{話|はなし}を{聞|き}いて、{笑|わら}わずにはいられなかった。",
+       "vi": "Nghe chuyện đó tôi không nhịn được cười.",
+       "analysis": {
+        "parts": [
+         [
+          "その{話|はなし}を{聞|き}いて",
+          "nghe câu chuyện đó"
+         ],
+         [
+          "{笑|わら}わずには",
+          "mà không cười. Vない bỏ ない ＋ ずには"
+         ],
+         [
+          "いられなかった",
+          "không thể chịu được"
+         ]
+        ],
+        "steps": [
+         "{笑|わら}う → {笑|わら}わない → {笑|わら}わずには"
+        ]
+       }
+      },
+      {
+       "id": "n2g9-2-2",
+       "ja": "{困|こま}っている{人|ひと}を{見|み}ると、{助|たす}けないではいられない。",
+       "vi": "Thấy người gặp khó khăn là tôi không thể không giúp."
+      }
+     ]
+    },
+    {
+     "id": "n2g9-3",
+     "pattern": "Vて／Aくて　たまらない／しょうがない／ならない",
+     "meaningVi": "… không chịu nổi, vô cùng",
+     "explanationVi": "Cảm xúc, cảm giác rất mạnh. てならない trang trọng, thường với cảm xúc tự phát ({気|き}がする, {心配|しんぱい}).",
+     "examples": [
+      {
+       "id": "n2g9-3-1",
+       "ja": "{試験|しけん}の{結果|けっか}が{心配|しんぱい}でたまらない。",
+       "vi": "Tôi lo cho kết quả thi không chịu nổi.",
+       "analysis": {
+        "parts": [
+         [
+          "{試験|しけん}の{結果|けっか}が",
+          "kết quả kỳ thi"
+         ],
+         [
+          "{心配|しんぱい}で",
+          "lo lắng. Aな → で"
+         ],
+         [
+          "たまらない",
+          "không chịu nổi"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g9-3-2",
+       "ja": "{故郷|こきょう}の{母|はは}のことが{思|おも}い{出|だ}されてならない。",
+       "vi": "Tôi cứ nhớ đến mẹ ở quê không nguôi."
+      }
+     ]
+    },
+    {
+     "id": "n2g9-4",
+     "pattern": "Vる　ものか／もんか",
+     "meaningVi": "không đời nào (làm)…!",
+     "explanationVi": "Phủ định mạnh với cảm xúc, quyết tâm. Văn nói.",
+     "examples": [
+      {
+       "id": "n2g9-4-1",
+       "ja": "あんな{店|みせ}、{二度|にど}と{行|い}くものか。",
+       "vi": "Cái quán đó không đời nào tôi quay lại lần nữa.",
+       "analysis": {
+        "parts": [
+         [
+          "あんな{店|みせ}",
+          "cái quán như thế"
+         ],
+         [
+          "{二度|にど}と",
+          "lần thứ hai"
+         ],
+         [
+          "{行|い}くものか",
+          "không đời nào đi"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g9-4-2",
+       "ja": "{負|ま}けるもんか。{最後|さいご}まで{頑張|がんば}る。",
+       "vi": "Không đời nào thua. Tôi sẽ cố đến cùng."
+      }
+     ]
+    },
+    {
+     "id": "n2g9-5",
+     "pattern": "Từ để hỏi ＋ Thể thông thường　ことか",
+     "meaningVi": "biết bao, biết chừng nào",
+     "explanationVi": "Cảm thán mạnh. Thường đi với どんなに, {何度|なんど}, どれほど.",
+     "examples": [
+      {
+       "id": "n2g9-5-1",
+       "ja": "{合格|ごうかく}の{知|し}らせを{聞|き}いて、どんなに{嬉|うれ}しかったことか。",
+       "vi": "Nghe tin đỗ, tôi đã vui biết bao.",
+       "analysis": {
+        "parts": [
+         [
+          "{合格|ごうかく}の{知|し}らせを{聞|き}いて",
+          "nghe tin đỗ"
+         ],
+         [
+          "どんなに",
+          "biết bao"
+         ],
+         [
+          "{嬉|うれ}しかったことか",
+          "đã vui biết chừng nào"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g9-5-2",
+       "ja": "{何度|なんど}{注意|ちゅうい}したことか。",
+       "vi": "Tôi đã nhắc bao nhiêu lần rồi."
+      }
+     ]
+    },
+    {
+     "id": "n2g9-6",
+     "pattern": "Vる　に{越|こ}したことはない",
+     "meaningVi": "tốt nhất là…",
+     "explanationVi": "Làm như vậy là tốt nhất (dù không bắt buộc).",
+     "examples": [
+      {
+       "id": "n2g9-6-1",
+       "ja": "{安|やす}いに{越|こ}したことはないが、{品質|ひんしつ}も{大切|たいせつ}だ。",
+       "vi": "Rẻ thì tốt nhất rồi, nhưng chất lượng cũng quan trọng.",
+       "analysis": {
+        "parts": [
+         [
+          "{安|やす}いに{越|こ}したことはない",
+          "rẻ là tốt nhất"
+         ],
+         [
+          "が",
+          "nhưng"
+         ],
+         [
+          "{品質|ひんしつ}も{大切|たいせつ}だ",
+          "chất lượng cũng quan trọng"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g9-6-2",
+       "ja": "{用心|ようじん}するに{越|こ}したことはない。",
+       "vi": "Cẩn thận vẫn hơn."
+      }
+     ]
+    },
+    {
+     "id": "n2g9-7",
+     "pattern": "Vる　ほか（は）ない／よりほかない",
+     "meaningVi": "đành phải, không còn cách nào khác",
+     "explanationVi": "Không có lựa chọn nào khác. Trang trọng hơn しかない.",
+     "examples": [
+      {
+       "id": "n2g9-7-1",
+       "ja": "{電車|でんしゃ}が{止|と}まっているので、{歩|ある}いて{帰|かえ}るほかない。",
+       "vi": "Tàu đang dừng nên đành phải đi bộ về.",
+       "analysis": {
+        "parts": [
+         [
+          "{電車|でんしゃ}が{止|と}まっているので",
+          "vì tàu đang dừng"
+         ],
+         [
+          "{歩|ある}いて{帰|かえ}る",
+          "đi bộ về"
+         ],
+         [
+          "ほかない",
+          "đành phải"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g9-7-2",
+       "ja": "{誰|だれ}も{来|こ}ないなら、{自分|じぶん}でやるよりほかない。",
+       "vi": "Nếu không ai đến thì đành tự làm thôi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 10,
+   "titleVi": "So sánh, mức độ",
+   "points": [
+    {
+     "id": "n2g10-1",
+     "pattern": "Vる　くらいなら",
+     "meaningVi": "nếu phải… thì thà…",
+     "explanationVi": "Thà làm B còn hơn phải làm A (A là điều rất không muốn).",
+     "examples": [
+      {
+       "id": "n2g10-1-1",
+       "ja": "あんな{人|ひと}に{頼|たの}むくらいなら、{自分|じぶん}でやったほうがいい。",
+       "vi": "Nếu phải nhờ người như thế thì thà tự làm còn hơn.",
+       "analysis": {
+        "parts": [
+         [
+          "あんな{人|ひと}に{頼|たの}む",
+          "nhờ người như thế"
+         ],
+         [
+          "くらいなら",
+          "nếu phải… thì thà"
+         ],
+         [
+          "{自分|じぶん}でやったほうがいい",
+          "tự làm thì hơn"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-1-2",
+       "ja": "{途中|とちゅう}でやめるくらいなら、{最初|さいしょ}からやらないほうがいい。",
+       "vi": "Nếu bỏ giữa chừng thì thà đừng làm từ đầu."
+      }
+     ]
+    },
+    {
+     "id": "n2g10-2",
+     "pattern": "Thể thông thường　というより",
+     "meaningVi": "nói là… thì đúng hơn là…",
+     "explanationVi": "Diễn đạt chính xác hơn: không phải A mà đúng hơn là B.",
+     "examples": [
+      {
+       "id": "n2g10-2-1",
+       "ja": "{今日|きょう}は{暖|あたた}かいというより、{暑|あつ}いくらいだ。",
+       "vi": "Hôm nay nói là ấm thì đúng hơn là nóng.",
+       "analysis": {
+        "parts": [
+         [
+          "{今日|きょう}は",
+          "hôm nay"
+         ],
+         [
+          "{暖|あたた}かいというより",
+          "nói là ấm thì"
+         ],
+         [
+          "{暑|あつ}いくらいだ",
+          "đúng hơn là nóng"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-2-2",
+       "ja": "{彼|かれ}は{友達|ともだち}というより{家族|かぞく}のような{存在|そんざい}だ。",
+       "vi": "Anh ấy giống như gia đình hơn là bạn bè."
+      }
+     ]
+    },
+    {
+     "id": "n2g10-3",
+     "pattern": "Thể thông thường／N　どころか",
+     "meaningVi": "chẳng những không… mà ngược lại",
+     "explanationVi": "Thực tế trái hẳn hoặc vượt xa điều được nói đến.",
+     "examples": [
+      {
+       "id": "n2g10-3-1",
+       "ja": "{薬|くすり}を{飲|の}んだのに、{良|よ}くなるどころか、{悪|わる}くなった。",
+       "vi": "Đã uống thuốc mà chẳng những không đỡ, ngược lại còn tệ hơn.",
+       "analysis": {
+        "parts": [
+         [
+          "{薬|くすり}を{飲|の}んだのに",
+          "đã uống thuốc vậy mà"
+         ],
+         [
+          "{良|よ}くなるどころか",
+          "chẳng những không đỡ"
+         ],
+         [
+          "{悪|わる}くなった",
+          "ngược lại tệ hơn"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-3-2",
+       "ja": "{貯金|ちょきん}どころか、{借金|しゃっきん}がある。",
+       "vi": "Tiết kiệm gì chứ, tôi còn đang nợ."
+      }
+     ]
+    },
+    {
+     "id": "n2g10-4",
+     "pattern": "Vる／N　どころではない",
+     "meaningVi": "không phải lúc để…",
+     "explanationVi": "Không có thời gian, tâm trí để làm việc đó.",
+     "examples": [
+      {
+       "id": "n2g10-4-1",
+       "ja": "{仕事|しごと}が{忙|いそが}しくて、{旅行|りょこう}どころではない。",
+       "vi": "Công việc bận quá, chẳng phải lúc đi du lịch.",
+       "analysis": {
+        "parts": [
+         [
+          "{仕事|しごと}が{忙|いそが}しくて",
+          "công việc bận"
+         ],
+         [
+          "{旅行|りょこう}どころではない",
+          "không phải lúc du lịch"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-4-2",
+       "ja": "{明日|あした}が{試験|しけん}なので、{遊|あそ}ぶどころではない。",
+       "vi": "Mai thi rồi nên chẳng phải lúc mà chơi."
+      }
+     ]
+    },
+    {
+     "id": "n2g10-5",
+     "pattern": "Thể thông thường／N　にすぎない",
+     "meaningVi": "chỉ là…, chẳng qua là…",
+     "explanationVi": "Nhấn mạnh không có gì hơn mức đó, đánh giá thấp.",
+     "examples": [
+      {
+       "id": "n2g10-5-1",
+       "ja": "これは{私|わたし}の{個人的|こじんてき}な{意見|いけん}にすぎない。",
+       "vi": "Đây chỉ là ý kiến cá nhân của tôi.",
+       "analysis": {
+        "parts": [
+         [
+          "これは",
+          "đây"
+         ],
+         [
+          "{私|わたし}の{個人的|こじんてき}な{意見|いけん}",
+          "ý kiến cá nhân của tôi"
+         ],
+         [
+          "にすぎない",
+          "chỉ là"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-5-2",
+       "ja": "{彼|かれ}の{話|はなし}は{噂|うわさ}にすぎない。",
+       "vi": "Chuyện anh ta nói chỉ là tin đồn."
+      }
+     ]
+    },
+    {
+     "id": "n2g10-6",
+     "pattern": "Vる／N　に{限|かぎ}る",
+     "meaningVi": "… là nhất",
+     "explanationVi": "Người nói cho rằng đó là tốt nhất (chủ quan).",
+     "examples": [
+      {
+       "id": "n2g10-6-1",
+       "ja": "{疲|つか}れた{時|とき}は、{寝|ね}るに{限|かぎ}る。",
+       "vi": "Lúc mệt thì ngủ là nhất.",
+       "analysis": {
+        "parts": [
+         [
+          "{疲|つか}れた{時|とき}は",
+          "lúc mệt"
+         ],
+         [
+          "{寝|ね}るに{限|かぎ}る",
+          "ngủ là nhất. Vる ＋ に{限|かぎ}る"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-6-2",
+       "ja": "{夏|なつ}はビールに{限|かぎ}る。",
+       "vi": "Mùa hè thì bia là nhất."
+      }
+     ]
+    },
+    {
+     "id": "n2g10-7",
+     "pattern": "N　ほど〜はない",
+     "meaningVi": "không có… nào… bằng N",
+     "explanationVi": "So sánh nhất: N là nhất.",
+     "examples": [
+      {
+       "id": "n2g10-7-1",
+       "ja": "{家族|かぞく}と{過|す}ごす{時間|じかん}ほど{幸|しあわ}せなことはない。",
+       "vi": "Không có gì hạnh phúc bằng thời gian ở bên gia đình.",
+       "analysis": {
+        "parts": [
+         [
+          "{家族|かぞく}と{過|す}ごす{時間|じかん}",
+          "thời gian ở bên gia đình"
+         ],
+         [
+          "ほど",
+          "bằng"
+         ],
+         [
+          "{幸|しあわ}せなことはない",
+          "không có điều gì hạnh phúc"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g10-7-2",
+       "ja": "{彼|かれ}ほど{仕事|しごと}が{早|はや}い{人|ひと}はいない。",
+       "vi": "Không ai làm việc nhanh bằng anh ấy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lesson": 11,
+   "titleVi": "Lập trường, đánh giá",
+   "points": [
+    {
+     "id": "n2g11-1",
+     "pattern": "N　からすると／からすれば",
+     "meaningVi": "xét từ (lập trường, căn cứ)…",
+     "explanationVi": "Nhìn từ lập trường, góc độ của N để đánh giá.",
+     "examples": [
+      {
+       "id": "n2g11-1-1",
+       "ja": "{親|おや}からすれば、{子|こ}どもはいくつになっても{子|こ}どもだ。",
+       "vi": "Xét từ lập trường của cha mẹ, con cái bao nhiêu tuổi vẫn là con.",
+       "analysis": {
+        "parts": [
+         [
+          "{親|おや}からすれば",
+          "từ lập trường cha mẹ"
+         ],
+         [
+          "{子|こ}どもは",
+          "con cái"
+         ],
+         [
+          "いくつになっても",
+          "dù bao nhiêu tuổi"
+         ],
+         [
+          "{子|こ}どもだ",
+          "vẫn là con"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-1-2",
+       "ja": "{彼|かれ}の{話|はな}し{方|かた}からすると、{関西|かんさい}の{人|ひと}だろう。",
+       "vi": "Xét từ cách nói chuyện, chắc anh ấy là người Kansai."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-2",
+     "pattern": "N　からして",
+     "meaningVi": "ngay cả (cái cơ bản nhất)…",
+     "explanationVi": "Lấy một ví dụ cơ bản để nói những cái khác càng như vậy.",
+     "examples": [
+      {
+       "id": "n2g11-2-1",
+       "ja": "この{映画|えいが}はタイトルからして{面白|おもしろ}そうだ。",
+       "vi": "Bộ phim này ngay cả tựa đề đã thấy hay rồi.",
+       "analysis": {
+        "parts": [
+         [
+          "この{映画|えいが}は",
+          "bộ phim này"
+         ],
+         [
+          "タイトルからして",
+          "ngay từ tựa đề"
+         ],
+         [
+          "{面白|おもしろ}そうだ",
+          "có vẻ hay"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-2-2",
+       "ja": "{彼|かれ}は{態度|たいど}からして{失礼|しつれい}だ。",
+       "vi": "Hắn ngay cả thái độ đã thất lễ rồi."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-3",
+     "pattern": "N　にしたら／にすれば",
+     "meaningVi": "đối với (người đó) mà nói",
+     "explanationVi": "Đứng ở vị trí của người khác để suy đoán cảm nghĩ.",
+     "examples": [
+      {
+       "id": "n2g11-3-1",
+       "ja": "{子|こ}どもにしたら、{親|おや}の{期待|きたい}は{重|おも}いものだ。",
+       "vi": "Đối với con cái, kỳ vọng của bố mẹ là gánh nặng.",
+       "analysis": {
+        "parts": [
+         [
+          "{子|こ}どもにしたら",
+          "đứng ở vị trí con cái"
+         ],
+         [
+          "{親|おや}の{期待|きたい}は",
+          "kỳ vọng của bố mẹ"
+         ],
+         [
+          "{重|おも}いものだ",
+          "là thứ nặng nề"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-3-2",
+       "ja": "{店|みせ}にすれば、{雨|あめ}の{日|ひ}は{客|きゃく}が{少|すく}なくて{困|こま}るだろう。",
+       "vi": "Với cửa hàng thì ngày mưa ít khách chắc khổ lắm."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-4",
+     "pattern": "Thể thông thường　だけあって",
+     "meaningVi": "quả không hổ danh, đúng là…",
+     "explanationVi": "Kết quả tương xứng với danh tiếng, nỗ lực (khen).",
+     "examples": [
+      {
+       "id": "n2g11-4-1",
+       "ja": "{十年|じゅうねん}も{住|す}んでいただけあって、{日本語|にほんご}がぺらぺらだ。",
+       "vi": "Quả không hổ là đã sống mười năm, tiếng Nhật trôi chảy.",
+       "analysis": {
+        "parts": [
+         [
+          "{十年|じゅうねん}も{住|す}んでいた",
+          "đã sống tận mười năm"
+         ],
+         [
+          "だけあって",
+          "quả không hổ là"
+         ],
+         [
+          "{日本語|にほんご}がぺらぺらだ",
+          "tiếng Nhật trôi chảy"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-4-2",
+       "ja": "{高|たか}いだけあって、この{靴|くつ}は{丈夫|じょうぶ}だ。",
+       "vi": "Đúng là đắt có khác, đôi giày này bền."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-5",
+     "pattern": "N　{上|じょう}／{上|うえ}で",
+     "meaningVi": "về mặt…; sau khi…",
+     "explanationVi": "N ＋ {上|じょう}: về mặt ({法律|ほうりつ}{上|じょう}, {健康|けんこう}{上|じょう}). Vた ＋ {上|うえ}で: sau khi làm A rồi mới B (cẩn thận).",
+     "examples": [
+      {
+       "id": "n2g11-5-1",
+       "ja": "よく{考|かんが}えた{上|うえ}で、{返事|へんじ}をします。",
+       "vi": "Sau khi suy nghĩ kỹ, tôi sẽ trả lời.",
+       "analysis": {
+        "parts": [
+         [
+          "よく{考|かんが}えた",
+          "đã suy nghĩ kỹ"
+         ],
+         [
+          "{上|うえ}で",
+          "sau khi"
+         ],
+         [
+          "{返事|へんじ}をします",
+          "sẽ trả lời"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-5-2",
+       "ja": "{健康上|けんこうじょう}の{理由|りゆう}で{退職|たいしょく}した。",
+       "vi": "Tôi đã nghỉ việc vì lý do sức khỏe."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-6",
+     "pattern": "Thể thông thường　というものだ／というものではない",
+     "meaningVi": "đó mới là…／không phải cứ… là",
+     "explanationVi": "というものだ: khẳng định bản chất. というものではない: phủ định quan niệm chung.",
+     "examples": [
+      {
+       "id": "n2g11-6-1",
+       "ja": "{高|たか}ければいいというものではない。",
+       "vi": "Không phải cứ đắt là tốt.",
+       "analysis": {
+        "parts": [
+         [
+          "{高|たか}ければいい",
+          "nếu đắt là tốt. Aい → ければ"
+         ],
+         [
+          "というものではない",
+          "không phải cứ là"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-6-2",
+       "ja": "{困|こま}っている{人|ひと}を{助|たす}けるのが{友達|ともだち}というものだ。",
+       "vi": "Giúp người đang khó khăn, đó mới là bạn bè."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-7",
+     "pattern": "Vない　こともない",
+     "meaningVi": "không phải là không…",
+     "explanationVi": "Phủ định hai lần: có thể, nhưng không hoàn toàn tích cực.",
+     "examples": [
+      {
+       "id": "n2g11-7-1",
+       "ja": "{辛|から}い{料理|りょうり}は{食|た}べられないこともない。",
+       "vi": "Món cay thì không phải là không ăn được.",
+       "analysis": {
+        "parts": [
+         [
+          "{辛|から}い{料理|りょうり}は",
+          "món cay thì"
+         ],
+         [
+          "{食|た}べられない",
+          "không ăn được"
+         ],
+         [
+          "こともない",
+          "không phải là"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-7-2",
+       "ja": "{急|いそ}げば、{間|ま}に{合|あ}わないこともない。",
+       "vi": "Nếu vội thì không phải là không kịp."
+      }
+     ]
+    },
+    {
+     "id": "n2g11-8",
+     "pattern": "Vる　まい",
+     "meaningVi": "sẽ không… (quyết tâm); chắc không…",
+     "explanationVi": "Quyết tâm không làm (= ないつもりだ), hoặc suy đoán phủ định (= ないだろう). Văn viết.",
+     "examples": [
+      {
+       "id": "n2g11-8-1",
+       "ja": "もう{二度|にど}とあの{店|みせ}には{行|い}くまい。",
+       "vi": "Tôi sẽ không bao giờ đến quán đó nữa.",
+       "analysis": {
+        "parts": [
+         [
+          "もう{二度|にど}と",
+          "không bao giờ nữa"
+         ],
+         [
+          "あの{店|みせ}には",
+          "đến quán đó"
+         ],
+         [
+          "{行|い}くまい",
+          "sẽ không đi. Vる ＋ まい"
+         ]
+        ]
+       }
+      },
+      {
+       "id": "n2g11-8-2",
+       "ja": "{彼|かれ}は{何|なに}も{言|い}うまい。",
+       "vi": "Chắc anh ấy sẽ không nói gì đâu."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

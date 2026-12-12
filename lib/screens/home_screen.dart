@@ -119,6 +119,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   void _showRoadmap() {
     _select(0);
+    widget.progress.setStudyLevel('N4');
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final ctx = _roadmapKey.currentContext;
       if (ctx != null) {
@@ -366,21 +367,8 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(height: 14),
                   _reviewCard(context),
                   const SizedBox(height: 14),
-                  _n5Card(context),
-                  Padding(
-                    key: _roadmapKey,
-                    padding: const EdgeInsets.fromLTRB(4, 22, 4, 10),
-                    child: mech
-                        ? _sectionLabel('▌ LỘ TRÌNH N4', bottom: 0)
-                        : const Text(
-                            'Lộ trình N4',
-                            style: TextStyle(
-                              fontSize: 18,
-                              fontWeight: FontWeight.w900,
-                            ),
-                          ),
-                  ),
-                  _lessonList(context),
+                  _levelSection(context, mech: mech),
+                  const SizedBox(height: 24),
                 ],
               ),
             ),
@@ -886,16 +874,8 @@ class _HomeScreenState extends State<HomeScreen> {
                 const SizedBox(height: 14),
                 _reviewCard(context),
                 const SizedBox(height: 14),
-                _n5Card(context),
-                Padding(
-                  key: _roadmapKey,
-                  padding: const EdgeInsets.fromLTRB(4, 22, 4, 10),
-                  child: const Text(
-                    'Lộ trình N4',
-                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
-                  ),
-                ),
-                _lessonList(context),
+                _levelSection(context),
+                const SizedBox(height: 24),
               ],
             ),
           ),
@@ -1004,38 +984,164 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  Widget _n5Card(BuildContext context) {
-    return AppCard(
-      key: const ValueKey('open-n5'),
-      onTap: () => _push(
-        N5Screen(
-          repository: widget.n5,
-          progress: widget.progress,
-          speaker: widget.speaker,
-        ),
-      ),
-      child: Row(
-        children: [
-          IconTile(Icons.auto_stories_rounded, color: AppColors.pink),
-          SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Tổng hợp N5',
-                  style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
-                ),
-                Text(
-                  'Kiến thức cần nhớ, các thể, ngữ pháp bài 1–25, từ vựng, 5 đề test',
+  /// Các trình độ, mỗi trình độ một tab: N5, N3, N2 mở phần tổng hợp;
+  /// N4 là lộ trình bài học.
+  static const _levels = ['N5', 'N4', 'N3', 'N2'];
+
+  late final _levelRepos = {
+    'N5': widget.n5,
+    'N3': N5Repository(level: 'n3'),
+    'N2': N5Repository(level: 'n2'),
+  };
+
+  Widget _levelSection(BuildContext context, {bool? mech}) {
+    return ListenableBuilder(
+      key: _roadmapKey,
+      listenable: widget.progress,
+      builder: (context, _) {
+        final level = widget.progress.studyLevel;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(4, 22, 4, 10),
+              child: mech == true
+                  ? _sectionLabel('▌ TRÌNH ĐỘ', bottom: 0)
+                  : Text(
+                      'Trình độ',
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: mech == null
+                            ? FontWeight.w800
+                            : FontWeight.w900,
+                      ),
+                    ),
+            ),
+            _LevelTabs(
+              levels: _levels,
+              selected: level,
+              onSelect: widget.progress.setStudyLevel,
+            ),
+            const SizedBox(height: 12),
+            if (level == 'N4') ...[
+              Padding(
+                padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
+                child: Text(
+                  'Lộ trình N4: học lần lượt từng bài, xong bài trước mới mở bài sau.',
                   style: TextStyle(color: AppColors.muted, fontSize: 13),
                 ),
+              ),
+              _lessonList(context),
+            ] else
+              _levelCards(context, _levelRepos[level]!),
+          ],
+        );
+      },
+    );
+  }
+
+  /// Thẻ mở phần tổng hợp của một trình độ và lối tắt tới từng phần.
+  Widget _levelCards(BuildContext context, N5Repository repo) {
+    void open(N5Section section) => _push(
+      N5Screen(
+        repository: repo,
+        progress: widget.progress,
+        speaker: widget.speaker,
+        initialSection: section,
+      ),
+    );
+    return FutureBuilder<N5Data>(
+      key: ValueKey('level-${repo.level}'),
+      future: repo.load(),
+      initialData: repo.cached,
+      builder: (context, snapshot) {
+        final data = snapshot.data;
+        if (data == null) {
+          return snapshot.hasError
+              ? Text('Không tải được dữ liệu: ${snapshot.error}')
+              : const Center(child: CircularProgressIndicator());
+        }
+        final sections = N5Screen.sectionsOf(data);
+        final summary = [
+          if (data.grammar.isNotEmpty) '${data.grammarCount} mẫu ngữ pháp',
+          if (data.topics.isNotEmpty) '${data.wordCount} từ vựng',
+          if (data.tests.isNotEmpty) '${data.tests.length} đề test',
+        ].join(' · ');
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            AppCard(
+              key: ValueKey('open-${repo.level}'),
+              onTap: () => open(sections.first),
+              child: Row(
+                children: [
+                  IconTile(Icons.auto_stories_rounded, color: AppColors.pink),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Tổng hợp ${repo.levelName}',
+                          style: const TextStyle(
+                            fontWeight: FontWeight.w700,
+                            fontSize: 16,
+                          ),
+                        ),
+                        Text(
+                          summary,
+                          style: TextStyle(
+                            color: AppColors.muted,
+                            fontSize: 13,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Icon(Icons.chevron_right_rounded, color: AppColors.muted),
+                ],
+              ),
+            ),
+            const SizedBox(height: 10),
+            Row(
+              children: [
+                for (final (i, (section, icon, color, sub)) in [
+                  (
+                    N5Section.grammar,
+                    Icons.menu_book_rounded,
+                    AppColors.purple,
+                    '${data.grammarCount} mẫu',
+                  ),
+                  (
+                    N5Section.vocab,
+                    Icons.translate_rounded,
+                    AppColors.green,
+                    '${data.wordCount} từ',
+                  ),
+                  (
+                    N5Section.tests,
+                    Icons.assignment_rounded,
+                    AppColors.orange,
+                    '${data.tests.length} đề',
+                  ),
+                ].indexed) ...[
+                  if (i > 0) const SizedBox(width: 10),
+                  Expanded(
+                    child: _FeatureTile(
+                      key: ValueKey('level-${repo.level}-${section.key}'),
+                      color: color,
+                      icon: icon,
+                      title: section.label,
+                      subtitle: sub,
+                      onTap: () => open(section),
+                    ),
+                  ),
+                ],
               ],
             ),
-          ),
-          Icon(Icons.chevron_right_rounded, color: AppColors.muted),
-        ],
-      ),
+          ],
+        );
+      },
     );
   }
 
@@ -1299,6 +1405,61 @@ class _FeatureTile extends StatelessWidget {
               height: 1.25,
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Hàng tab chọn trình độ N5, N4, N3, N2.
+class _LevelTabs extends StatelessWidget {
+  final List<String> levels;
+  final String selected;
+  final ValueChanged<String> onSelect;
+
+  const _LevelTabs({
+    required this.levels,
+    required this.selected,
+    required this.onSelect,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: AppColors.border),
+      ),
+      child: Row(
+        children: [
+          for (final l in levels)
+            Expanded(
+              child: GestureDetector(
+                key: ValueKey('level-tab-$l'),
+                onTap: () => onSelect(l),
+                child: AnimatedContainer(
+                  duration: const Duration(milliseconds: 200),
+                  padding: const EdgeInsets.symmetric(vertical: 10),
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: l == selected ? AppColors.primary : null,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: Text(
+                    l,
+                    style: TextStyle(
+                      fontWeight: FontWeight.w800,
+                      fontSize: 16,
+                      color: l == selected
+                          ? AppColors.onPrimary
+                          : AppColors.muted,
+                    ),
+                  ),
+                ),
+              ),
+            ),
         ],
       ),
     );

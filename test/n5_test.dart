@@ -22,10 +22,10 @@ void main() {
   });
 
   ConjugatedVerb verb(String id) =>
-      data.forms.verbs.firstWhere((v) => v.id == id);
+      data.forms!.verbs.firstWhere((v) => v.id == id);
 
   test('đọc đủ các thể, ngữ pháp bài 1–25 và từ vựng', () {
-    expect(data.forms.verbs, hasLength(17));
+    expect(data.forms!.verbs, hasLength(17));
     expect(data.grammar.map((l) => l.lesson), [
       for (var i = 1; i <= 25; i++) i,
     ]);
@@ -65,10 +65,35 @@ void main() {
     expect(verb('suru').forms['tara'], 'したら');
   });
 
+  test('bảng động từ 3 nhóm: chia ます, て đúng các trường hợp đặc biệt', () {
+    expect(data.verbGroups.map((g) => g.name), [
+      'Nhóm I',
+      'Nhóm II',
+      'Nhóm III',
+    ]);
+    final all = {
+      for (final g in data.verbGroups)
+        for (final r in g.rows)
+          for (final v in r.verbs) v.dictionary: (g.group, v),
+    };
+    expect(all.length, greaterThan(100));
+    expect(all['{行|い}く']!.$2.te, '{行|い}って');
+    expect(all['{帰|かえ}る']!.$1, 1);
+    expect(all['{帰|かえ}る']!.$2.masu, '{帰|かえ}ります');
+    expect(all['{起|お}きる']!.$1, 2);
+    expect(all['{来|く}る']!.$2.te, '{来|き}て');
+    expect(all['{死|し}ぬ']!.$2.te, '{死|し}んで');
+    final quiz = verbGroupQuiz(data.verbGroups, rnd: Random(1));
+    expect(quiz, hasLength(10));
+    for (final q in quiz) {
+      expect(q.options.toSet(), {'Nhóm I', 'Nhóm II', 'Nhóm III'});
+    }
+  });
+
   test('câu hỏi luyện tập có 4 đáp án khác nhau và đáp án đúng', () {
     final rnd = Random(1);
     final questions = [
-      ...conjugationQuiz(data.forms, rnd: rnd),
+      ...conjugationQuiz(data.forms!, rnd: rnd),
       for (final l in data.grammar) ...grammarQuiz(l, data.grammar, rnd: rnd),
       for (final t in data.topics) ...vocabQuiz(t, data.topics, rnd: rnd),
     ];
@@ -101,6 +126,11 @@ void main() {
     expect(find.byKey(const ValueKey('n5-conjugation-quiz')), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('n5-form-masu')));
     await tester.pumpAndSettle();
+
+    await tester.tap(find.byKey(const ValueKey('n5-tab-verb-groups')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('n5-verb-group-quiz')), findsOneWidget);
+    expect(find.byKey(const ValueKey('n5-verb-group-1')), findsOneWidget);
 
     await tester.tap(find.byKey(const ValueKey('n5-tab-grammar')));
     await tester.pumpAndSettle();

@@ -80,6 +80,14 @@ class ProgressStore extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Trình độ đang chọn ở trang chủ: N5, N4, N3 hoặc N2.
+  String get studyLevel => _prefs.getString('settings.level') ?? 'N4';
+
+  Future<void> setStudyLevel(String value) async {
+    await _prefs.setString('settings.level', value);
+    notifyListeners();
+  }
+
   /// Chế độ sáng/tối: 'system' (theo máy), 'light' hoặc 'dark'.
   String get brightness => _prefs.getString('settings.brightness') ?? 'system';
 

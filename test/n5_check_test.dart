@@ -24,7 +24,14 @@ void main() {
   }
 
   test('bài kiểm tra có đủ đáp án, câu đúng và lý do sai từng đáp án', () {
-    expect(data.checks, hasLength(6));
+    expect(data.checks, hasLength(21));
+    final ids = {for (final s in data.checks) s.id};
+    for (final form in [
+      'masu', 'te', 'nai', 'dict', 'ta', 'tara', 'temo', 'plain', // N5
+      'kanou', 'ikou', 'meirei', 'ba', 'ukemi', 'shieki', 'shiekiukemi', // N4
+    ]) {
+      expect(ids, contains('form-$form'));
+    }
     final all = [for (final s in data.checks) ...s.questions];
     expect(all.length, greaterThanOrEqualTo(data.grammarCount + 7));
     for (final q in all) {
@@ -117,13 +124,26 @@ void main() {
           repository: repository,
           progress: await progressStore(),
           speaker: FakeSpeaker(),
-          initialTab: N5Screen.checksTab,
+          initialSection: N5Section.checks,
         ),
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.byKey(const ValueKey('n5-check-check-forms')), findsOneWidget);
-    await tester.tap(find.byKey(const ValueKey('n5-check-check-forms')));
+    expect(
+      find.byKey(const ValueKey('n5-check-group-Kiểm tra từng thể N5')),
+      findsOneWidget,
+    );
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('n5-check-form-ukemi')),
+      300,
+      scrollable: find
+          .descendant(
+            of: find.byType(ListView),
+            matching: find.byType(Scrollable),
+          )
+          .last,
+    );
+    await tester.tap(find.byKey(const ValueKey('n5-check-form-ukemi')));
     await tester.pumpAndSettle();
     expect(find.byType(N5CheckScreen), findsOneWidget);
   });
