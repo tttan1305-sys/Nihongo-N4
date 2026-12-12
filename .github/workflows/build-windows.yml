@@ -32,6 +32,17 @@ jobs:
       - name: Build Windows
         run: flutter build windows --release --build-number=${{ github.run_number }} --build-name=1.0.${{ github.run_number }}
 
+      # Kèm thư viện Visual C++ vào thư mục app, để máy chưa cài
+      # "Microsoft Visual C++ Redistributable" vẫn mở được.
+      - name: Kèm thư viện Visual C++
+        shell: pwsh
+        run: |
+          $dst = "build\windows\x64\runner\Release"
+          foreach ($d in "msvcp140.dll", "vcruntime140.dll", "vcruntime140_1.dll") {
+            Copy-Item "$env:WINDIR\System32\$d" $dst
+          }
+          Get-ChildItem $dst -Filter *.dll | Select-Object Name, Length
+
       - name: Tạo file cài đặt
         shell: pwsh
         run: |
